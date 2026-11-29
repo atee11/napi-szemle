@@ -1,64 +1,64 @@
 {
-  "generatedAt": "2026-11-29T14:04:43.032Z",
+  "generatedAt": "2026-11-29T22:07:52.632Z",
   "fx": {
-    "rate": 369.57,
-    "date": "2026-11-27T22:29:00.000Z",
+    "rate": 370.05,
+    "date": "2026-11-29T22:05:05.000Z",
     "source": "Yahoo Finance"
   },
   "categories": {
     "politika": {
       "items": [
         {
-          "text": "A magyar gazdaság nem talál magára, a beruházások mélyrepülésben vannak, és a forint ismét gyengül.",
-          "source": "HVG",
-          "link": "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus",
-          "scope": "belfold"
-        },
-        {
-          "text": "Az Alteo vissza szeretné szerezni a milliárdokat, amiket Tiborcz köreinek fizetett ki egy tragikus állapotú hulladékfeldolgozóért.",
-          "source": "HVG",
-          "link": "https://hvg.hu/tudomany/20261129_alteo-eltex-felvasarlas-tiborcz-istvan",
-          "scope": "belfold"
-        },
-        {
-          "text": "Krúbi koncertjén mesterséges intelligenciával generált Magyar Péter–Krúbi románc és bilincsben lévő Matolcsy György képe is megjelent.",
+          "text": "Egy német bíróság elítélte a holland Hitler-hasonmást, Stefan Wijkampot, mert nyilvánosan zseninek és a világ egyik csodájának nevezte a náci diktátort.",
           "source": "Telex",
-          "link": "https://telex.hu/after/2026/11/29/krubi-mvm-dome-koncert-matolcsy-gyorgy-bilincs-magyar-peter-mesterseges-intelligencia-csok",
-          "scope": "belfold"
-        },
-        {
-          "text": "Ejzenkot és Netanjahu koalíciós tárgyalása eredmény nélkül zárult Izraelben.",
-          "source": "Telex",
-          "link": "https://telex.hu/kulfold/2026/11/29/izrael-kormanyalakitas-koalicio-targyalas-gadi-ejzenkot-benjamin-netanjahu",
+          "link": "https://telex.hu/kulfold/2026/11/29/nemetorszag-neonaci-hitler-birosag",
           "scope": "kulfold"
         },
         {
-          "text": "Kanadától elvették két világkupa megrendezési jogát, mert nem adott vízumot az orosz sportolóknak.",
+          "text": "Elon Musk cége, a SpaceX tagadja, hogy Irán amerikai célpontok támadására használhatta volna a Starlink internetszolgáltatását.",
           "source": "Telex",
-          "link": "https://telex.hu/sport/2026/11/29/kanada-vizi-torna-orosz-vizum-world-aquatics",
+          "link": "https://telex.hu/kulfold/2026/11/29/spacex-starink-iran",
           "scope": "kulfold"
         },
         {
-          "text": "A WHO a Kuba elleni szankciók feloldására szólított fel az országban tapasztalt elszomorító állapotok miatt.",
+          "text": "A spanyol előrehozott választásokon a Néppárt vezet, de a többséghez a szélsőjobboldali Voxra is szükségük lehet a szavazatok több mint 80 százalékának feldolgozása után.",
+          "source": "Telex",
+          "link": "https://telex.hu/kulfold/2026/11/29/spanyolorszag-elorehozott-valasztas-eredmenyek-sanchez-feijoo-abascal-szocialistak-neppart-vox",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Ötvenszázalékos feldolgozottságnál a Néppárt, a Vox és az UPN együtt 185 mandátumra számíthat a 350 fős spanyol alsóházban, ami abszolút többséget jelentene.",
           "source": "24.hu",
-          "link": "https://24.hu/kulfold/2026/11/29/who-kuba-szankcio-egyesult-allamok-felfuggesztes/",
+          "link": "https://24.hu/kulfold/2026/11/29/abszolut-tobbseg-nez-ki-a-jobboldalnak-spanyolorszagban/",
           "scope": "kulfold"
+        },
+        {
+          "text": "A december elseje keddtől vásárolt eszközökre már nem jár a központi végleges adattörlés szolgáltatás Magyarországon.",
+          "source": "Telex",
+          "link": "https://telex.hu/techtud/2026/11/29/vegleges-adattorles-megszunik",
+          "scope": "belfold"
+        },
+        {
+          "text": "Kubatov Gábor, a Ferencváros elnöke szerint nem ugyanazzal a mércével mérik klubjukat, mint a többi fővárosi klubot a közpénzek elszámolásában.",
+          "source": "HVG",
+          "link": "https://hvg.hu/kkv/20261129_kubatov-gabor-ferencvaros-sportallamtitkar-allami-tamogatas",
+          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-11-29T14:03:54.151Z",
+      "updatedAt": "2026-11-29T22:06:39.090Z",
       "sourceLinks": [
         {
           "name": "Telex",
-          "link": "https://telex.hu/kulfold/2026/11/29/izrael-kormanyalakitas-koalicio-targyalas-gadi-ejzenkot-benjamin-netanjahu"
+          "link": "https://telex.hu/kulfold/2026/11/29/nemetorszag-neonaci-hitler-birosag"
         },
         {
           "name": "24.hu",
-          "link": "https://24.hu/sport/2026/11/29/uszas-rovidpalyas-vb-kos-hubert-egyeduli-magyar/"
+          "link": "https://24.hu/kulfold/2026/11/29/abszolut-tobbseg-nez-ki-a-jobboldalnak-spanyolorszagban/"
         },
         {
           "name": "HVG",
-          "link": "https://hvg.hu/gazdasag/20261129_tisza-part-gazdasag-megtort-magyar-optimizmus"
+          "link": "https://hvg.hu/kkv/20261129_kubatov-gabor-ferencvaros-sportallamtitkar-allami-tamogatas"
         }
       ],
       "skipped": []
@@ -66,48 +66,48 @@
     "sport": {
       "items": [
         {
-          "text": "Menesztették Mauro Lustrinellit, a Schäfer Andrást is foglalkoztató Union Berlin labdarúgócsapatának vezetőedzőjét.",
+          "text": "Kós Hubert egyedül képviseli a magyar színeket a kedden kezdődő pekingi rövidpályás úszó-világbajnokságon.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/11/29/hirtelen-megvaltozott-schafer-andras-helyzete",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Jude Bellingham kiállítása után a Real Madrid váratlan hazai vereséget szenvedett az Alavéstől, így nem érte utol pontszámban a Barcelonát.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/11/29/ezert-kapott-ki-otthon-a-real-madrid",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A Paksi FC költségvetése idén több százmillió forinttal alacsonyabb lesz a sportcélú tao megszűnése és az állami források csökkenése miatt.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/11/28/tobb-szazmillios-kiesesre-keszul-a-paks",
+          "link": "https://infostart.hu/sport/2026/11/29/kos-hubert-egyedul-megy-a-vb-re",
           "scope": "belfold"
         },
         {
-          "text": "Térdműtétje után néhány héttel már javában edz a nyíltvízi úszó Rasovszky Kristóf, aki szerint megismételhető az olimpiai és a világbajnoki arany.",
+          "text": "Raúl Fernández nyerte a gyorsaságimotoros-világbajnokság MotoGP kategóriájának idényzáró Valenciai Nagydíját.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/11/28/rasovszky-kristof-megismetelheto-az-olimpiai-es-a-vb-arany",
+          "link": "https://infostart.hu/sport/2026/11/29/szep-futamon-bucsuzott-a-motorozas-elo-legendaja",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Andrea Kimi Antonelli nyerte a Forma–1-es Katari Nagydíjat.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/11/29/kimi-antonelli-ujabb-csodat-csinalt",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A Bournemouth 11 mérkőzésre növelte klubrekordot jelentő győzelmi sorozatát, 2–1-es győzelmet aratva a Fulham felett.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/11/29/sorozatban-a-tizenegyedik-mecset-nyerte-meg-a-premier-league-legjobb-formaban-levo-csapata",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A Ferencváros 1-0-ra legyőzte a Zalaegerszeget az OTP Bank Ligában.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/11/29/most-egy-bement-a-husz-fradi-lovesbol-nem-ugy-mint-az-el-ben",
           "scope": "belfold"
         },
         {
-          "text": "Szoboszlai Dominik 18. Premier League-góljával csúcstartó lett, miközben Kerkez Milos is végigjátszotta a liverpooli derbit, amely döntetlennel zárult.",
+          "text": "A magyar női kézilabda-válogatott megnyerte a Jysk-kupát, legyőzve az osztrák és a szlovák csapatot Tatabányán.",
           "source": "Nemzeti Sport",
-          "link": "https://www.nemzetisport.hu/angol-labdarugas/2026/11/premier-league-everton-liverpool-4",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Szoboszlai Dominik az Everton elleni derbi ötödik percében szerezte a Liverpool 300. gólját a rivális ellen, ezzel egyedüli magyar PL-csúcstartó lett.",
-          "source": "Nemzeti Sport",
-          "link": "https://www.nemzetisport.hu/angol-labdarugas/2026/11/szoboszlai-megint-betalalt-mar-egyeduli-magyar-pl-csucstarto",
-          "scope": "kulfold"
+          "link": "https://www.nemzetisport.hu/kezilabda/2026/11/kupagyozelem-az-eb-foproban-az-osztrakok-utan-a-szlovakokat-is-megvertuk-tatabanyan",
+          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-11-29T14:04:11.018Z",
+      "updatedAt": "2026-11-29T22:06:54.702Z",
       "sourceLinks": [
         {
           "name": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/11/29/hirtelen-megvaltozott-schafer-andras-helyzete"
+          "link": "https://infostart.hu/sport/2026/11/29/kos-hubert-egyedul-megy-a-vb-re"
         },
         {
           "name": "Nemzeti Sport",
@@ -119,40 +119,46 @@
     "technologia": {
       "items": [
         {
-          "text": "A Novartis szerint hiába mondja az MI-iparág, 5-10 éven belül nem sikerülhet legyőzni a rákot.",
+          "text": "Irán az Egyesült Államok ellen használta Elon Musk Starlink rendszerét.",
+          "source": "SG.hu",
+          "link": "https://sg.hu/cikkek/it-tech/167543/iran-az-egyesult-allamok-ellen-hasznalta-elon-musk-starlink-rendszeret",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A Novartis szerint a mesterséges intelligencia iparág állításával ellentétben 5-10 éven belül nem sikerülhet legyőzni a rákot.",
           "source": "SG.hu",
           "link": "https://sg.hu/cikkek/tudomany/167494/a-novartis-szerint-hiaba-mondja-az-mi-iparag-5-10-even-belul-nem-sikerulhet-legy",
           "scope": "kulfold"
         },
         {
-          "text": "Négy nagy pornóplatform próbálja elkerülni az uniós bírságokat.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167532/negy-nagy-pornoplatform-probalja-elkerulni-az-unios-birsagokat",
-          "scope": "kulfold"
+          "text": "Egyed Balázs biológus-genetikus szerint a DNS-teszteket áruló cégek sokszoros áron adják tovább az érzékeny genetikai információkat.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/11/29/kihez-kerul-a-dns-unk-figyelmeztet-a-genetikai-szakerto",
+          "scope": "belfold"
         },
         {
-          "text": "Az implantátumokból leváló mikroszkopikus titánrészecskék megzavarják a szervezet immunrendszerét, ezért válnak hatástalanná az antibiotikumok a műgyökerek körüli súlyos állkapocs-gyulladásnál – derül ki a Rutgers Fogorvostudományi Iskola friss kutatásából.",
+          "text": "Magyarország első több csomópontos kvantumkommunikációs teszthálózata megépült, új mérföldkőhöz érve a hazai kvantumkutatásban.",
           "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/11/29/kronikus-gyulladas-a-szajban-az-fogimplantatum-tisztitasa-lehet-a-ludas",
-          "scope": "kulfold"
+          "link": "https://infostart.hu/tudomany/2026/11/28/zajlik-a-masodik-kvantumforradalom-komoly-magyar-reszvetellel",
+          "scope": "belfold"
         },
         {
-          "text": "A generációváltásnak is köszönhetően hatékonyabban tudnak EU-forrásokra pályázni a magyar cégek – mondta Petri Bernadett az InfoRádió Aréna című műsorában.",
+          "text": "A NASA űrszondája szándékosan talált telibe egy kisbolygót, amin stadion méretű kráter keletkezett.",
           "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/11/27/aki-nem-ul-oda-az-eu-asztalahoz-az-az-etlapon-van-petri-bernadett-az-arenaban",
+          "link": "https://infostart.hu/tudomany/2026/11/28/akkora-kratert-utott-az-urszonda-a-kisbolygoba-hogy-focimeccset-lehetne-benne-tartani",
           "scope": "kulfold"
         }
       ],
-      "engine": "extractive",
-      "updatedAt": "2026-11-29T14:04:11.715Z",
+      "engine": "gemini",
+      "updatedAt": "2026-11-29T22:07:09.840Z",
       "sourceLinks": [
         {
           "name": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167541/kiberincidensek-hullama-razza-meg-a-nyugati-gazdasagokat"
+          "link": "https://sg.hu/cikkek/it-tech/167543/iran-az-egyesult-allamok-ellen-hasznalta-elon-musk-starlink-rendszeret"
         },
         {
           "name": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/11/29/kronikus-gyulladas-a-szajban-az-fogimplantatum-tisztitasa-lehet-a-ludas"
+          "link": "https://infostart.hu/tudomany/2026/11/29/kihez-kerul-a-dns-unk-figyelmeztet-a-genetikai-szakerto"
         }
       ],
       "skipped": []
@@ -160,40 +166,52 @@
     "gazdasag": {
       "items": [
         {
-          "text": "Eredmények bejelentése nélkül zárult a kormányalakításra felkért Gadi Ejzenkot, a centrista Egyenesen (Jasár) párt elnöke, valamint Benjámin Netanjahu, a jobboldali Likud párt elnöke közötti két órás, az egységkormányról folytatott vasárnap reggeli találkozó - jelentette az izraeli helyi média.",
+          "text": "A Pénzügyminisztérium az Európai Bizottsággal egyeztet a magyar költségvetésről a túlzottdeficit-eljárás szigorítása miatt.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/global/20261129/sikertelenul-zarult-a-koalicios-targyalas-izraelben-879952",
-          "scope": "kulfold"
+          "link": "https://www.portfolio.hu/gazdasag/20261129/tisza-kormany-bona-szabolcs-visszautasitja-a-vadakat-osztrak-delegacio-fogadasara-keszul-kapitany-istvan-879910",
+          "scope": "belfold"
         },
         {
-          "text": "Az év legnehezebb két napján vannak túl a görög hatóságok, miután a hétvégén több mint ezer migránst kellett kimenteniük a tengerből Kréta partjainál, és további százak értek partot a szigeten.",
-          "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/global/20261129/ez-volt-az-ev-legnehezebb-hetvegeje-migransok-ezrei-ozonlottek-el-az-europai-szigetet-879950",
-          "scope": "kulfold"
+          "text": "Magyarországon a vállalatok alig több mint tizede használ mesterséges intelligenciát, szemben az uniós 20 százalékos átlaggal.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/11/29/magyarorszag-duplan-is-veszithet-az-ai-forradalmon-de-a-nyertesek-kozott-is-lehetne",
+          "scope": "belfold"
         },
         {
-          "text": "Kétségesnek tartja a tervezett vagyonadóból remélt évi 200 milliárd forintos költségvetési bevétel teljesülését, és ambiciózusnak nevezte a kormány jövő évi, 2,4 százalékos GDP-növekedési célját Csaba László közgazdász.",
+          "text": "Csaba László közgazdász kétségesnek tartja a tervezett vagyonadóból remélt évi 200 milliárd forintos költségvetési bevétel teljesülését.",
           "source": "Infostart Gazdaság",
           "link": "https://infostart.hu/gazdasag/2026/11/28/a-neves-kozgadasz-szerint-aligha-lesz-meg-200-milliard-a-vagyonadobol",
+          "scope": "belfold"
+        },
+        {
+          "text": "Az OPEC+ tagállamai nem tudtak megállapodni a kitermelési kapacitások felülvizsgálatáról, így nincs egyértelmű stratégiájuk 2027-re.",
+          "source": "Portfolio.hu",
+          "link": "https://www.portfolio.hu/global/20261129/hat-ez-ennyi-volt-nem-tudott-megallapodni-az-opec-879974",
           "scope": "kulfold"
         },
         {
-          "text": "Több millió eurót próbált megspórolni a horvátországi Peljesac-híd kínai kivitelezője azzal, hogy a megrepedt pillérek teljes helyreállítása helyett csupán védőbevonattal kezelte volna a hibákat.",
+          "text": "Egyetlen hónap alatt 59 százalékkal drágult az európai földgáz, 46 százalékkal a Brent olaj és 17 százalékkal az ausztrál erőművi szén.",
           "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/11/28/pofatlanul-akartak-sporolni-a-kinaiak-egy-unios-allamban",
+          "link": "https://infostart.hu/gazdasag/2026/11/29/az-idei-ev-a-nyersanyagba-fektetoknek-kedvezett",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Az S&P Global Ratings negatívra rontotta Franciaország kilátását a vártnál rosszabb költségvetési folyamatok miatt.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/11/28/egy-dontes-amely-faj-franciaorszagnak",
           "scope": "kulfold"
         }
       ],
-      "engine": "extractive",
-      "updatedAt": "2026-11-29T14:04:12.509Z",
+      "engine": "gemini",
+      "updatedAt": "2026-11-29T22:07:28.718Z",
       "sourceLinks": [
         {
           "name": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/global/20261129/baleset-parizsban-hidnak-utkozott-es-majdnem-elsullyedt-egy-teherhajo-879958"
+          "link": "https://www.portfolio.hu/global/20261129/ket-ukran-nagyvarost-ert-orosz-csapas-az-ejjel-kijev-450-millio-euroert-erositi-a-legvedelmet-hireink-az-orosz-ukran-haborurol-vasarnap-879912"
         },
         {
           "name": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/11/29/magyarorszag-duplan-is-veszithet-az-ai-forradalmon-de-a-nyertesek-kozott-is-lehetne"
+          "link": "https://infostart.hu/gazdasag/2026/11/29/az-idei-ev-a-nyersanyagba-fektetoknek-kedvezett"
         }
       ],
       "skipped": []
@@ -201,20 +219,32 @@
     "kornyezet": {
       "items": [
         {
-          "text": "Az Egy mondat a zsarnokságról szoborparkban békésen megfér egymás mellett Kun Béla, Münnich Ferenc, Lenin, két kéz és egy baromi nagy golyó – de hogy kerültek ide, és miért pont ezek a szobrok kötöttek ki végül Budatétényen?",
+          "text": "A nióbium-foszfidból készült nanovezetékek kiválthatják a mai chipek rézvezetékeit, ami kisebb, gyorsabb és energiatakarékosabb AI-chipeket eredményezhet.",
           "source": "Qubit",
-          "link": "https://qubit.hu/2026/11/28/hogy-kerult-soszoro-marx-es-lyukas-lenin-budatetenyre?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "link": "https://qubit.hu/2026/11/27/kornyezetbaratabb-ai-chipeknek-agyazhatnak-meg-uttoro-nanovezetekek?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         },
         {
-          "text": "A fővárosi épületeket elcsúfító kőporos vakolat a finom virágdíszekből, angyali arcokból, szépen formázott alakokból vasorrú bábákat, Notre Dame-i toronyőrt, mocsárból kimászó rémet vagy horrorba illő emberevő növényeket kreál.",
+          "text": "A Szegedi Tudományegyetem és a Pekingi Technológiai Intézet közös szén-dioxid-leválasztási és -hasznosítási laboratóriumot hoz létre.",
+          "source": "Qubit",
+          "link": "https://qubit.hu/2026/11/27/szen-dioxidbol-allitananak-elo-uzemanyagot-magyar-es-kinai-kutatok?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "belfold"
+        },
+        {
+          "text": "A fővárosi épületeken található kőporos vakolat elcsúfítja a finom díszítőelemeket és formákat.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/11/27/a-pesti-berhazak-reme-a-puttot-szornnye-valtoztato-koporos-vakolat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "belfold"
+        },
+        {
+          "text": "Az Európai Unió jelentősen elmarad a saját klímavédelmi ígéreteitől, eddig 113 milliárd eurónyi zöld kiadást jelentett be a tervezett 200 milliárdból.",
+          "source": "Qubit",
+          "link": "https://qubit.hu/2026/11/27/drasztikusan-elmarad-az-eu-sajat-klimavedelmi-igereteitol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         }
       ],
-      "engine": "extractive",
-      "updatedAt": "2026-11-29T14:04:26.020Z",
+      "engine": "gemini",
+      "updatedAt": "2026-11-29T22:07:37.587Z",
       "sourceLinks": [
         {
           "name": "Qubit",
@@ -228,44 +258,44 @@
     "vilaggazdasag": {
       "items": [
         {
-          "text": "Krausz Ferenc alapítványától milliárdokat vontak meg, aminek következtében kutatásaik külföldön folytatódnak.",
+          "text": "A jövő héten sorsdöntő adatok érkeznek, amelyek a magyar gazdaság állapotát mutatják be.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/kozelet/2026/11/krausz-ferenc-alapitvany-kutatas-hong-kong-navracsics",
+          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/11/magyar-gazdasag-allapot-kapitany-karman-ipar-gdp-kisker",
           "scope": "belfold"
         },
         {
-          "text": "Egy akkualkatrész-gyárral kapcsolatos problémák miatt bírságot szabtak ki, és a gyártást is leállították.",
+          "text": "A spanyol exit poll eredmények szerint a szocialisták megbuktak, és hatalmas fordulatra lehet számítani.",
+          "source": "VG.hu",
+          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/11/spanyol-valasztasok-exit-poll",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Az első mandátumbecslések alapján a spanyol Néppárt és a radikális jobboldali Vox együtt abszolút többséget szerezhet.",
+          "source": "VG.hu",
+          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/11/spanyol-valasztasok-exit-poll",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A BiztosDöntés.hu szakértői megvizsgálták, hogy valóban kisebb induló költséggel igényelhető-e a Wekerle Plusz hitel a kedvezményes kamaton túl.",
+          "source": "MFOR.hu",
+          "link": "https://mfor.hu/cikkek/szemelyes_penzugyek/tul-a-kedvezmenyes-kamaton-valoban-kisebb-indulo-koltseggel-igenyelheto-a-wekerle-plusz-hitel.html?utm_source=rss&utm_medium=referral",
+          "scope": "belfold"
+        },
+        {
+          "text": "Két feljelentés érkezett a szervezetek közt szétosztott 3 milliárd forint miatt, de a minisztérium szerint a pénzeket megalapozottan osztották ki.",
+          "source": "MFOR.hu",
+          "link": "https://mfor.hu/cikkek/kultura/ket-feljelentes-is-erkezett-a-miniszterium-szerint-megalapozottan-osztottak-ki-a-penzeket.html?utm_source=rss&utm_medium=referral",
+          "scope": "belfold"
+        },
+        {
+          "text": "Egy akkualkatrész-gyár körül sok gond adódott, ami bírságot eredményezett, és a gyártást is leállították.",
           "source": "MFOR.hu",
           "link": "https://mfor.hu/cikkek/vallalatok/sok-volt-a-gond-az-akkualkatresz-gyar-korul-ropult-a-birsag.html?utm_source=rss&utm_medium=referral",
           "scope": "belfold"
-        },
-        {
-          "text": "Visszaesés látszik a lakásbiztosításokban, így egyre kevésbé biztosítottak a magyar otthonok.",
-          "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/szemelyes_penzugyek/egyre-kevesbe-biztositottak-a-magyarok-otthonai.html?utm_source=rss&utm_medium=referral",
-          "scope": "belfold"
-        },
-        {
-          "text": "Ismét több ezer magyar dolgozónak veszett nyoma Ausztriában, ami a kint dolgozó magyarok számának visszaesését jelzi.",
-          "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/makro/ismet-tobb-ezer-magyar-dolgozonak-veszett-nyoma-ausztriaban.html?utm_source=rss&utm_medium=referral",
-          "scope": "belfold"
-        },
-        {
-          "text": "A spanyolországi választásokon a jobboldal győzelme átalakíthatja Brüsszel politikai erőviszonyait.",
-          "source": "VG.hu",
-          "link": "https://www.vg.hu/kozelet/2026/11/spanyol-valasztas-nunez-sanchez-brusszel-baloldal",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Megtévesztő lehet a megugró árbevétel, mivel ez önmagában nem feltétlenül jelent jobb vállalati teljesítményt.",
-          "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/vallalatok/megteveszto-lehet-ha-egy-cegnek-megugrik-az-arbevetele.html?utm_source=rss&utm_medium=referral",
-          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-11-29T14:04:42.829Z",
+      "updatedAt": "2026-11-29T22:07:52.487Z",
       "sourceLinks": [
         {
           "name": "VG.hu",
@@ -273,11 +303,10 @@
         },
         {
           "name": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/vallalatok/sok-volt-a-gond-az-akkualkatresz-gyar-korul-ropult-a-birsag.html?utm_source=rss&utm_medium=referral"
+          "link": "https://mfor.hu/cikkek/szemelyes_penzugyek/tul-a-kedvezmenyes-kamaton-valoban-kisebb-indulo-koltseggel-igenyelheto-a-wekerle-plusz-hitel.html?utm_source=rss&utm_medium=referral"
         }
       ],
       "skipped": []
     }
-  },
-  "fxUpdatedAt": "2026-11-29T17:34:13.780Z"
+  }
 }
