@@ -1,99 +1,107 @@
 {
-  "generatedAt": "2026-12-04T05:50:44.267Z",
+  "generatedAt": "2026-12-04T22:26:17.660Z",
   "fx": {
-    "rate": 369.276,
-    "date": "2026-12-04T16:46:23.000Z",
+    "rate": 369.17,
+    "date": "2026-12-04T22:21:31.000Z",
     "source": "Yahoo Finance"
   },
   "categories": {
     "politika": {
       "items": [
         {
-          "text": "A közlekedési és beruházási minisztérium hűtlen kezelés gyanúja miatt tett feljelentést a Fudan Alapítvány költései kapcsán.",
-          "source": "24.hu",
-          "link": "https://24.hu/kozelet/2026/12/04/fudan-alapitvany-kozlekedesi-miniszterium-hutlen-kezeles-trunk-tamas/",
+          "text": "Hathavi letöltendő börtönbüntetésre ítélték Donald Trump volt nemzetbiztonsági tanácsadóját, John Boltont.",
+          "source": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/04/hathonapi-bortonre-iteltek-boltont-trump-volt-tanacsadojat",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Republikánus és demokrata szenátorok bírálták az Nvidia vezérigazgatóját egy élőben közvetített kongresszusi meghallgatáson.",
+          "source": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/04/jensen-huang-szenatus-meghallgatas-nvidia-kongresszus-egyesult-allamok-kina",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Viták alakultak ki a Fidesz és Magyar Péter között az Orbán Viktor által elrendeltnek mondott kilépési stopról.",
+          "source": "Telex",
+          "link": "https://telex.hu/belfold/2026/12/04/fidesz-kilepesi-stop-orban-magyar",
           "scope": "belfold"
         },
         {
-          "text": "Különösen nagy vagyoni hátrányt okozó hűtlen kezelés gyanúja miatt nyomoz a rendőrség a veszprémi önkormányzat ingatlaneladásai ügyeiben.",
-          "source": "HVG",
-          "link": "https://hvg.hu/360/20261204_hvg-veszprem-aranyosvolgy-epitkezes-nyomozas-sesztak-miklos-mihalovics-peter-szivek-norbert",
+          "text": "Fél évre tilossá vált a Kreon és a Pangrol nevű hasnyálmirigy-gyógyszerek országból történő kivitele.",
+          "source": "Telex",
+          "link": "https://telex.hu/belfold/2026/12/04/szombattol-tilos-kivinni-az-orszagbol-ezt-a-ket-hasnyalmirigy-gyogyszert",
           "scope": "belfold"
         },
         {
-          "text": "Tomin Szilvia tagadja, hogy egy kocsiban egyeztetett volna Fürcht Pállal a Schadl–Völner-ügyről.",
+          "text": "A Fitch nemzetközi hitelminősítő stabilra javította Magyarország adósbesorolásához kapcsolt kilátását.",
           "source": "HVG",
-          "link": "https://hvg.hu/itthon/20261204_tomin-szilvia-tagadja-hogy-egy-kocsiban-egyeztetett-volna-furcht-pallal-a-volner-schadl-ugyrol",
+          "link": "https://hvg.hu/gazdasag/20261204_fitch-2026-december-minosites",
           "scope": "belfold"
         },
         {
-          "text": "Továbbra is vizsgálja a rendőrség az augusztus 20-i állami ünnepség körül felmerült mutyigyanút.",
+          "text": "Az osztrák közmédiának nyilatkozva Baka András a korábbi, nem jogállami rendszer felszámolásának fontosságáról beszélt.",
           "source": "HVG",
-          "link": "https://hvg.hu/itthon/20261204_rendorseg-nyomozas-augusztus-20-allami-unnepseg-mutyigyanu",
+          "link": "https://hvg.hu/itthon/20261204_baka-andras-osztrak-kozmedia-orf-jogallamisag",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-04T05:50:35.965Z",
+      "updatedAt": "2026-12-04T22:25:58.956Z",
       "sourceLinks": [
         {
+          "name": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/04/hathonapi-bortonre-iteltek-boltont-trump-volt-tanacsadojat"
+        },
+        {
           "name": "24.hu",
-          "link": "https://24.hu/ajandek/2026/12/04/kisvarda-mikulas-posta/"
+          "link": "https://24.hu/sport/2026/12/04/kezilabda-europa-bajnoksag-norvegia-romania/"
         },
         {
           "name": "HVG",
-          "link": "https://hvg.hu/cegauto/20261204_irany-1975-periszkopos-szuperritka-lamborghini-countach-lp400-elado"
+          "link": "https://hvg.hu/gazdasag/20261204_fitch-2026-december-minosites"
         }
       ],
-      "skipped": [
-        "Telex"
-      ]
+      "skipped": []
     },
     "sport": {
       "items": [
         {
-          "text": "Golovin Vlagyimir szövetségi kapitány értékelése szerint a magyar női kézilabda-válogatott pontot sem érdemelt a Montenegró elleni Európa-bajnoki nyitómérkőzésen.",
+          "text": "Távozik posztjáról a nehéz pénzügyi helyzetbe került Győri Audi ETO KC női kézilabdaklub két ügyvezetője és sportigazgatója, Görbicz Anita.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/03/darabosak-voltunk-kapitanyi-ertekeles-a-noi-kezilanda-eb-t-nyito-vereseg-utan",
+          "link": "https://infostart.hu/sport/2026/12/04/tavozik-gorbicz-anita-es-a-gyori-eto-ket-ugyvezetoje",
           "scope": "belfold"
         },
         {
-          "text": "A bronzérmes magyar női kézilabda-válogatott 33-28-as vereséget szenvedett Montenegrótól a kontinensviadal csoportkörének csütörtöki nyitónapján.",
+          "text": "Egy futballszurkoló vesztette életét a brazil FC Santos és Botafogo szimpatizánsainak összecsapásában.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/03/siman-kikapott-elso-eb-meccsen-montenegrotol-a-noi-kezilabda-valogatott",
+          "link": "https://infostart.hu/sport/2026/12/04/verontasba-torkollott-a-santos-es-a-botafogo-szurkoloinak-osszecsapasa",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Virgil van Dijk csapatkapitány a Liverpool klubmúzeumába lát ogatott Szoboszlai Dominikkal és Kerkez Milosssal.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/04/virgil-van-dijk-muzeumba-vitte-szoboszlai-dominikot-es-kerkez-milost",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Az MVM Zrt. tájékoztatása szerint november 30-án lejárt a szponzorációs szerződése a Ferencvárossal.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/04/kihatral-a-ferencvaros-mogul-egy-eros-szponzor",
           "scope": "belfold"
         },
         {
-          "text": "A Ferencváros 1-0-ra legyőzte a vendég Kispest-Honvédot a labdarúgó OTP Bank Liga elhalasztott és csütörtökön pótolt mérkőzésén, ezzel átvéve a vezetést a tabellán.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/03/labdarugo-nb-i-visszatert-az-elre-a-ferencvaros",
+          "text": "Székesfehérvár polgármestere, Cser-Palkovics András közlése alapján egyetlen pályázat érkezett a Videoton megvásárlására, amit egy magyar befektető nyújthatott be.",
+          "source": "Nemzeti Sport",
+          "link": "https://www.nemzetisport.hu/labdarugo-nb-ii/2026/12/egyetlen-palyazat-erkezett-magyar-befekteto-veheti-meg-a-videotont",
           "scope": "belfold"
-        },
-        {
-          "text": "A tekvondó nevű koreai gyökerű harcművészet felkerült az UNESCO szellemi kulturális örökség listájára.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/03/eszak-korea-megszerezte-amit-del-korea-is-akart",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Az orvosi vizsgálatok után a Barcelona játékosa, Lamine Yamal idén már nem léphet pályára.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/03/lamine-yamal-iden-mar-nem-jatszhat",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A FIFPro nevű szervezet 14 napos, szezon utáni teljes pihenőidőszakot szorgalmaz minden profi labdarúgó számára.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/03/a-profi-futballistak-szervezete-kethetes-teljes-pihenot-szeretne",
-          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-04T05:50:37.583Z",
+      "updatedAt": "2026-12-04T22:26:02.839Z",
       "sourceLinks": [
         {
           "name": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/03/darabosak-voltunk-kapitanyi-ertekeles-a-noi-kezilanda-eb-t-nyito-vereseg-utan"
+          "link": "https://infostart.hu/sport/2026/12/04/tavozik-gorbicz-anita-es-a-gyori-eto-ket-ugyvezetoje"
         },
         {
           "name": "Nemzeti Sport",
@@ -111,34 +119,40 @@
           "scope": "kulfold"
         },
         {
-          "text": "Nagyon bonyolult ügy a TikTok európai részlegének felvásárlása.",
+          "text": "Az Európai Űrügynökség a Gaia űrtávcső 11 éves mérései alapján 2,8 milliárd égitestről tett közzé adatokat, a munkában magyar kutatók is jelentős szerepet vállaltak.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/03/a-gaia-urtavcso-meresei-alapjan-28-milliard-egitestrol-tettek-kozze-adatokat",
+          "scope": "belfold"
+        },
+        {
+          "text": "Egy egyetemi kutatás szerint a hozzáférhető mesterségesintelligencia-modellek egy kép alapján képesek felismerni a pikkelysömört és annak súlyosságát.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/01/az-ai-egeszen-kitunoen-kepes-diagnosztizalni-ezt-a-borbetegseget",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Az NMHH figyelmeztetést adott ki a mobiltelefonok selejtezésével kapcsolatos óriási változások miatt.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/tech/2026/12/01/selejtezi-mobiljat-oriasi-valtozas-jon",
+          "scope": "belfold"
+        },
+        {
+          "text": "Törvényhozók állítása szerint az Nvidia nem tudja megfelelően ellenőrizni, hogy ki használja a chipjeit.",
           "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167548/nagyon-bonyolult-ugy-a-tiktok-europai-reszlegenek-felvasarlasa",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Szűts Tamás, az Állatorvostudományi Egyetem Biológiai Intézete Zoológiai Tanszékének tudományos főmunkatársa beszélt a részletekről az InfoRádióban.",
-          "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/11/30/az-ugropokok-is-almodnak-de-mi-vagyunk-a-veszelyesebbek",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Egyed Balázs biológus-genetikus, igazságügyi genetikai szakértő az InfoRádióban elmondta, hogy a DNS-teszteket áruló cégek sokszoros áron adják tovább az érzékeny információkat gyógyszercégeknek vagy biztosító társaságoknak.",
-          "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/11/29/kihez-kerul-a-dns-unk-figyelmeztet-a-genetikai-szakerto",
+          "link": "https://sg.hu/cikkek/it-tech/167575/torvenyhozok-szerint-az-nvidia-nem-tudja-megfeleloen-ellenorizni-ki-hasznalja-a-",
           "scope": "kulfold"
         }
       ],
-      "engine": "extractive",
-      "updatedAt": "2026-12-04T05:50:37.896Z",
+      "engine": "gemini",
+      "updatedAt": "2026-12-04T22:26:06.242Z",
       "sourceLinks": [
         {
           "name": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167587/azonnali-titkositasi-fejlesztesekre-van-szukseg-az-mi-fejlodese-miatt"
+          "link": "https://sg.hu/cikkek/it-tech/167600/jensen-huang-nem-emlekszem-nem-tudom"
         },
         {
           "name": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/03/a-gaia-urtavcso-meresei-alapjan-28-milliard-egitestrol-tettek-kozze-adatokat"
+          "link": "https://infostart.hu/tudomany/2026/12/04/mar-egy-embermagassagnyit-emelt-a-varos-egy-reszen-a-napolyi-obol-egyik-haborgo-kalderavulkanja"
         }
       ],
       "skipped": []
@@ -146,46 +160,52 @@
     "gazdasag": {
       "items": [
         {
-          "text": "Magyarországon jelentős üzemanyag- és földgáz-áremelkedést okozhat az uniós szén-dioxid-kibocsátáskereskedelmi rendszer kiterjesztése.",
+          "text": "Az Európai Unió újabb szankciókat fogadott el Oroszországgal szemben, és további büntetőintézkedéseket is kilátásba helyezett a béketárgyalások kikényszerítése érdekében.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/uzlet/20261204/benzinarsokk-razhatja-meg-magyarorszagot-kuszobon-a-magyarok-millioit-erinto-szigoritas-881052",
-          "scope": "belfold"
+          "link": "https://www.portfolio.hu/global/20261204/ujabb-szankciokkal-csap-oda-oroszorszagnak-az-europai-unio-881556",
+          "scope": "kulfold"
         },
         {
-          "text": "Csütörtökön gyengülésnek indult a forint, az euró jegyzése kora délután a 370-es szintet közelítette.",
+          "text": "A Fitch Ratings hitelminősítő negatívról stabilra javította Magyarország adósosztályzatának kilátását, fenntartva az eddigi BBB besorolást.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/deviza/20261203/gyengulesnek-indult-a-forint-ujra-kozel-a-370-es-euro-880940",
+          "link": "https://www.portfolio.hu/gazdasag/20261204/harom-a-magyar-igazsag-a-fitch-is-megajandekozott-minket-881548",
           "scope": "belfold"
         },
         {
-          "text": "Novemberben átlagosan több mint három százalékkal drágábban cseréltek gazdát a használt gépjárművek a tavalyi év azonos időszakához képest.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/04/meg-tobb-havi-fizetest-visznek-el-a-hasznalt-autok-adatok",
+          "text": "Szombattól kereskedelmi forgalmazás keretében tilos kivinni Magyarországról a Kreon és a Pangrol gyógyszereket az esetleges ellátási zavarok elkerülése érdekében.",
+          "source": "Portfolio.hu",
+          "link": "https://www.portfolio.hu/gazdasag/20261204/rendkivuli-dontest-hoztak-ket-gyogyszert-tilos-kivinni-magyarorszagrol-szombattol-881554",
           "scope": "belfold"
         },
         {
-          "text": "Az aszály ellenére elegendő magyar hal lesz a karácsonyi asztalon, a tavalyihoz közeli árakon.",
+          "text": "Enyhén csökkentek a technológiai részvények az Egyesült Államokban az OpenAI várthoz képest alacsonyabb negyedéves bevételeiről szóló hírek nyomán.",
+          "source": "Portfolio.hu",
+          "link": "https://www.portfolio.hu/uzlet/20261204/csunya-minuszban-a-nasdaq-de-van-hova-menekulni-881230",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Októberben a kiskereskedelem forgalmának volumene naptárhatástól megtisztítva 3,8 százalékkal meghaladta az előző év azonos időszakában mért értéket.",
           "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/04/a-karacsonyi-menu-egyik-kedvence-iden-sem-kerulhet-sokkal-tobbe",
+          "link": "https://infostart.hu/gazdasag/2026/12/04/hasit-a-fogyasztas-tobb-elelmiszer-es-uzemanyag-fogyott-ksh-adatok",
           "scope": "belfold"
         },
         {
-          "text": "Az MBH Elemzési Centrum az idei évre 1,8 százalékos, míg jövőre 2,4 százalékos GDP-növekedést valószínűsít.",
+          "text": "Az aszály súlyos hatásai miatt a magyar mezőgazdaság kibocsátási értéke 19 százalékkal maradt el 2026-ban az előző évitől.",
           "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/03/mbh-elemzesi-centrum-egyaltalan-nem-kizart-hogy-teljesul-a-kormany-inflacios-novekedesi-es-hianycelja",
+          "link": "https://infostart.hu/gazdasag/2026/12/04/brutalis-visszaeses-itt-vannak-a-borzaszto-aszaly-kovetkezmenyei-szamokban",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-04T05:50:40.270Z",
+      "updatedAt": "2026-12-04T22:26:11.871Z",
       "sourceLinks": [
         {
           "name": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/global/20261204/baj-van-az-ukran-raketaprogrammal-50-eves-szerzodest-rugnak-fel-az-oroszok-hireink-az-orosz-ukran-haborurol-penteken-881214"
+          "link": "https://www.portfolio.hu/global/20261204/ujabb-szankciokkal-csap-oda-oroszorszagnak-az-europai-unio-881556"
         },
         {
           "name": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/04/meg-tobb-havi-fizetest-visznek-el-a-hasznalt-autok-adatok"
+          "link": "https://infostart.hu/gazdasag/2026/12/04/elfogyhat-a-gaz-a-tel-vegere-komoly-veszelyre-figyelmeztet-pletser-tamas"
         }
       ],
       "skipped": []
@@ -193,24 +213,24 @@
     "kornyezet": {
       "items": [
         {
-          "text": "A novemberi globális felmelegedés mértéke 2,05 Celsius-fokkal haladta meg az iparosodás előtti szintet, ami a korábbi előrejelzések szerint csak a 2030-as években volt várható.",
+          "text": "Az El Niño szélsőséges időjárási jelenségei legalább 2027 márciusáig fennmaradnak, és 80 százalék az esélye annak, hogy májusig is kitartanak.",
           "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/03/2030-as-evekig-nem-vart-rekordhoseget-ert-el-a-globalis-felmelegedes-novemberben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "link": "https://qubit.hu/2026/12/04/hoseg-aszaly-es-aradasok-el-nino-szelsoseges-idojarasi-jelensegei-2027-majusaig-is-velunk-maradhatnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         },
         {
-          "text": "Áramütés következtében elpusztult Bulgáriában az a kerecsensólyom, amelyet tavaly Magyarországon lőttek meg, majd a felépülése után a természetvédők átadtak a bolgár szakembereknek.",
+          "text": "Huszonhét év után befejezte misszióját a NASA Terra nevű földmegfigyelő műholdja, amelynek fedélzeti rendszereit januárban állítják le.",
           "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/03/aramutes-aldozata-lett-bulgariaban-monika-a-magyarorszagon-meglott-majd-megmentett-kerecsensolyom?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "link": "https://qubit.hu/2026/12/04/hat-honapra-terveztek-huszonhet-ev-utan-fejezte-be-missziojat-a-terra-a-nasa-foldmegfigyelo-muholdja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-04T05:50:41.295Z",
+      "updatedAt": "2026-12-04T22:26:14.755Z",
       "sourceLinks": [
         {
           "name": "Qubit",
-          "link": "https://qubit.hu/2026/12/03/az-europai-bizottsag-penzbuntetessel-sujthatja-a-metat-mert-az-nem-bant-eleg-szigoruan-az-online-csalokkal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "link": "https://qubit.hu/2026/12/04/hoseg-aszaly-es-aradasok-el-nino-szelsoseges-idojarasi-jelensegei-2027-majusaig-is-velunk-maradhatnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ],
       "skipped": [
@@ -220,32 +240,38 @@
     "vilaggazdasag": {
       "items": [
         {
-          "text": "A Vajda-Papír több mint 10 százalékos áremelést jelentett be a vécépapírok és papírtörlők piacán a megváltozott költségek miatt.",
+          "text": "A forint erősödött, aminek köszönhetően az euró árfolyama ismét 370 forint alá süllyedt.",
+          "source": "MFOR.hu",
+          "link": "https://mfor.hu/cikkek/makro/erosodott-a-forint-ismet-370-alatt-az-euroarfolyam.html?utm_source=rss&utm_medium=referral",
+          "scope": "belfold"
+        },
+        {
+          "text": "Kína új döntése értelmében 2028 végéig határozott meg egy fontos, tömegeket érintő magyarországi határidőt.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/ezert-jon-aremeles-jon-a-vecepapiroknal-es-a-papirtorloknel-elmondta-a-nagy-magyar-gyarto-az-okokat-ezeket-nem-birjak-az-europai-gyartok-sem",
+          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/kina-vizum-magyarorszag-intezkedes-dontes",
           "scope": "belfold"
         },
         {
-          "text": "A Spar Magyarország ígérete szerint nem drágítja a hústermékeket az árrésstop kivezetését követően.",
-          "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/makro/a-spar-is-fogadalmat-tett-az-arresstop-kivezetesenek-alkalmabol.html?utm_source=rss&utm_medium=referral",
+          "text": "December 31-én végleg bezárja magyarországi gyárát egy külföldi multinacionális vállalat, törölve az országot a stratégiájából.",
+          "source": "VG.hu",
+          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/nippon-paper-magyarorszag-leallas-strategia-akkumulator",
           "scope": "belfold"
         },
         {
-          "text": "December 8-tól ismét a piaci árak határozzák meg a kínálatot a nagy magyar élelmiszerláncokban az árrésstop megszűnése után.",
-          "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/makro/megszolalt-az-egyik-legnagyobb-magyar-elelmiszerlanc-ez-var-rank-az-arresstop-kivezetese-utan.html?utm_source=rss&utm_medium=referral",
+          "text": "A gyárbezárás egyik meghatározó oka az autóipar jelenlegi gyenge teljesítménye.",
+          "source": "VG.hu",
+          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/nippon-paper-magyarorszag-leallas-strategia-akkumulator",
           "scope": "belfold"
         },
         {
-          "text": "A magyar forint jelentős árfolyammozgáson ment keresztül a nap végén, ami ismét a gyengülési irányba mutat.",
+          "text": "Jelentősen csökkent a tejtermékek és a gyümölcsök ára a hazai boltokban az elmúlt időszakhoz képest.",
           "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/befektetes/ijeszto-palyara-kerult-a-forint-a-nap-vegere.html?utm_source=rss&utm_medium=referral",
+          "link": "https://mfor.hu/cikkek/makro/nagyot-zuhant-a-tejtermekek-ara-a-boltokban.html?utm_source=rss&utm_medium=referral",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-04T05:50:44.169Z",
+      "updatedAt": "2026-12-04T22:26:17.569Z",
       "sourceLinks": [
         {
           "name": "VG.hu",
@@ -253,11 +279,10 @@
         },
         {
           "name": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/makro/a-spar-is-fogadalmat-tett-az-arresstop-kivezetesenek-alkalmabol.html?utm_source=rss&utm_medium=referral"
+          "link": "https://mfor.hu/cikkek/kozerdeku/megjelent-a-varva-vart-jogszabaly-az-elektromos-rollerekrol.html?utm_source=rss&utm_medium=referral"
         }
       ],
       "skipped": []
     }
-  },
-  "fxUpdatedAt": "2026-12-04T16:46:25.648Z"
+  }
 }
