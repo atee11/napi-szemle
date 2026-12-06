@@ -1,52 +1,58 @@
 {
-  "generatedAt": "2026-12-06T14:17:52.150Z",
+  "generatedAt": "2026-12-06T22:19:38.303Z",
   "fx": {
-    "rate": 369.17,
-    "date": "2026-12-04T22:28:10.000Z",
+    "rate": 368.95,
+    "date": "2026-12-06T22:18:11.000Z",
     "source": "Yahoo Finance"
   },
   "categories": {
     "politika": {
       "items": [
         {
-          "text": "A Reform UK egyik vezető politikusa kitiltaná Meghan Markle-t Nagy-Britanniából.",
+          "text": "Vitézy Dávid beszámolója szerint 390 millió euróból villamosítják és korszerűsítik a Szentgotthárd és Graz közötti vasútvonalat 2030-ig.",
           "source": "Telex",
-          "link": "https://telex.hu/kulfold/2026/12/06/meghan-markle-kiutasitas-nagy-britannia-reform-uk-robert-jenrick",
+          "link": "https://telex.hu/kulfold/2026/12/06/villamositjak-a-szentgotthard-es-graz-kozotti-vasutvonalat",
+          "scope": "belfold"
+        },
+        {
+          "text": "Egy amerikai admirális tájékoztatása szerint Kína először fogott el egy rakétát az űrből bevetett fegyverrel.",
+          "source": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/06/kina-eloszor-fogott-el-raketat-egy-urbol-bevetett-fegyverrel-egy-amerikai-admiralis-szerint",
           "scope": "kulfold"
         },
         {
-          "text": "A Fidesz nyilatkozata szerint Orbán Gáspár csupán parancsokat teljesítő fiatal katonatiszt volt a csádi misszió kapcsán.",
-          "source": "HVG",
-          "link": "https://hvg.hu/itthon/20261206_fidesz-reakcio-csadi-misszio-orban-gaspar-csak-egy-parancsokat-teljesito-fiatal-katonatiszt-volt",
-          "scope": "belfold"
+          "text": "A CIA igazgatója, John Ratcliffe nyilatkozata alapján Vlagyimir Putyint félretájékoztatják az orosz-ukrán háború állásáról.",
+          "source": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/06/a-cia-igazgatoja-szerint-putyint-felretajekoztatjak-az-orosz-ukran-haboru-alakulasarol",
+          "scope": "kulfold"
         },
         {
-          "text": "Magyar Péter bejelentette egy országépítési alap létrehozását nagy állami beruházások finanszírozására.",
-          "source": "HVG",
-          "link": "https://hvg.hu/gazdasag/20261206_magyar-peter-es-a-new-deal-mihez-adod-a-penzed-ha-beszallsz",
-          "scope": "belfold"
+          "text": "Gadi Ejzenkot négy órával a határidő lejárta előtt megalakította Izrael új kormánykoalícióját.",
+          "source": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/06/eisenkot-izrael-koalicios-kormany-bejelentes",
+          "scope": "kulfold"
         },
         {
-          "text": "A többszörös olimpiai aranyérmes dzsúdós, Teddy Riner bejelentkezett a francia elnöki tisztségért.",
+          "text": "Marine Le Pen Rómában találkozott Giorgia Melonival, ahol megerősítették politikai szövetségüket.",
           "source": "HVG",
-          "link": "https://hvg.hu/360/20261206_202649-teddy-riner-francia-valasztas-dzsudo",
+          "link": "https://hvg.hu/vilag/20261206_marine-le-pen-francia-szelsojobb-roma-giorgia-meloni-olaszorszag-roma",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-06T14:17:41.256Z",
+      "updatedAt": "2026-12-06T22:19:30.949Z",
       "sourceLinks": [
         {
           "name": "Telex",
-          "link": "https://telex.hu/after/2026/12/06/huw-edwards-bbc-dokumentumfilm"
+          "link": "https://telex.hu/kulfold/2026/12/06/villamositjak-a-szentgotthard-es-graz-kozotti-vasutvonalat"
         },
         {
           "name": "24.hu",
-          "link": "https://24.hu/tudomany/2026/12/06/irorszag-nagy-britannia-fuggetlenseg/"
+          "link": "https://24.hu/sport/foci/2026/12/06/nb-16-fordulo-zte-gyor-felcsut-vasas-honved-fradi/"
         },
         {
           "name": "HVG",
-          "link": "https://hvg.hu/gazdasag/20261206_otp-csanyi-peter-oroszorszag"
+          "link": "https://hvg.hu/vilag/20261206_marine-le-pen-francia-szelsojobb-roma-giorgia-meloni-olaszorszag-roma"
         }
       ],
       "skipped": []
@@ -54,48 +60,48 @@
     "sport": {
       "items": [
         {
-          "text": "András Csabát, a Bad Homburg magyar válogatott asztaliteniszezőjét választották november hónap legjobb játékosának a német férfi Bundesligában.",
+          "text": "A 2028-as labdarúgó Európa-bajnokság selejtezőjében a magyar válogatott Görögország, Ukrajna, Kazahsztán és Liechtenstein csapataival került egy csoportba.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/06/eb-selejtezo-marco-rossi-is-ertekelte-a-sorsolast",
+          "scope": "belfold"
+        },
+        {
+          "text": "Belfastban kisorsolták a 2028-as labdarúgó Európa-bajnokság selejtezőcsoportjait, ahol a magyar válogatott a második kalapból kapott ellenfeleket.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/06/eb-sorsolas-eloben-ellenfeleket-kap-a-magyar-labdarugo-valogatott",
+          "scope": "belfold"
+        },
+        {
+          "text": "A Red Bull versenyzője, Max Verstappen győzelmével zárult a Forma-1-es szezon az Abu-Dzabi Nagydíjon.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/06/abu-dzabi-nagydij-verstappen-gyozelmevel-zarult-a-szezon",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A német férfi asztalitenisz Bundesliga novemberi hónap legjobb játékosává választották a magyar válogatott András Csabát.",
           "source": "Infostart Sport",
           "link": "https://infostart.hu/sport/2026/12/06/egy-magyar-a-november-legjobbja-a-bundesligaban",
           "scope": "belfold"
         },
         {
-          "text": "Vasárnap este Belfastban sorsolják ki a 2028-as labdarúgó Európa-bajnokság selejtezőinek csoportjait, ahol a második kalapból várja ellenfeleit a magyar válogatott.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/06/sok-minden-eldol-ma-este-a-magyar-futball-valogatott-jovojevel-kapcsolatban",
-          "scope": "belfold"
-        },
-        {
-          "text": "Kós Hubert 1:44.40 perces világcsúccsal, címét megvédve aranyérmet nyert 200 méteres hátúszásban a pekingi rövidpályás világbajnokságon.",
+          "text": "Kós Hubert világcsúccsal és címét megvédve aranyérmet nyert 200 méteres hátúszásban a pekingi rövidpályás világbajnokságon.",
           "source": "Infostart Sport",
           "link": "https://infostart.hu/sport/2026/12/06/rovidpalyas-uszo-vb-kos-hubert-vilagcsuccsal-aranyermes-200-meter-haton",
-          "scope": "belfold"
-        },
-        {
-          "text": "A magyar női kézilabda-válogatott 30-30-as döntetlent játszott Szlovéniával az Európa-bajnokság nagyváradi csoportjának második fordulójában.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/05/maximum-a-remenykedesre-eleg-dontetlen-a-szlovenok-ellen",
-          "scope": "belfold"
-        },
-        {
-          "text": "Antonelli vezet a két Red Bull előtt az Abu-dzabi Nagydíjon, miután az olasz versenyző már a rajtnál átvette a vezetést.",
-          "source": "Nemzeti Sport",
-          "link": "https://www.nemzetisport.hu/f1/2026/12/hadjar-megszerzi-az-elso-gyozelmet-a-red-bull-vagy-a-mclaren-orulhet-a-vegen-abu-dzabi-nagydij-verseny",
           "scope": "kulfold"
         },
         {
-          "text": "Raphinha a Barcelona játékosaként elérte a 100 gólos mérföldkövet, amellyel a brazil labdarúgók rangsorában Ronaldinhót már megelőzte.",
+          "text": "Az FTC magabiztos, háromgólos győzelmet aratott Kispesten a bajnoki mérkőzésen.",
           "source": "Nemzeti Sport",
-          "link": "https://www.nemzetisport.hu/spanyol-labdarugas/2026/12/barcelona-a-100-golos-raphinha-ronaldinhot-mar-megelozte-neymar-sincs-messze",
-          "scope": "kulfold"
+          "link": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/12/ez-sima-volt-az-ftc-remek-elso-felidei-jatekanak-koszonhetoen-harom-gollal-nyert-kispesten",
+          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-06T14:17:43.446Z",
+      "updatedAt": "2026-12-06T22:19:32.430Z",
       "sourceLinks": [
         {
           "name": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/06/egy-magyar-a-november-legjobbja-a-bundesligaban"
+          "link": "https://infostart.hu/sport/2026/12/06/eb-selejtezo-marco-rossi-is-ertekelte-a-sorsolast"
         },
         {
           "name": "Nemzeti Sport",
@@ -113,21 +119,21 @@
           "scope": "kulfold"
         },
         {
-          "text": "Az MI6 vezetője szerint mechanizmusokat kell találni a mesterséges intelligencia emberi ellenőrzés alatt tartására.",
+          "text": "Az MI6 vezetője szerint mechanizmusokra van szükség ahhoz, hogy az emberi ellenőrzés alatt maradjon a mesterséges intelligencia.",
           "source": "Infostart Tudomány",
           "link": "https://infostart.hu/tudomany/2026/12/06/a-brit-titkosszolgalat-feje-az-mi-miatt-aggodik",
           "scope": "kulfold"
         },
         {
-          "text": "Kínai kutatók olyan sapkát fejlesztettek ki, amely enyhe áramütéssel segíti a tanulást és csökkenti a depressziót.",
-          "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/06/nyugtato-tanulast-segito-elektrosokk-a-sapkaban",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Egy kutatás szerint a magyarok nagy többsége nem akar vagy nem tud digitális detoxot tartani.",
+          "text": "A magyar lakosság nagy többsége nem akar vagy nem tud időnként digitális detoxot tartani okoseszközeitől.",
           "source": "Infostart Tudomány",
           "link": "https://infostart.hu/tudomany/2026/12/06/hiaba-nem-tesz-jot-a-magyarok-nem-akarnak-elszakadni-okoseszkozeiktol",
+          "scope": "belfold"
+        },
+        {
+          "text": "Nyilvánosságra hozták Magyarország Epidemiológiai Atlaszát, amelyet bekapcsolnak az európai rendszerbe is.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/05/kesz-a-magyar-jarvanyatlasz-be-is-kapcsoljak-az-europaiba",
           "scope": "belfold"
         },
         {
@@ -138,7 +144,7 @@
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-06T14:17:46.623Z",
+      "updatedAt": "2026-12-06T22:19:33.657Z",
       "sourceLinks": [
         {
           "name": "SG.hu",
@@ -154,52 +160,52 @@
     "gazdasag": {
       "items": [
         {
-          "text": "Az Európai Bizottság kohéziós jelentése szerint Magyarország ukrán határ menti térségében az egy főre jutó GDP 2023-ban csupán az országos átlag 57,9 százaléka volt.",
+          "text": "A szlovén választók a vasárnapi népszavazáson elutasították a kormány által támogatott gazdasági reformcsomagot.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/unios-forrasok/20261206/komoly-figyelmeztetes-egy-brusszeli-jelentes-magyarorszagnak-a-tobb-ezer-milliardos-eu-penze-felhasznalasa-elott-881458",
+          "link": "https://www.portfolio.hu/global/20261206/nem-kernek-a-szlovenok-a-gazdasagi-reformcsomagbol-881740",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Az Egyesült Államok Igazságügyi Minisztériuma szerint nincs bizonyíték arra, hogy az Nvidia vezérigazgatója bűncselekményt követett volna el csúcskategóriás chipek Kínába csempészése miatt.",
+          "source": "Portfolio.hu",
+          "link": "https://www.portfolio.hu/befektetes/20261206/megszolalt-az-amerikai-igazsagugyi-miniszter-nincs-bizonyitek-arra-hogy-az-nvidia-vezere-buncselekmenyt-kovetett-volna-el-881736",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Havi bázison az elmúlt öt év legnagyobb keresletcsökkenését hozta a november a hazai lakáspiacon az Ingatlan.com adatai szerint.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/06/aki-lakast-akar-eladni-annak-most-mar-mas-szabalyokhoz-kell-alkalmazkodnia",
           "scope": "belfold"
         },
         {
-          "text": "A Flextronics International Kft. konzultációs folyamatot kezdeményezett a sárvári telephelyét érintő létszámcsökkentésről a Vas Megyei Kormányhivatalnál.",
+          "text": "A jövő évi adócsomag rendelkezése értelmében 2027-től a bankok és befektetési szolgáltatók évente jelentik a NAV-nak a tartós befektetési számlák adatait.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/06/a-tartos-befektetesi-szamlakat-erinto-valtozasok-is-vannak-az-adocsomagban-a-szakerto-elmagyarazza",
+          "scope": "belfold"
+        },
+        {
+          "text": "A Flextronics International Kft. konzultációs folyamatot kezdeményezett a sárvári telephelyét érintő létszámcsökkentésről.",
           "source": "Infostart Gazdaság",
           "link": "https://infostart.hu/gazdasag/2026/12/05/fajdalmas-munkaugyi-dontest-jeleztek-vas-megyeben-pszichologusra-is-szukseg-lehet",
           "scope": "belfold"
         },
         {
-          "text": "Az állam 1,98 milliárd forintos tőkeemeléssel 50 százalékos tulajdonrészt szerzett a Budapesti Közlekedési Központban az Országos Közlekedési Központon keresztül.",
+          "text": "Az állam 1,98 milliárd forintos tőkeemeléssel 50 százalékos tulajdonrészt szerzett a Budapesti Közlekedési Központban.",
           "source": "Infostart Gazdaság",
           "link": "https://infostart.hu/gazdasag/2026/12/05/reszben-allamositottak-budapest-kozlekedeset",
           "scope": "belfold"
-        },
-        {
-          "text": "A Fitch Ratings nemzetközi hitelminősítő stabilra javította Magyarország BBB szintű hosszú távú államadós-besorolásának kilátását.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/05/lelkendezik-a-magyar-penzugyminiszter",
-          "scope": "belfold"
-        },
-        {
-          "text": "A Scope Ratings hitelminősítő CCC-szintre rontotta a részben Matolcsy Ádám érdekeltségébe tartozó SkyGreen Buildings Kft. besorolását és kötvényeit.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/05/tovabb-dol-a-matolcsy-domino",
-          "scope": "belfold"
-        },
-        {
-          "text": "A Google kifizette a Heureka Groupnak azt a 10 millió eurós kártérítést, amelyet a Prágai Városi Bíróság ítélt meg a vállalatnak.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/06/karteritest-fizetett-a-google-a-magyarorszagon-is-nepszeru-szolgaltatonak",
-          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-06T14:17:48.603Z",
+      "updatedAt": "2026-12-06T22:19:35.755Z",
       "sourceLinks": [
         {
           "name": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/befektetes/20261206/igy-kezdj-bele-a-tozsdei-grafikonelemzesbe-dijmentes-interaktiv-eloadas-427828"
+          "link": "https://www.portfolio.hu/global/20261206/iden-nem-lesz-vege-a-haborunak-egyre-veszelyesebb-az-uzemanyaghiany-moszkvaban-hireink-az-orosz-ukran-haborurol-vasarnap-881676"
         },
         {
           "name": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/06/karteritest-fizetett-a-google-a-magyarorszagon-is-nepszeru-szolgaltatonak"
+          "link": "https://infostart.hu/gazdasag/2026/12/06/aki-lakast-akar-eladni-annak-most-mar-mas-szabalyokhoz-kell-alkalmazkodnia"
         }
       ],
       "skipped": []
@@ -207,32 +213,26 @@
     "kornyezet": {
       "items": [
         {
-          "text": "A legújabb kutatások szerint a csecsemőkorban bevitt cukor mennyisége évtizedekkel később, hetvenéves korban is befolyásolhatja a szervezet öregedési folyamatait.",
+          "text": "A legújabb kutatások szerint a csecsemőkorban bevitt cukor mennyisége évtizedekkel később, hetvenéves korban is befolyásolhatja a test öregedési folyamatait.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/06/hetveneves-korban-is-szamit-hogy-mit-ettel-masfel-evesen-ugyhogy-csak-csinjan-a-cukorral?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         },
         {
-          "text": "Az Anil Menon NASA-orvosasztronauta által tervezett űrben futandó maraton a memphisi gyermekkórház javára gyűjt adományokat.",
+          "text": "Az Anil Menon NASA orvos-asztronauta által az űrben teljesítendő maratonfutás célja, hogy gyűjtést szervezzen egy memphisi gyermekkórház javára.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/05/maratonfutasra-keszul-az-urben-a-nasa-orvos-asztronautaja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         },
         {
-          "text": "Az előrejelzések alapján az El Niño szélsőséges időjárási jelenségei legalább 2027 márciusáig fennmaradnak, és 80 százalék az esély arra, hogy májusig is kitartanak.",
+          "text": "Az El Niño nevű időjárási jelenség hatásai a legfrissebb előrejelzések szerint legalább 2027 márciusáig, de akár májusig is velünk maradhatnak.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/04/hoseg-aszaly-es-aradasok-el-nino-szelsoseges-idojarasi-jelensegei-2027-majusaig-is-velunk-maradhatnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Egy eddig rejtve maradt, genfi lakásban talált Rodin-szobrot, A Gondolkodót 4-7 millió svájci frankos becsértékkel bocsátják árverésre.",
-          "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/04/egy-genfi-lakasban-talaltak-egy-gondolkodot-gyorsan-el-is-arverezik?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-06T14:17:50.830Z",
+      "updatedAt": "2026-12-06T22:19:36.997Z",
       "sourceLinks": [
         {
           "name": "Qubit",
@@ -246,26 +246,32 @@
     "vilaggazdasag": {
       "items": [
         {
-          "text": "Csányi Péter egy szingapúri lapnak adott interjúban beszélt az OTP oroszországi kivonulásának lehetséges időpontjáról és a geopolitikai nyomásról.",
+          "text": "A Budapesti Értéktőzsde árfolyamadatai tizenöt perces késleltetéssel érhetők el a szolgáltatásban.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/csanyi-peter-otp-helyzete-csanyi-sandor-oroszorszag",
+          "link": "https://www.vg.hu/reszvenyek",
+          "scope": "belfold"
+        },
+        {
+          "text": "Frissültek a Világgazdaság általános szerződési feltételei a felhasználók számára.",
+          "source": "VG.hu",
+          "link": "https://www.vg.hu/altalanos-szerzodesi-feltetelek",
+          "scope": "belfold"
+        },
+        {
+          "text": "A mesterséges intelligencia alkalmazása jelenleg jelentős kérdéseket vet fel az európai egészségügyben.",
+          "source": "VG.hu",
+          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/egeszsegugy-mesterseges-intelligencia-europai-rendszer",
           "scope": "kulfold"
         },
         {
-          "text": "Az OTP Csoport nehéz döntés előtt áll az oroszországi profit és a balti terjeszkedés mérlegelése miatt.",
-          "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/vallalatok/orosz-profit-vagy-balti-terjeszkedes--nehez-dontes-elott-all-az-otp-csoport.html?utm_source=rss&utm_medium=referral",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Csányi Péter váratlanul őszintén vallott az OTP helyzetéről, és kitrt arra is, hogy egy kérdésben nagyon nem értenek egyet Csányi Sándorral.",
+          "text": "Az árrésstop megszűnése miatt változások várhatók az élelmiszerárakban a boltokban a karácsonyi időszak előtt.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/csanyi-peter-otp-helyzete-csanyi-sandor-oroszorszag",
+          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/arresstop-kivezetes-december-8-boltok-aremelkedes",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-06T14:17:51.813Z",
+      "updatedAt": "2026-12-06T22:19:38.098Z",
       "sourceLinks": [
         {
           "name": "VG.hu",
@@ -273,11 +279,10 @@
         },
         {
           "name": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/kulpolitika/zelenszkijt-ismet-kihagytak-a-nagyhatalmak-a-targyalasbol-.html?utm_source=rss&utm_medium=referral"
+          "link": "https://mfor.hu/cikkek/agrarium/kostolt-mar-bort-amely-10-ezer-meter-magasan-keszul.html?utm_source=rss&utm_medium=referral"
         }
       ],
       "skipped": []
     }
-  },
-  "fxUpdatedAt": "2026-12-06T16:15:11.982Z"
+  }
 }
