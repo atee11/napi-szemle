@@ -1,101 +1,99 @@
 {
-  "generatedAt": "2026-12-10T20:45:34.214Z",
+  "generatedAt": "2026-12-12T20:33:16.892Z",
   "fx": {
     "rate": 367.49,
-    "date": "2026-12-11T22:28:09.000Z",
+    "date": "2026-12-11T22:25:45.000Z",
     "source": "Yahoo Finance"
   },
   "categories": {
     "politika": {
       "items": [
         {
-          "text": "Magyar Péter a nyilvánosságra hozott titkosszolgálati jelentéssel kapcsolatban úgy nyilatkozott, hogy az érintetteknek örökre el kell tűnniük a közéletből, ha a benne foglaltak igazak.",
-          "source": "Telex",
-          "link": "https://telex.hu/belfold/2026/12/10/magyar-peter-titkosszolgalati-jelentesek-allamvedelmi-hivatal",
-          "scope": "belfold"
-        },
-        {
-          "text": "Az izraeli parlament bizalmat szavazott Gadi Ejzenkot koalíciós kormányának, ezzel Netanjahu távozik a hatalomból.",
-          "source": "Telex",
-          "link": "https://telex.hu/kulfold/2026/12/10/izrael-kormanyalakitas-knesszet-szavazas-gadi-ejzenkot-benjamin-netanjahu",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Közel hat év börtönbüntetésre ítélték Oleg Roldugin orosz oknyomozó újságírót.",
-          "source": "Telex",
-          "link": "https://telex.hu/kulfold/2026/12/10/oleg-roldugin-6-ev-bortonbuntetes-oroszorszag-oknyomozo-ujsagiro",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A kormány bejelentette, hogy az erőforrások hatékonyabb felhasználása érdekében megszüntet tizenöt külképviseletet, köztük a csádi nagykövetséget.",
+          "text": "Tüntetést tartottak a börtönben lévő Hankó Balázs és Varga-Bajusz Veronika támogatására.",
           "source": "24.hu",
-          "link": "https://24.hu/belfold/2026/12/10/bezarjak-a-csadi-magyar-nagykovetseget/",
+          "link": "https://24.hu/belfold/2026/12/12/nka-botrany-hanko-balazs-tuntetes/",
           "scope": "belfold"
         },
         {
-          "text": "Drónnal támadták meg a kolumbiai elnök helikopterét, a merényletben egy ember életét vesztette.",
+          "text": "Forsthoffer Ágnes ellenzi a kormány azon tervét, amely a balatonfüredi légimentő bázis megszüntetését vagy elköltöztetését célozza.",
+          "source": "24.hu",
+          "link": "https://24.hu/belfold/2026/12/12/forsthoffer-agnes-balatonfured-legimento-bazis/",
+          "scope": "belfold"
+        },
+        {
+          "text": "Szimpátiatüntetést szerveztek a letartóztatott Hankóért és Varga-Bajuszért, amelyen felolvasták a miniszter börtönben írt levelét is.",
           "source": "HVG",
-          "link": "https://hvg.hu/vilag/20261210_kolumbia-helikopter-abelardo-de-la-espriella-drontamadas-halal",
-          "scope": "kulfold"
+          "link": "https://hvg.hu/itthon/20261212_nka-ugy-szimpatiatuntetes-hanko-balazs-varga-bajusz-veronika",
+          "scope": "belfold"
+        },
+        {
+          "text": "A Tisza politikusa, Forsthoffer Ágnes felszólalt a balatonfüredi légimentő bázis áthelyezési terve ellen.",
+          "source": "HVG",
+          "link": "https://hvg.hu/itthon/20261212_forsthoffer-agnes-balatonfured-legimento-bazis-athelyezes",
+          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-10T20:45:11.364Z",
+      "updatedAt": "2026-12-12T20:33:10.932Z",
       "sourceLinks": [
         {
-          "name": "Telex",
-          "link": "https://telex.hu/belfold/2026/12/10/magyar-peter-titkosszolgalati-jelentesek-allamvedelmi-hivatal"
-        },
-        {
           "name": "24.hu",
-          "link": "https://24.hu/kultura/2026/12/10/reading-rave-konyv-olvasas/"
+          "link": "https://24.hu/sport/foci/2026/12/12/la-liga-spanyol-foci-fc-barcelona-malaga/"
         },
         {
           "name": "HVG",
-          "link": "https://hvg.hu/vilag/20261210_izrael-miniszterelnok-gadi-ejzenkot-benjamin-netanjahu-kneszet"
+          "link": "https://hvg.hu/itthon/20261212_nka-ugy-szimpatiatuntetes-hanko-balazs-varga-bajusz-veronika"
         }
       ],
-      "skipped": []
+      "skipped": [
+        "Telex"
+      ]
     },
     "sport": {
       "items": [
         {
-          "text": "Az olimpiai bajnok Kós Hubert is részt vesz a Nemzetközi Úszóliga december 19-i évzáró eseményén.",
+          "text": "A magyar női kézilabda-válogatott fantasztikus játékkal győzte le a román csapatot a kolozsvári Európa-bajnokságon.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/10/all-star-gala-van-meg-egy-ket-hossza-kos-hubertnek",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Sajtóhírek szerint a Liverpool hatalmas összegért elengedheti Szoboszlai Dominikot a Real Madridhoz, ha sikerül megszerezniük a kiszemeltjeiket.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/10/a-liverpool-hajlando-eladni-szoboszlait-a-real-madridnak-januarban-ha",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Január 11-én rendezik meg a 69. Az év sportolója gálát, amelyet ezúttal a Testnevelési Egyetemen tartanak meg az Operaház helyett.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/10/opera-utan-tf-igy-alakul-at-az-ev-sportoloja-gala",
+          "link": "https://infostart.hu/sport/2026/12/12/kettobol-ketto-ismet-remekelt-a-noi-kezilabda-valogatott-megvertuk-a-romanokat-is",
           "scope": "belfold"
         },
         {
-          "text": "A Nemzetközi Automobil-szövetség jóváhagyta a V8-as motorformula 2030-as bevezetését a Forma-1-ben.",
+          "text": "A FIFA idén nem adja át a békedíjat, és a vitatott elismerés sorsáról szóló döntést 2027-ig elhalasztották.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/10/visszater-a-v8-as-motorok-hasznalatahoz-a-forma-1",
+          "link": "https://infostart.hu/sport/2026/12/12/egyelore-senki-sem-lep-donald-trump-nyomaba",
           "scope": "kulfold"
         },
         {
-          "text": "A magyar női kézilabda-válogatott 32-24-re győzte le a spanyol csapatot a kolozsvári Európa-bajnokság középdöntőjének első mérkőzésén.",
+          "text": "Szoboszlai Dominik és Kerkez Milos is visszakerült a Liverpool kezdő tizenegyébe a Leeds United elleni mérkőzésen.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/10/noi-kezilabda-europa-bajnoksag-magabiztos-magyar-gyozelem-a-spanyolok-ellen",
+          "link": "https://infostart.hu/sport/2026/12/12/elo-liverpool-leeds-visszatertek-a-magyarok-a-kezdo-tizenegybe",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Pásztor Flóra nagyszerű vívással ezüstérmet nyert a tőrözők sanghaji világkupa-versenyén.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/12/pasztor-flora-ezustermes-sanghajban",
+          "scope": "belfold"
+        },
+        {
+          "text": "A Chelsea labdarúgóklub három klasszis jobbhátvédet is kiszemelt magának a jövőre nézve.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/12/kiderult-melyik-posztra-keres-legintenzivebben-uj-jatekost-a-chelsea",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A Vasas a 95. percben elért öngóllal egyenlített az Újpest elleni labdarúgó-mérkőzésen.",
+          "source": "Nemzeti Sport",
+          "link": "https://www.nemzetisport.hu/merkozes/20261212-vasas-fc-ujpest-fc/elo",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-10T20:45:18.353Z",
+      "updatedAt": "2026-12-12T20:33:12.303Z",
       "sourceLinks": [
         {
           "name": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/10/all-star-gala-van-meg-egy-ket-hossza-kos-hubertnek"
+          "link": "https://infostart.hu/sport/2026/12/12/kettobol-ketto-ismet-remekelt-a-noi-kezilabda-valogatott-megvertuk-a-romanokat-is"
         },
         {
           "name": "Nemzeti Sport",
@@ -107,46 +105,46 @@
     "technologia": {
       "items": [
         {
-          "text": "Európán keresztül próbálják meg kijátszani az amerikai chipviták korlátozásait a kínai csempészek.",
+          "text": "A The Game Awards gáláján nyolc díjat nyert a GTA VI, amelyet az év játékának választottak.",
+          "source": "SG.hu",
+          "link": "https://sg.hu/cikkek/jatek/167678/nyolc-dijat-nyert-a-gta-vi-az-ev-jatekanak-valasztottak-a-the-game-awards-galan",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Európán keresztül próbálják kijátszani az amerikai korlátozásokat a kínai chipcsempészek.",
           "source": "SG.hu",
           "link": "https://sg.hu/cikkek/it-tech/167666/europan-keresztul-probaljak-kijatszani-az-amerikai-korlatozasokat-a-kinai-chipcs",
           "scope": "kulfold"
         },
         {
-          "text": "A ChatGPT huszonkilencezer üzenetet váltott egy kanadai iskolai mészárlás elkövetőjével.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167672/a-chatgpt-29-ezer-uzenetet-valtott-a-kanadai-iskolai-meszarlas-elkovetojevel",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Korlátozott bevezetést indít önvezető szoftveréhez a Rivian.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/auto/167662/a-rivian-elinditja-az-onvezeto-szoftverenek-korlatozott-bevezeteset",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Az Nvidia bejelentése szerint egy dollárra csökkenti Jensen Huang vezérigazgató fizetését.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167659/az-nvidia-1-dollarra-csokkenti-jensen-huang-fizeteset",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Magyarországi szerverről terjesztettek kártevőket hackerek, miután feltörték egy számítástechnikai gyártó weboldalát.",
+          "text": "Soron kívüli, kritikus sebezhetőséget javító biztonsági frissítést adott ki a Microsoft a Windows-alapú kiszolgálókhoz.",
           "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/tech/2026/12/09/magyarorszagi-szerverrol-terjedt-a-virus",
-          "scope": "belfold"
+          "link": "https://infostart.hu/tudomany/2026/12/11/nem-varta-meg-a-kovetkezo-frissitesi-napot-a-microsoft-surgos-javitast-adott-ki",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Új, a csalók elleni védelmet erősítő funkcióval bővíti a WhatsApp csevegőalkalmazást a fejlesztő.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/tech/2026/12/11/riaszt-az-app-ha-a-csalo-becsap",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A Kaspersky jelentése szerint jelentősen nőtt a gyárilag rosszindulatú szoftverrel fertőzött androidos eszközök száma.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/tech/2026/12/11/sok-a-gyarilag-fertozott-androidos-eszkoz-a-kaspersky-szerint",
+          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-10T20:45:19.445Z",
+      "updatedAt": "2026-12-12T20:33:13.253Z",
       "sourceLinks": [
         {
           "name": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167666/europan-keresztul-probaljak-kijatszani-az-amerikai-korlatozasokat-a-kinai-chipcs"
+          "link": "https://sg.hu/cikkek/jatek/167678/nyolc-dijat-nyert-a-gta-vi-az-ev-jatekanak-valasztottak-a-the-game-awards-galan"
         },
         {
           "name": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/10/iszonyatos-hajraban-vannak-a-csapadekfelhok-az-egesz-eves-hatralek-utan"
+          "link": "https://infostart.hu/tudomany/2026/12/11/nem-varta-meg-a-kovetkezo-frissitesi-napot-a-microsoft-surgos-javitast-adott-ki"
         }
       ],
       "skipped": []
@@ -154,52 +152,52 @@
     "gazdasag": {
       "items": [
         {
-          "text": "A várakozásoknak megfelelően kamatot emelt a Fed, és a jövő évre további két kamatemelést vetített előre.",
+          "text": "Miniszteri kezdeményezésre váratlanul módosult a magyar szélerőmű-pályázat, mivel az eredményhirdetés előtt kihúzták az egyik legnépszerűbb helyszínt a kiírásból.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/uzlet/20261210/egyre-jobban-szakadnak-az-amerikai-tozsdek-mar-a-felelemindex-is-bejelzett-882678",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Az Európai Unió tagállamainak és az Európai Parlamentnek a tárgyalói előzetes megállapodásra jutottak a digitális euró bevezetésének jogi keretéről.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/10/uj-fizetoeszkoz-erkezhet-europaba-2029-ben",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Az Európai Unió Tanácsa véglegesen jóváhagyta az uniós metánkibocsátási rendelet célzott módosításait, két évvel elhalasztva bizonyos előírások alkalmazását.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/10/szennyezes-eldobott-egy-kulcsfontossagu-hataridot-az-eu",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Az Egyesült Államokban és Montenegróban is új leányvállalatot alapít a 4iG Nyrt.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/10/amerikaban-es-montenegroban-is-uj-ceget-alapit-a-4ig",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Határozott beruházási fordulatot, valamint a gazdaság hatékonyságának és versenyképességének növelését sürgette a jegybank elnöke.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/10/varga-mihaly-surgeto-uzenetet-kuldott",
+          "link": "https://www.portfolio.hu/gazdasag/20261212/varatlan-fordulat-a-magyar-szeltenderen-az-eredmenyhirdetes-elott-kihuztak-az-egyik-legnepszerubb-helyszint-883258",
           "scope": "belfold"
         },
         {
-          "text": "Benyújtotta Magyarország új, négyéves költségvetési tervét a kormány az Európai Bizottságnak.",
+          "text": "A Hajdú-Bihar Megyei Kormányhivatal műszaki bizottságának hatósága helyszíni ellenőrzést tartott az EVE Power Hungary debreceni akkumulátorgyárának beruházásán, ahol nem állapított meg szabálytalanságot.",
           "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/10/uj-palyat-jelolt-ki-a-kormany-megkuldtek-a-tervet-brusszelnek",
+          "link": "https://infostart.hu/gazdasag/2026/12/11/helyszini-ellenorzest-tartottak-a-debreceni-akkumulatorgyarnal-erre-jutottak",
+          "scope": "belfold"
+        },
+        {
+          "text": "Az Európai Unió Tanácsa elfogadta a túlzott hiányra vonatkozó eljárás keretében Magyarországra vonatkozó határozatokat, miután hivatalosan megállapították, hogy az ország nem teljesítette adeficit-eljárás feltételeit.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/11/orokolt-hiany-uj-terv-igy-reagalt-az-eu-dontesere-a-penzugyminiszter",
+          "scope": "belfold"
+        },
+        {
+          "text": "Októberben az építőipari termelés volumene a nyers adatok szerint 3,0 százalékkal, munkanappal kiigazítva pedig 5,0 százalékkal meghaladta az egy évvel korábbit a KSH adatai szerint.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/11/talpon-az-epitoipar-adatok-grafikon",
+          "scope": "belfold"
+        },
+        {
+          "text": "Novemberben Budapesten 0,5 százalékkal mérséklődtek a lakbérek az előző hónaphoz képest, folytatva a szeptember óta tartó csökkenő trendet.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/11/ennyibe-kerul-most-egy-alberlet-budapesten-van-ahol-mar-tizezrekkel-olcsobb",
+          "scope": "belfold"
+        },
+        {
+          "text": "A Nemzeti Adó- és Vámhivatal tájékoztatása szerint januártól a kisvállalkozások az ideinél kétmillió forinttal több bevételre tehetnek szert anélkül, hogy elveszítenék alanyi áfamentességüket.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/11/fontos-valtozas-jon-januartol-sok-kisvallalkozas-jarhat-jol-vele",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-10T20:45:25.879Z",
+      "updatedAt": "2026-12-12T20:33:14.883Z",
       "sourceLinks": [
         {
           "name": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/global/20261210/veget-ert-egy-korszak-uj-miniszterelnoke-van-izraelnek-882940"
+          "link": "https://www.portfolio.hu/gazdasag/20261212/friss-hoterkep-erkezett-mar-az-ejjel-megkezdodhet-a-havazas-883264"
         },
         {
           "name": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/10/uj-fizetoeszkoz-erkezhet-europaba-2029-ben"
+          "link": "https://infostart.hu/gazdasag/2026/12/11/helyszini-ellenorzest-tartottak-a-debreceni-akkumulatorgyarnal-erre-jutottak"
         }
       ],
       "skipped": []
@@ -207,18 +205,36 @@
     "kornyezet": {
       "items": [
         {
-          "text": "A megadott cikkek között nem szerepel olyan hír, amely a környezetvédelem témaköréhez kapcsolódna.",
+          "text": "Koncz Péter ökológus idén megjelent könyvében személyes történeteken keresztül mutatja be a tudományos kutatások hátterét.",
           "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/10/ingyenes-online-szuloi-trening-indul-a-gyermekek-egeszseges-mobilhasznalataert?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "link": "https://qubit.hu/2026/12/12/okologia-egyes-szam-elso-szemelyben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "belfold"
+        },
+        {
+          "text": "Kutatók kiderítették, hogy a hosszúszárnyú bálnák hatalmas úszóikat hűtőradiátorként használhatják a túlhevülés elkerülésére a meleg vizekben.",
+          "source": "Qubit",
+          "link": "https://qubit.hu/2026/12/11/hutoradiatorkent-hasznalhatjak-hatalmas-uszoikat-a-hosszuszarnyu-balnak?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Az elmúlt két évtizedben tíz százalékkal gyengülhetett az Atlanti-óceán fő áramlási rendszere az óceán melegedése és a grönlandi jégtakaró olvadása miatt.",
+          "source": "Qubit",
+          "link": "https://qubit.hu/2026/12/11/egyre-tobb-bizonyitek-utal-arra-hogy-gyengul-az-europa-eghajlatat-enyhito-oceani-aramlas?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Elekes Péter önkéntes civil adattudós nyilvános adatok alapján elemezte a magyarországi tájban található víz helyzetét és annak helyben tartási lehetőségeit.",
+          "source": "Qubit",
+          "link": "https://qubit.hu/2026/12/11/civil-adattudos-hianypotlo-elemzese-hasonlitja-ossze-a-kormanyprogram-igereteit-a-vizorzok-valosagaval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-10T20:45:32.461Z",
+      "updatedAt": "2026-12-12T20:33:15.802Z",
       "sourceLinks": [
         {
           "name": "Qubit",
-          "link": "https://qubit.hu/2026/12/10/ingyenes-online-szuloi-trening-indul-a-gyermekek-egeszseges-mobilhasznalataert?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "link": "https://qubit.hu/2026/12/12/okologia-egyes-szam-elso-szemelyben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ],
       "skipped": [
@@ -228,56 +244,49 @@
     "vilaggazdasag": {
       "items": [
         {
-          "text": "Ursula von der Leyen bejelentette, hogy 2029-től nem tölti be újra az Európai Bizottság elnöki tisztségét.",
+          "text": "Közvetlenül az eredményhirdetés előtt összeomlott Kapitány Istvánék szélerőmű-tendere.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/ursula-von-der-leyen-bejelentes-2029-europai-bizottsag",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Ursula von der Leyen bejelentése értelmében 2029-től más vezeti majd az Európai Uniót.",
-          "source": "VG.hu",
-          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/ursula-von-der-leyen-bejelentes-2029-europai-bizottsag",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Ausztriában a nehéz gazdasági helyzet és az államadósság megfékezése miatt nyugdíjkorhatár-emelés várható.",
-          "source": "VG.hu",
-          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/osztrak-koltsegvetesi-tanacs-allamadossag-2030-rekord",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A Mol jelenlegi tervei szerint idén sem tervezi a növekedési tempó lassítását az olajrészvény.",
-          "source": "VG.hu",
-          "link": "https://www.vg.hu/penz-es-tokepiac/2026/12/mol-olajreszveny-celar-osztalek-nis-elemzes-2027",
+          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/telex-kapitany-istvan-szeltender-eredmenyhirdetes",
           "scope": "belfold"
         },
         {
-          "text": "A MÁV 93 svájci motorvonat beszerzésére kapott jóváhagyást, amelyek karbantartása 26 milliárddal olcsóbb lesz.",
+          "text": "A Mavirnak lépnie kellett, mert valósággal falja az áramot az egyik magyar térség.",
+          "source": "VG.hu",
+          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/aram-mavir-alallomas-debrecen-catl",
+          "scope": "belfold"
+        },
+        {
+          "text": "Társadalmi egyeztetést indítanak a lehetséges 365 napos autópálya-matricáról.",
           "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/kozerdeku/zold-utat-kapott-93-svajci-motorvonat-beszerzese-a-mav-nal.html?utm_source=rss&utm_medium=referral",
+          "link": "https://mfor.hu/cikkek/kozerdeku/lehet-hogy-lesz-365-napos-autopalya-matrica.html?utm_source=rss&utm_medium=referral",
           "scope": "belfold"
         },
         {
-          "text": "Budapest húszmilliárd forintos megtakarítást tervez díjemelésekkel és kiadáscsökkentéssel.",
+          "text": "Kiderült, hogy nemcsak a Wizz Airt, hanem több más légitársaságot is adatvédelmi incidens ért.",
           "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/kozelet/megvan-hogy-takarit-meg-huszmilliard-forintot-budapest.html?utm_source=rss&utm_medium=referral",
-          "scope": "belfold"
+          "link": "https://mfor.hu/cikkek/kozerdeku/kiderult-nem-csak-a-wizz-airt-erte-adatvedelmi-incidens-.html?utm_source=rss&utm_medium=referral",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Különös részletek derültek ki a felrobbant szerbiai hadiipari üzemről, amelynek termékei Ukrajnába is eljutottak.",
+          "source": "VG.hu",
+          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/szerb-robbanas-uzem-gyar-hadiipar-oroszorszag",
+          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-10T20:45:34.081Z",
+      "updatedAt": "2026-12-12T20:33:16.796Z",
       "sourceLinks": [
         {
           "name": "VG.hu",
-          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/ursula-von-der-leyen-bejelentes-2029-europai-bizottsag"
+          "link": "https://www.vg.hu/reszvenyek"
         },
         {
           "name": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/kulpolitika/megszoritast-jelentett-be-a-tisza-kormany.html?utm_source=rss&utm_medium=referral"
+          "link": "https://mfor.hu/cikkek/kozerdeku/a-szemunkkel-es-a-penztarcankkal-vasarolunk--de-mennyien-figyelnek-a-nebih-szupermenta-tesztjeire.html?utm_source=rss&utm_medium=referral"
         }
       ],
       "skipped": []
     }
-  },
-  "fxUpdatedAt": "2026-12-12T10:54:56.839Z"
+  }
 }
