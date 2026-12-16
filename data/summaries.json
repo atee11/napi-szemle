@@ -1,87 +1,107 @@
 {
-  "generatedAt": "2026-12-14T22:14:49.733Z",
+  "generatedAt": "2026-12-16T01:00:18.751Z",
   "fx": {
-    "rate": 368.45,
-    "date": "2026-12-15",
-    "source": "ECB referencia (Frankfurter.app) — tartalék"
+    "rate": 367.567,
+    "date": "2026-12-16T01:00:17.000Z",
+    "source": "Yahoo Finance"
   },
   "categories": {
     "politika": {
       "items": [
         {
-          "text": "Magyarország segítséget kért a NATO európai főparancsnokától az Oroszországból érkező kibertámadásokkal kapcsolatban budapesti látogatása során.",
-          "source": "24.hu",
-          "link": "https://24.hu/belfold/2026/12/14/nato-foparancsnok-alexus-grynkewich-haboru-interju-saceur-24extra/",
+          "text": "Egy nyilatkozat szerint Magyar Márton kétmillió-ötszázezer forintot adott kölcsön Bangó Sándornak, mert Máltára akart utazni.",
+          "source": "Telex",
+          "link": "https://telex.hu/belfold/2026/12/15/bango-sandor-magyar-marton-kolcson",
           "scope": "belfold"
         },
         {
-          "text": "Szijjártó Péter tevékenysége mellett az is kiderült, hogy Orbán Gáspár állandó bejárást kapott a külügyminisztériumba.",
+          "text": "Pesty László bocsánatkérést vár el Hegedűs Zsolttól, mivel sértőnek találja, hogy egy mondatban említették egy NER-propagandistával.",
           "source": "24.hu",
-          "link": "https://24.hu/belfold/2026/12/14/a-nap-legfontosabb-hirei-2026-december-14/",
+          "link": "https://24.hu/belfold/2026/12/15/pesty-laszlo-hegedus-zsolt-breking/",
           "scope": "belfold"
+        },
+        {
+          "text": "A Balásy Gyula érdekeltségébe tartozó Lounge Event kifizette az alvállalkozók negyedét, és a további teljesítések is folyamatosan zajlanak.",
+          "source": "24.hu",
+          "link": "https://24.hu/belfold/2026/12/15/lounge-event-balasy-gyula-alvallalkozo/",
+          "scope": "belfold"
+        },
+        {
+          "text": "A Tiborcz István érdekeltségébe tartozó Waberer’s visszafizeti a választások előtt kapott százmillió eurós hitelét a Magyar Fejlesztési Banknak.",
+          "source": "24.hu",
+          "link": "https://24.hu/fn/gazdasag/2026/12/15/waberers-visszafizetes-magyar-fejlesztesi-bank-kolcson/",
+          "scope": "belfold"
+        },
+        {
+          "text": "Igor Dodik lett a boszniai Szerb Köztársaság miniszterelnöke, és kormányprogramjának ismertetésekor jelezte, hogy folytatni kívánja apja politikáját.",
+          "source": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/15/milorad-dodik-fia-igor-dodik-lett-a-boszniai-szerb-koztarsasag-miniszterelnoke",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Vlagyimir Putyin videón jelentkezett be a G20-csúcsra, ahol letagadta az ukrajnai inváziót, míg Donald Trumpot a vámjai miatt kritizálták.",
+          "source": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/15/g20-miami-putyin-beszed-orosz-ukran-haboru-europai-unio-macron-merz-meloni",
+          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-14T22:14:38.462Z",
+      "updatedAt": "2026-12-16T01:00:09.999Z",
       "sourceLinks": [
         {
+          "name": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/15/dronbehatolas-figyelmeztetes-erdelyi-megyek"
+        },
+        {
           "name": "24.hu",
-          "link": "https://24.hu/sport/foci/2026/12/14/nb1-ftc-puskas-akademia-toon-raemaekers-szabadrugasgol/"
+          "link": "https://24.hu/sport/2026/12/15/noi-vizilabda-vilagkupa-hollandia-magyarorszag-cseh-sandor-nyilatkozat/"
         },
         {
           "name": "HVG",
-          "link": "https://hvg.hu/sport/20261214_magyar-noi-kezilabda-valogatott-europa-bajnoksag-dania-gyozelem-nyilatkozatok"
+          "link": "https://hvg.hu/vilag/20261215_vademeles-alex-pretti-minneapolis-emberoles-ice-hatarorseg"
         }
       ],
-      "skipped": [
-        "Telex"
-      ]
+      "skipped": []
     },
     "sport": {
       "items": [
         {
-          "text": "A magyar női kézilabda-válogatott 31-27-re legyőzte Dániát az Európa-bajnokság középdöntőjében Kolozsváron.",
+          "text": "A női kézilabda-válogatott szövetségi kapitányaként Golovin Vlagyimir a Norvégia elleni mérkőzésen ünnepelte 100. meccsét a kispadon.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/14/hatalmas-bravur-gyozelem-dania-ellen-a-kezilabda-eb-n",
+          "link": "https://infostart.hu/sport/2026/12/15/golovin-vlagyimir-felepitettuk-magunkat-az-europa-bajnoksagon",
           "scope": "belfold"
         },
         {
-          "text": "December 10-én nem kapták meg a fizetésüket a Győri Audi ETO KC női kézilabdacsapatának játékosai.",
+          "text": "Gyulay Zsolt, a Magyar Olimpiai Bizottság elnöke szerint bizonytalanná vált a vízilabda, az öttusa és a nyíltvízi úszás 2032-es olimpiai szereplése.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/14/decemberben-nem-kaptak-meg-a-fizetesuket-a-gyor-noi-kezilabdazoi",
+          "link": "https://infostart.hu/sport/2026/12/15/aggaszto-harom-magyar-sikersportag-olimpiai-szereplese-is-bizonytalanna-valt",
           "scope": "belfold"
         },
         {
-          "text": "A Ferrari Forma-1-es csapata bejelentette Frederic Vasseur csapatfőnök lemondásának elfogadását.",
+          "text": "A magyar válogatott bejutott a női kézilabda Európa-bajnokság elődöntőjébe, miután Dánia legyőzte Montenegrót a középdöntőben.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/14/lemondas-lett-a-helyzet-vege-a-legendas-forma-1-es-csapatnal",
+          "link": "https://infostart.hu/sport/2026/12/15/dania-elodontobe-kuldte-a-magyar-csapatot",
+          "scope": "belfold"
+        },
+        {
+          "text": "A francia és a svéd női kézilabda-válogatott 28–28-as döntetlent játszott az Európa-bajnokság középdöntőjében.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/15/oriasi-lehetoseget-szalasztottak-el-a-franciak-a-svedek-eb-alma-is-szertefoszlani-latszik",
           "scope": "kulfold"
         },
         {
-          "text": "A BBC a Bayern Münchenben játszó Harry Kane-t választotta az év sportszemélyiségének.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/14/25-ev-utan-ismet-angol-futballista-nyerte-el-a-bbc-dijat",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Rosszindulatú daganat miatt műtötték meg Lindsey Vonn olimpiai bajnok amerikai sízőt.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/14/ujabb-sokkolo-diagnozist-kapott-az-olimpiai-bajnok-megmutatta-mi-tortent-vele",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A Ferencváros otthon tartotta a három pontot a Puskás Akadémia elleni mérkőzésen.",
+          "text": "A Manchester City kiütéses győzelemmel, emberelőnyben jutott be a Ligakupa elődöntőjébe harmadosztályú ellenfelét legyőzve.",
           "source": "Nemzeti Sport",
-          "link": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/12/raemaekers-szabadrugasa-dontott-a-ferencvaros-otthon-tartotta-a-harom-pontot",
-          "scope": "belfold"
+          "link": "https://www.nemzetisport.hu/angol-labdarugas/2026/12/kiutessel-jutott-a-manchester-city-a-ligakupa-elodontobe",
+          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-14T22:14:43.560Z",
+      "updatedAt": "2026-12-16T01:00:11.396Z",
       "sourceLinks": [
         {
           "name": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/14/hatalmas-bravur-gyozelem-dania-ellen-a-kezilabda-eb-n"
+          "link": "https://infostart.hu/sport/2026/12/15/golovin-vlagyimir-felepitettuk-magunkat-az-europa-bajnoksagon"
         },
         {
           "name": "Nemzeti Sport",
@@ -93,52 +113,52 @@
     "technologia": {
       "items": [
         {
-          "text": "A Seagate előre értékesítette a következő évre tervezett teljes merevlemez-termelését.",
+          "text": "A holland kormány és a lakosság elégedetlen az Egyesült Államok Kína chipüzleteibe való beavatkozása miatt.",
           "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167714/a-seagate-mar-elore-eladta-a-teljes-jovo-evi-merevlemez-termeleset",
+          "link": "https://sg.hu/cikkek/it-tech/167722/a-hollandok-duhosek-az-egyesult-allamokra-amiert-az-beleszol-a-kinaval-kapcsolat",
           "scope": "kulfold"
         },
         {
-          "text": "A Mistral cég technológiája jelentősen, másodpercekre rövidítheti le az autók töréstesztjeinek szimulációját.",
+          "text": "A TikTok algoritmusa felerősítheti a tinédzser fiúk testképzavarait a vizsgált tartalomtípusok alapján.",
           "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/auto/167647/a-mistral-masodpercekre-roviditene-az-autok-torestesztjeinek-szimulaciojat",
+          "link": "https://sg.hu/cikkek/it-tech/167723/a-tiktok-algoritmusa-utvesztot-epit-a-tinedzser-fiuk-testkepzavaraibol",
           "scope": "kulfold"
         },
         {
-          "text": "A NASA újraindítással állította helyre a kapcsolatot a megszakadt kommunikációjú Voyager 1 szondával.",
+          "text": "Az ENSZ részletes jelentést mutatott be a mesterséges intelligencia gyermekeket érintő lehetséges káros hatásairól.",
           "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/tudomany/167711/megszakadt-a-voyager-1-kommunikacioja-a-nasa-ujrainditassal-allitotta-helyre-a-k",
+          "link": "https://sg.hu/cikkek/it-tech/167718/az-ensz-bemutatta-milyen-karokat-okozhat-a-mesterseges-intelligencia-a-gyermekek",
           "scope": "kulfold"
         },
         {
-          "text": "A Szegedi Tudományegyetem kutatói svájci együttműködésben pontosabb bőrgyógyászati diagnosztikai eljárások fejlesztésén dolgoznak.",
+          "text": "A finn elnök figyelmeztetése szerint akár fél éven belül is bekövetkezhet egy mesterséges intelligenciához kapcsolódó katasztrófa.",
+          "source": "SG.hu",
+          "link": "https://sg.hu/cikkek/it-tech/167715/a-finn-elnok-szerint-fel-even-belul-mi-katasztrofa-kovetkezhet-be",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A Szegedi Tudományegyetem kutatói a Lausanne-i Egyetemi Kórházzal együttműködve pontosabb bőrgyógyászati diagnosztikai eljárások fejlesztésén dolgoznak.",
           "source": "Infostart Tudomány",
           "link": "https://infostart.hu/tudomany/2026/12/14/szte-kutatas-ne-szorozzenek-tobbe-a-borgyogyaszok",
           "scope": "belfold"
         },
         {
-          "text": "Soron kívüli, kritikus sebezhetőséget javító biztonsági frissítést adott ki a Microsoft a Windows-alapú kiszolgálókhoz.",
+          "text": "Soron kívüli, kritikus biztonsági frissítést adott ki a Microsoft a Windows-alapú kiszolgálókat érintő sebezhetőség javítására.",
           "source": "Infostart Tudomány",
           "link": "https://infostart.hu/tudomany/2026/12/11/nem-varta-meg-a-kovetkezo-frissitesi-napot-a-microsoft-surgos-javitast-adott-ki",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A Kaspersky jelentése szerint jelentősen növekedett a gyárilag fertőzött, rosszindulatú szoftverrel ellátott androidos eszközök száma.",
-          "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/tech/2026/12/11/sok-a-gyarilag-fertozott-androidos-eszkoz-a-kaspersky-szerint",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-14T22:14:45.996Z",
+      "updatedAt": "2026-12-16T01:00:12.726Z",
       "sourceLinks": [
         {
           "name": "SG.hu",
-          "link": "https://sg.hu/cikkek/film/167636/teljesen-felesleges-lezaras-a-dune-harmadik-resz"
+          "link": "https://sg.hu/cikkek/it-tech/167722/a-hollandok-duhosek-az-egyesult-allamokra-amiert-az-beleszol-a-kinaval-kapcsolat"
         },
         {
           "name": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/14/szte-kutatas-ne-szorozzenek-tobbe-a-borgyogyaszok"
+          "link": "https://infostart.hu/tudomany/2026/12/15/gyonyoru-meteort-sikerult-megorokiteni-salgotarjan-felett-a-geminidak-tetozese-kozben"
         }
       ],
       "skipped": []
@@ -146,52 +166,46 @@
     "gazdasag": {
       "items": [
         {
-          "text": "A vezető amerikai tőzsdeindexek enyhe mínuszt jeleztek a kereskedés derekán, miközben az európai és a magyar tőzsdén pluszban voltak az indexek.",
+          "text": "Az MNB Monetáris Tanácsa változatlanul hagyta az alapkamatot a keddi ülésén.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/uzlet/20261214/zako-lett-a-vege-amerikaban-883396",
+          "link": "https://www.portfolio.hu/uzlet/20261215/estek-az-amerikai-tozsdek-883660",
+          "scope": "belfold"
+        },
+        {
+          "text": "A Magyar Energetikai és Közmű-szabályozási Hivatal közel 500 millió forintos bírságot szabott ki az ALTEO egyik leányvállalatára.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/15/komoly-birsaggal-sujtotta-az-alteo-leanyvallalatat-az-energiahivatal",
+          "scope": "belfold"
+        },
+        {
+          "text": "Három százalékkal csökkent a személyautók kötelező gépjármű-felelősségbiztosítási díja szeptember végén az előző év azonos időszakához képest.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/15/ideje-jobban-megnezniuk-az-autosoknak-az-apro-betus-reszeket",
+          "scope": "belfold"
+        },
+        {
+          "text": "2027 márciusában lezárul a Magyar Cetelem Bank beolvasztása a Cofidis Bankba.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/15/hamarosan-eltunik-ez-a-bank-amirol-minden-magyar-hallott-mar",
+          "scope": "belfold"
+        },
+        {
+          "text": "Enyhén estek az amerikai és az európai tőzsdék a legfrissebb gazdasági hírek hatására.",
+          "source": "Portfolio.hu",
+          "link": "https://www.portfolio.hu/uzlet/20261215/estek-az-amerikai-tozsdek-883660",
           "scope": "kulfold"
-        },
-        {
-          "text": "Virtuáliseszköz-szolgáltatói engedélyért folyamodott a brazil jegybankhoz az amerikai Circle Internet Group.",
-          "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/uzlet/20261214/braziliaban-terjeszkedik-a-circle-fintech-orias-883594",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Elfogadta az Országgyűlés a 2027-es költségvetést, amelyben a kormány 4,9 százalékos GDP-arányos hiánnyal számol.",
-          "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/gazdasag/20261214/tisza-kormany-elfogadtak-a-2027-es-koltsegvetest-nagy-atalakitas-keszul-az-egeszsegugyben-fogy-a-fidesz-883392",
-          "scope": "belfold"
-        },
-        {
-          "text": "A lakossági állampapír-piac bővítése nem prioritás, de az állam nem mond le a lakossági finanszírozásról.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/14/uj-allampapir-is-johet-jovore",
-          "scope": "belfold"
-        },
-        {
-          "text": "A Nemzetközi Valutaalap többnyire optimistán áll a kormány törekvéseihez, de látszanak kockázatok a költségvetési hiány alakulásában.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/14/realisak-e-a-kormany-euro-tervei-az-imf-meghozta-az-iteletet",
-          "scope": "belfold"
-        },
-        {
-          "text": "Az Építési Vállalkozók Országos Szövetségének elnöke szerint az építőipari adatok növekedése ellenére az érdemi fellendülésre még várni kell.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/14/ez-meg-nem-fellendules-a-melypont-kozeledik-evosz-ertekeles-a-pozitiv-epitoipari-adatok-utan",
-          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-14T22:14:47.627Z",
+      "updatedAt": "2026-12-16T01:00:16.669Z",
       "sourceLinks": [
         {
           "name": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/gazdasag/20261214/komoly-megbizatast-kapott-vitezy-david-magyar-petertol-883638"
+          "link": "https://www.portfolio.hu/uzlet/20261215/estek-az-amerikai-tozsdek-883660"
         },
         {
           "name": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/14/uj-allampapir-is-johet-jovore"
+          "link": "https://infostart.hu/gazdasag/2026/12/15/komoly-birsaggal-sujtotta-az-alteo-leanyvallalatat-az-energiahivatal"
         }
       ],
       "skipped": []
@@ -199,24 +213,24 @@
     "kornyezet": {
       "items": [
         {
-          "text": "A CitellusLIFE program keretében önkéntesek segítségével megkezdték az ürgék visszatelepítését a Kesznyéteni Tájvédelmi Körzetben.",
+          "text": "Kínai kutatók tudományosan igazolták, hogy a fű érintése a tenyérrel hatékony módszer a stressz oldására.",
           "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/14/az-urgetelepites-a-vedett-ragadozomadarak-mellett-a-gyepeknek-is-kedvez?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "scope": "belfold"
+          "link": "https://qubit.hu/2026/12/15/az-internet-regota-tudja-most-a-tudomany-is-igazolta-fogdoss-fuvet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "kulfold"
         },
         {
-          "text": "Rekordot döntött a magyarországi kerecsensólyom-állomány, az idén megfigyelt párokból 632 fióka kelt ki a tojásokból.",
+          "text": "A hírlevél beszámolt a világ legnagyobb vadátjárójáról, valamint életmentő szúnyogokról is.",
           "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/14/rekordnovekedesben-a-magyarorszagi-kerecsensolyom-allomany?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "scope": "belfold"
+          "link": "https://qubit.hu/2026/12/15/a-vilag-legnagyobb-vadatjaroja-eletmento-szunyogok-villanyautos-fordulat-az-eu-ban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-14T22:14:48.505Z",
+      "updatedAt": "2026-12-16T01:00:17.691Z",
       "sourceLinks": [
         {
           "name": "Qubit",
-          "link": "https://qubit.hu/2026/12/14/az-urgetelepites-a-vedett-ragadozomadarak-mellett-a-gyepeknek-is-kedvez?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "link": "https://qubit.hu/2026/12/15/merfoldko-a-rakszuresben-engedelyt-kapott-az-elso-verteszt-amely-egyszerre-tobb-tucat-raktipust-keres?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ],
       "skipped": [
@@ -226,38 +240,32 @@
     "vilaggazdasag": {
       "items": [
         {
-          "text": "Csányi Sándor az OTP-től és a Moltól is óriási jutalmat kapott, valamint kiderült az aranytartalék és az állampapírok titka is.",
+          "text": "Újabb hatalmas csapás érte az európai autóipart: két hónapra leáll a gigantikus gyár − négyezer dolgozó megélhetése van veszélyben a Stellantisnál.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/penz-es-tokepiac/2026/12/csanyi-sandor-reszveny-otp-mol-bankok-allampapir",
-          "scope": "belfold"
+          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/stellantis-melfi-leallas-autoipar-europa",
+          "scope": "kulfold"
         },
         {
-          "text": "A parlament közel 1000 milliárd forintnyi adóemelésről döntött, és a családoknak járó kedvezményeket is megnyirbálja a kormány.",
+          "text": "Elárulták a guruk, milyen részvényeket érdemes venni 2027-re: akár triplázni is lehet velük, de nem mindegy, hogy Micron vagy Moderna kerül a karácsonyfa alá.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/adoemeles-2027-es-koltsegvetes-tisza-kormany",
-          "scope": "belfold"
+          "link": "https://www.vg.hu/penz-es-tokepiac/2026/12/reszveny-sp-500-tozsde-2027-befektetes-celar-hozam",
+          "scope": "kulfold"
         },
         {
-          "text": "A Pénzügyminisztérium az adótervezési lehetőségek szűkítéséből 70 milliárd, a rehabilitációs hozzájárulás emeléséből pedig 35 milliárd forint többletbevétellel számol.",
-          "source": "VG.hu",
-          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/adoemeles-2027-es-koltsegvetes-tisza-kormany",
-          "scope": "belfold"
-        },
-        {
-          "text": "Megérkeztek a friss devizapiaci árfolyamok, amelyek alapján nem a hétfő volt a forint legerősebb napja.",
+          "text": "Közelebb került az uniós engedélyhez a Tesla vezetéstámogató rendszere.",
           "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/befektetes/nem-a-hetfo-volt-a-forint-nagy-napja-itt-van-mennyibe-kerul-az-euro.html?utm_source=rss&utm_medium=referral",
-          "scope": "belfold"
+          "link": "https://mfor.hu/cikkek/tudomany/kozelebb-kerult-az-unios-engedelyhez-a-tesla-vezetestamogato-rendszere.html?utm_source=rss&utm_medium=referral",
+          "scope": "kulfold"
         },
         {
-          "text": "A piaci elemzések szerint Európában lesz elég földgáz, így az ellátás miatt nem, csupán a gáz ára miatt kell aggódni.",
+          "text": "A magyar jogállamisági eljárás lezárása mellett szavazott az Európai Parlament.",
           "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/makro/nem-az-ellatas-csak-a-gaz-ara-miatt-kell-aggodni.html?utm_source=rss&utm_medium=referral",
+          "link": "https://mfor.hu/cikkek/kozelet/a-magyar-jogallamisagi-eljaras-lezarasa-mellett-szavazott-az-europai-parlament.html?utm_source=rss&utm_medium=referral",
           "scope": "kulfold"
         }
       ],
-      "engine": "gemini",
-      "updatedAt": "2026-12-14T22:14:49.666Z",
+      "engine": "extractive",
+      "updatedAt": "2026-12-16T01:00:18.656Z",
       "sourceLinks": [
         {
           "name": "VG.hu",
@@ -265,11 +273,10 @@
         },
         {
           "name": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/kulpolitika/az-orszaggyules-elnoke-reszvettaviratot-kuldott-a-szerb-torvenyhozasnak.html?utm_source=rss&utm_medium=referral"
+          "link": "https://mfor.hu/cikkek/makro/vege-a-mutyiknak-a-vissza-nem-teritendo-allami-tamogatasokkal.html?utm_source=rss&utm_medium=referral"
         }
       ],
       "skipped": []
     }
-  },
-  "fxUpdatedAt": "2026-12-16T00:58:19.370Z"
+  }
 }
