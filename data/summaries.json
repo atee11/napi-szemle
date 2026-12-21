@@ -1,40 +1,64 @@
 {
-  "generatedAt": "2026-12-20T19:12:50.802Z",
+  "generatedAt": "2026-12-21T12:50:31.530Z",
   "fx": {
-    "rate": 365.484,
-    "date": "2026-12-21T04:57:00.000Z",
+    "rate": 365.368,
+    "date": "2026-12-21T12:50:30.000Z",
     "source": "Yahoo Finance"
   },
   "categories": {
     "politika": {
       "items": [
         {
-          "text": "Az amerikai szenátus szigorító törvénycsomagot készít elő az Nvidia kínai csipeladásaira vonatkozóan.",
+          "text": "A parlamenti ülésen Magyar Péter napirend előtt szólalt fel, míg a miniszterelnök az elmúlt hónapok kormányzati teljesítményét értékelte.",
           "source": "Telex",
-          "link": "https://telex.hu/gazdasag/2026/12/20/nvidia-kinai-csipeladas-szigoritas-kongresszus-usa",
-          "scope": "kulfold"
+          "link": "https://telex.hu/belfold/2026/12/21/parlamenti-ules-kozvetites-lex-kubatov-oktatasi-egeszsegugyi-torvenyek",
+          "scope": "belfold"
         },
         {
-          "text": "A honvédelmi miniszter a magyar békefenntartóknak nyilatkozva könnyebb és vonzóbb katonai pályát ígért az új honvédelmi törvénycsomag keretében.",
-          "source": "Telex",
-          "link": "https://telex.hu/kulfold/2026/12/20/konnyebb-es-vonzobb-katonai-palyat-igert-magyar-peter-szarajevoban",
+          "text": "A parlamenti ülés kezdetén egy tavalyi fényképre hivatkozva kezdte meg felszólalását Magyar Péter.",
+          "source": "24.hu",
+          "link": "https://24.hu/belfold/2026/12/21/egy-tavalyi-fenykeppel-kezdte-felszolalasat-magyar-peter/",
+          "scope": "belfold"
+        },
+        {
+          "text": "Forsthoffer Ágnes tájékoztatást adott a rendelkezésére álló házelnöki adománykeret felhasználásáról.",
+          "source": "24.hu",
+          "link": "https://24.hu/belfold/2026/12/21/hazelnoki-adomanykeret/",
+          "scope": "belfold"
+        },
+        {
+          "text": "Az ombudsman vizsgálata szerint Lannert Judit megsértette a Nemzeti Közszolgálati Egyetem autonómiáját a hallgatók panaszai nyomán.",
+          "source": "24.hu",
+          "link": "https://24.hu/belfold/2026/12/21/aary-tamas-lajos-ombudsman-lannert-judit-nke-pedagoguskepzes/",
+          "scope": "belfold"
+        },
+        {
+          "text": "Az oktatási jogok biztosa megállapította, hogy Lannert Judit megsértette az egyetemi autonómiát a pedagógusképzéssel kapcsolatos intézkedések miatt.",
+          "source": "HVG",
+          "link": "https://hvg.hu/itthon/20261221_oktatasi-jogok-biztosa-oktatasi-gyermekugyi-miniszter-nemzeti-kozszolgalati-egyetem",
+          "scope": "belfold"
+        },
+        {
+          "text": "Az Országgyűlés kedden szavaz a miniszterelnöki felszólalások korlátozásáról.",
+          "source": "HVG",
+          "link": "https://hvg.hu/itthon/20261221_parlament-magyar-peter-napirend-elott-elo",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-20T19:12:38.025Z",
+      "updatedAt": "2026-12-21T12:50:13.993Z",
       "sourceLinks": [
         {
           "name": "Telex",
-          "link": "https://telex.hu/video/2026/12/20/bubek-orban-viktor-vege-rogan-schadl-stofa-gyorgy"
+          "link": "https://telex.hu/after/2026/12/21/teljes-a-2027-es-fishing-on-orfu-programja-presser-neurotic"
         },
         {
           "name": "24.hu",
-          "link": "https://24.hu/belfold/2026/12/20/allami-fogorvos-sztrajk-december-finanszirozas/"
+          "link": "https://24.hu/elet-stilus/2026/12/21/demjen-ferenc-80-szuletesnap-galeria/"
         },
         {
           "name": "HVG",
-          "link": "https://hvg.hu/tudomany/20261220_futesi-szezon-huvos-lakas-vernyomas"
+          "link": "https://hvg.hu/360/20261221_premium-hirlevelek-bcg-uzleti-intelligencia-jatekpiac-kidults-szemelyes-marketing"
         }
       ],
       "skipped": []
@@ -42,48 +66,42 @@
     "sport": {
       "items": [
         {
-          "text": "A Zalaegerszeg 1–0-ra győzött a Puskás Akadémia otthonában a labdarúgó NB I 18. fordulójának zárómérkőzésén.",
+          "text": "Az Európai Kézilabda-szövetség Fegyelmi Bizottsága elutasította a norvégok óvását, így a magyar női válogatotté marad az Európa-bajnoki bronzérem.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/20/felcsuton-tort-meg-a-jeg",
+          "link": "https://infostart.hu/sport/2026/12/21/marad-a-magyar-bronzerem-a-kezilabda-vb-n-elutasitottak-a-norvegok-ovasat",
           "scope": "belfold"
         },
         {
-          "text": "A norvég sajtó és válogatott nehezen dolgozta fel a magyarok elleni bronzmérkőzés elvesztését, és óvást fontolgat.",
+          "text": "Golovin Vlagyimir szövetségi kapitány pályafutása legnehezebb világversenyének nevezte az idei Európa-bajnokságot.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/20/igy-keseregnek-a-norvegok-az-elveszitett-bronzmerkozes-utan",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A köztársasági elnök és a miniszterelnök is gratulált az Európa-bajnoki bronzérmet szerző magyar női kézilabda-válogatottnak.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/20/a-bronzerem-utan-fontos-gratulaciok-erkeztek-a-magyar-kezisekhez",
+          "link": "https://infostart.hu/sport/2026/12/21/azert-a-jatekosok-nem-gepek-golovin-vlagyimir-az-inforadioban-az-eb-bronzrol",
           "scope": "belfold"
         },
         {
-          "text": "A norvég női kézilabda-válogatott hivatalos óvást nyújtott be a magyarok elleni, hosszabbításban elveszített Európa-bajnoki bronzmérkőzés miatt.",
+          "text": "Öt vereséget követően menesztette Maurizio Jacobacci vezetőedzőt a Kispest-Honvédlabdarúgó-csapata.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/20/kezi-eb-a-magyar-gyozelem-utan-ovast-nyujtott-be-norvegia",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Konfliktusa miatt távozhat a brazil labdarúgó-válogatott szövetségi kapitányi posztjáról Carlo Ancelotti.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/20/sokba-kerulhet-carlo-ancelottinak-hogy-morcos",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Golovin Vlagyimir szövetségi kapitány és a játékosok is értékelték a norvégok elleni győztes Európa-bajnoki bronzmérkőzést.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/20/golovin-vlagyimir-a-kezilabda-eb-bronz-megszerzese-utan-amikor-gyozni-kellett-gyoztunk",
+          "link": "https://infostart.hu/sport/2026/12/20/ot-vereseg-utan-elfogyott-a-turelem-kispesten",
           "scope": "belfold"
+        },
+        {
+          "text": "Új sporttámogatási program indult a hazai úszó-, golf- és táncszövetség, valamint három nagyvállalat együttműködésével.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/20/wladar-sandor-peldat-allitanak-a-privat-szferabol-erkezo-szponzorok",
+          "scope": "belfold"
+        },
+        {
+          "text": "A francia válogatott nyerte a női kézilabda Európa-bajnokságot, miután a döntőben 28–18-ra legyőzte Németország csapatát.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/20/kezi-eb-lesoporte-a-nemeteket-a-palyarol-a-francia-valogatott",
+          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-20T19:12:41.097Z",
+      "updatedAt": "2026-12-21T12:50:17.502Z",
       "sourceLinks": [
         {
           "name": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/20/felcsuton-tort-meg-a-jeg"
+          "link": "https://infostart.hu/sport/2026/12/21/marad-a-magyar-bronzerem-a-kezilabda-vb-n-elutasitottak-a-norvegok-ovasat"
         },
         {
           "name": "Nemzeti Sport",
@@ -95,46 +113,40 @@
     "technologia": {
       "items": [
         {
-          "text": "Donald Trump nem tekinthető hibásnak a kínai chipeladások alakulásáért egy elemzés szerint.",
+          "text": "Ha kevesebb ember dolgozik, ki fog adót fizetni?2026.",
           "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167767/mindenki-hibas-a-kinai-chipeladasokert-csak-trump-nem",
+          "link": "https://sg.hu/cikkek/it-tech/167775/ha-kevesebb-ember-dolgozik-ki-fog-adot-fizetni",
           "scope": "kulfold"
         },
         {
-          "text": "Fokozódik a küzdelem az önvezető autók piacáért az európai térségben.",
+          "text": "Kérdéses az ír adatvédelmi hatóság függetlensége, ami nagy baj.",
           "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/auto/167768/felizzott-az-onvezeto-autokert-folytatott-kuzdelemben-europaban",
+          "link": "https://sg.hu/cikkek/it-tech/167769/kerdeses-az-ir-adatvedelmi-hatosag-fuggetlensege-ami-nagy-baj",
           "scope": "kulfold"
         },
         {
-          "text": "A kínai hadsereg jelentős keresletet mutat az Nvidia gyártmányú chipjei iránt.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/tudomany/167741/a-kinai-hadsereg-csillapithatatlan-etvagyat-mutat-az-nvidia-chipjei-irant",
+          "text": "Európa önálló űrhatalommá válna: az Európai Űrügynökség tagállamai elfogadták azt a határozatot, amelynek célja egy saját, emberes űrprogram előkészítése.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/21/emberes-urprogram-europa-onallo-urhatalomma-valna-es-mi-magyarok-is-beszallhatunk",
           "scope": "kulfold"
         },
         {
-          "text": "Egyre több bizonyíték utal arra, hogy a mesterséges intelligencia negatívan befolyásolja a fiatalok elhelyezkedését a munkaerőpiacon.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167758/egyre-tobb-bizonyitek-utal-arra-hogy-az-mi-valoban-elveszi-a-fiatalok-munkajat",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Magyar kutatók mesterségesintelligencia-modellje orvosi adatok alapján képes megbecsülni az emberek biológiai életkorát.",
+          "text": "A magyar fejlesztés segítségével drága molekuláris vizsgálatok nélkül, mindössze orvosi diagnózisok alapján becsüli meg az ember biológiai életkorát a mesterségesintelligencia-modell.",
           "source": "Infostart Tudomány",
           "link": "https://infostart.hu/tudomany/2026/12/17/magyarok-millioinak-orvosi-adataival-becsuli-meg-az-ai-a-biologiai-eletkort-hazai-fejlesztes",
-          "scope": "belfold"
+          "scope": "kulfold"
         }
       ],
-      "engine": "gemini",
-      "updatedAt": "2026-12-20T19:12:42.485Z",
+      "engine": "extractive",
+      "updatedAt": "2026-12-21T12:50:20.494Z",
       "sourceLinks": [
         {
           "name": "SG.hu",
-          "link": "https://sg.hu/cikkek/film/167669/bosszuallok-doctor-doom-ebredese-a-borus-kozepszer"
+          "link": "https://sg.hu/cikkek/it-tech/167775/ha-kevesebb-ember-dolgozik-ki-fog-adot-fizetni"
         },
         {
           "name": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/20/hetfon-hatalmas-reg-vart-fordulat-jon"
+          "link": "https://infostart.hu/tudomany/2026/12/21/kulonleges-ejszaka-jon-itt-a-nagy-fordulat"
         }
       ],
       "skipped": []
@@ -142,46 +154,40 @@
     "gazdasag": {
       "items": [
         {
-          "text": "Újabb magyar szélerőmű-pályázat jelent meg, és kiderült a megszűnő sporttao milliárdjainak sorsa is.",
+          "text": "Hamarosan napirend előtti felszólalásra kerül sor az Országgyűlésben: a karácsony előtti utolsó hét első, hétfőn 13 órakor kezdődő kétnapos rendkívüli ülését Magyar Péter miniszterelnök beszéde nyitja.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/gazdasag/20261220/tisza-kormany-katonai-geppel-hagyta-el-az-orszagot-magyar-peter-ujabb-szigoritasokrol-dontottek-884814",
-          "scope": "belfold"
+          "link": "https://www.portfolio.hu/gazdasag/20261221/magyar-peter-hibaztunk-de-nem-azert-jottunk-ide-hogy-minden-hajjal-megkent-politikusok-legyunk-885011",
+          "scope": "kulfold"
         },
         {
-          "text": "Ismét pályázhatnak az önkormányzatok azbesztmentesítésre egy 2,288 milliárd forintos keret terhére.",
+          "text": "Az Európai Bizottság az uniós összefonódás-ellenőrzési rendelet alapján vizsgálja az amerikai Nvidia technológiai vállalat azon tervét, hogy felvásárolja a mesterséges intelligenciával foglalkozó, ugyancsak amerikai Hugging Face vállalatot - közölte a brüsszeli testület hétfőn.",
+          "source": "Portfolio.hu",
+          "link": "https://www.portfolio.hu/uzlet/20261221/az-europai-bizottsag-vizsgalja-az-nvidia-felvasarlasi-tervet-885023",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A bankszámlák a nyugdíjasok számára éves szinten akár háromszor annyiba is kerülhetnek, mint a pályakezdőknek – derül ki a Magyar Nemzeti Bank (MNB) elemzéséből.",
           "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/20/korabban-sokan-kimaradtak-most-ujra-palyazhatnak-az-onkormanyzatok",
-          "scope": "belfold"
+          "link": "https://infostart.hu/gazdasag/2026/12/21/a-nyugdijasok-fizethetik-ezert-a-legmagasabb-dijakat",
+          "scope": "kulfold"
         },
         {
-          "text": "A karácsony előtti ellenőrzések során az online áruházakból rendelt termékek kétharmadánál talált problémát a NAV a piacfelügyeleti hatóságokkal együttműködve.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/20/online-vasarlasok-botranyos-a-szomoru-kimenetelu-vasarlasok-aranya",
-          "scope": "belfold"
-        },
-        {
-          "text": "Az év legforgalmasabb időszakában az élelmiszerláncok tapasztalatai szerint a magyar vásárlók továbbra is árérzékenyek, de nyitottabbak a magasabb minőségű termékekre.",
+          "text": "Indul az év legforgalmasabb időszaka az üzletekben; az élelmiszerláncok szerint továbbra is meghatározó a magyar vásárlók árérzékenysége, de az ünnepi időszakban nyitottabbak a vevők a magasabb minőségű termékekre.",
           "source": "Infostart Gazdaság",
           "link": "https://infostart.hu/gazdasag/2026/12/19/most-ovatosan-es-turelmesen-a-boltokban",
-          "scope": "belfold"
-        },
-        {
-          "text": "A lakásbiztosítási díjak gyakorlatilag stagnáltak, mindössze 0,1 százalékkal nőttek 2026 harmadik negyedévének végén a díjemelési moratórium lejárta ellenére.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/18/lejart-a-moratorium-de-nem-tortent-az-amitol-sokan-tartottak",
-          "scope": "belfold"
+          "scope": "kulfold"
         }
       ],
-      "engine": "gemini",
-      "updatedAt": "2026-12-20T19:12:45.309Z",
+      "engine": "extractive",
+      "updatedAt": "2026-12-21T12:50:23.821Z",
       "sourceLinks": [
         {
           "name": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/gazdasag/20261220/tisza-kormany-katonai-geppel-hagyta-el-az-orszagot-magyar-peter-ujabb-szigoritasokrol-dontottek-884814"
+          "link": "https://www.portfolio.hu/gazdasag/20261221/tisza-kormany-rendkivuli-ulest-tart-magyar-peter-a-parlamentben-tobb-fontos-torveny-a-napirenden-884903"
         },
         {
           "name": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/20/a-toyota-szabaly-amikor-a-tokeletesseg-a-legnagyobb-pazarlas"
+          "link": "https://infostart.hu/gazdasag/2026/12/21/a-nyugdijasok-fizethetik-ezert-a-legmagasabb-dijakat"
         }
       ],
       "skipped": []
@@ -189,24 +195,42 @@
     "kornyezet": {
       "items": [
         {
-          "text": "A hajók 2020 óta csökkentett kénkibocsátása eltüntette az óceán feletti felhőket fényesebbé tévő részecskéket, ami a korábbi becsléseknél akár négyszer nagyobb melegítő hatással is bírhat.",
+          "text": "A tisztább hajóüzemanyag bevezetése óta csökkent a kénkibocsátás, ám a hajók által korábban kibocsátott részecskék hiánya miatt az óceán feletti felhők kevésbé verik vissza a fényt, ami a vártnál nagyobb mértékben melegítheti a bolygót.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/20/a-tisztabb-hajouzemanyag-jobban-melegitheti-a-bolygot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         },
         {
-          "text": "A kutatók 17,5 millió dollár támogatást kaptak egy olyan új, gigászi neutrínódetektor megtervezésére, amely a jelenlegi IceCube méretének nyolcszorosa lenne a déli-sarki jég alatt.",
+          "text": "A kutatóknak első ízben sikerült közvetlenül mérniük egy eddig csak feltételezett fizikai erőt, az elektromágneses taszítóerőtől eltérő elektroviszkózus felhajtóerőt.",
           "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/18/gigaszi-csillagaszati-muszer-epulhet-a-deli-sarki-jeg-ala?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "link": "https://qubit.hu/2026/12/21/elso-izben-sikerult-kozvetlenul-merni-egy-korabban-csak-feltetelezett-fizikai-erot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
+        },
+        {
+          "text": "Új matematikai áttörést értek el a gömböc feltalálói, miután megépítették az oktaéder és az ikozaéder olyan változatait, amelyek mindig ugyanazon az egyetlen lapjukon nyugszanak.",
+          "source": "Qubit",
+          "link": "https://qubit.hu/2026/12/21/ujabb-matematikai-attorest-ert-el-a-vilaghiru-gomboc-egyik-feltalaloja-es-kollegaja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "belfold"
+        },
+        {
+          "text": "A Leideni Egyetem kutatóinak vizsgálata szerint a 17. századi Hollandiában járványos lábízületi gyulladást okozott a hosszan fennmaradó középkori cipődivat.",
+          "source": "Qubit",
+          "link": "https://qubit.hu/2026/12/21/jarvanyos-labizuleti-gyulladassal-jart-a-tovabb-elo-kozepkori-cipodivat-a-17-szazadi-hollandiaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Egy nyelvi modell és külföldi minták felhasználásával, csaknem ötszáz nyilvános módosítás után új magyar alaptörvény-tervezetet hoztak létre.",
+          "source": "Qubit",
+          "link": "https://qubit.hu/2026/12/21/megirattam-az-uj-magyar-alkotmanyt-a-geppel-most-te-jossz?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-20T19:12:47.905Z",
+      "updatedAt": "2026-12-21T12:50:27.055Z",
       "sourceLinks": [
         {
           "name": "Qubit",
-          "link": "https://qubit.hu/2026/12/20/a-tisztabb-hajouzemanyag-jobban-melegitheti-a-bolygot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "link": "https://qubit.hu/2026/12/21/elso-izben-sikerult-kozvetlenul-merni-egy-korabban-csak-feltetelezett-fizikai-erot?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ],
       "skipped": [
@@ -216,44 +240,43 @@
     "vilaggazdasag": {
       "items": [
         {
-          "text": "Kútba dőlt a Rheinmetall óriásberuházása, amelynek elmaradását Ukrajna is megérez heti.",
+          "text": "Az európai autóipar bizonytalan helyzetbe került az uniós döntések és a 2027-re áttolt szabályozások miatt.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/rheinmetall-beruhazas-ukrajna-loszergyar",
+          "link": "https://www.vg.hu/auto/2026/12/europai-autoipar-made-in-europe-kudarc",
           "scope": "kulfold"
         },
         {
-          "text": "A projekt meghiúsulása kedvezőtlenül érintheti Ukrajna jövőbeli lőszerellátását.",
+          "text": "A szakértői előrejelzések szerint 2027-ben jelentős adósságcunami zúdulhat a világra, ami komoly kockázatot jelent a világgazdaság számára.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/rheinmetall-beruhazas-ukrajna-loszergyar",
+          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/adossag-kotveny-rekod-kamatok",
           "scope": "kulfold"
         },
         {
-          "text": "Kevesebbet költünk élelmiszerre az uniós átlagnál, ami a szakértők szerint problémát jelent.",
+          "text": "A Mol Budapest alatt fog kutatási vizsgálatokat végezni hasznosítható erőforrások keresése céljából.",
           "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/szemelyes_penzugyek/kevesebbet-koltunk-elelmiszerre-mint-az-unios-atlag--es-ez-eleg-nagy-baj.html?utm_source=rss&utm_medium=referral",
+          "link": "https://mfor.hu/cikkek/makro/budapest-alatt-fog-vizsgalodni-a-mol.html?utm_source=rss&utm_medium=referral",
           "scope": "belfold"
         },
         {
-          "text": "A mesterséges intelligenciához kapcsolódó csalások és kockázatok veszélyeztethetik a bankszámlákat a karácsonyi időszakban.",
+          "text": "Hétfőn nem változtak az üzemanyagárak a hazai kutakon.",
           "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/kozerdeku/vigyazat-kiuritheti-a-bankszamlankat-az-ai-karacsonykor--mit-lehet-ilyenkor-tenni.html?utm_source=rss&utm_medium=referral",
+          "link": "https://mfor.hu/cikkek/makro/ennyiert-tankolhatunk-hetfon.html?utm_source=rss&utm_medium=referral",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-20T19:12:50.697Z",
+      "updatedAt": "2026-12-21T12:50:31.304Z",
       "sourceLinks": [
         {
           "name": "VG.hu",
-          "link": "https://www.vg.hu/reszvenyek"
+          "link": "https://www.vg.hu/kozelet/2026/12/magyar-peter-napirend-elott-orszaggyules-finale"
         },
         {
           "name": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/kulpolitika/elfogadhatatlanok-az-ukran-feltetelek--itt-a-valasz-moszkvabol-a-beke-kerdesere.html?utm_source=rss&utm_medium=referral"
+          "link": "https://mfor.hu/cikkek/egeszsegugy/vajon-mit-lepnek-erre-a-hirre-a-sztrajkra-keszulo-fogorvosok-.html?utm_source=rss&utm_medium=referral"
         }
       ],
       "skipped": []
     }
-  },
-  "fxUpdatedAt": "2026-12-21T04:57:08.781Z"
+  }
 }
