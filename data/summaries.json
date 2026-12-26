@@ -1,52 +1,58 @@
 {
-  "generatedAt": "2026-12-26T11:33:05.027Z",
+  "generatedAt": "2026-12-26T19:20:58.036Z",
   "fx": {
     "rate": 365.4,
-    "date": "2026-12-25T22:28:10.000Z",
+    "date": "2026-12-25T22:25:44.000Z",
     "source": "Yahoo Finance"
   },
   "categories": {
     "politika": {
       "items": [
         {
-          "text": "Magyar Péter karácsonyi interjújában beszélt a kommunikációjáról és arról, hogy törekedni fog a nyugodtabb hangvételre.",
+          "text": "A Nemzeti Védelmi Szolgálat és a rendőrség is vizsgálatot indított a sürgősségin elhunyt nő ügyében tett gyűlöletkeltő kommentek miatt.",
           "source": "Telex",
-          "link": "https://telex.hu/belfold/2026/12/26/magyar-peter-szily-nora-interju-miniszterelnok",
+          "link": "https://telex.hu/belfold/2026/12/26/bajcsy-zsilinszky-korhaz-meghalt-47-eves-no-nvsz",
           "scope": "belfold"
         },
         {
-          "text": "Magyar Pétert meglepték a karácsonyi élő adását követő indulatok, ezért megosztotta olvasmányait a nyilvánossággal.",
+          "text": "Visszavonta a karácsony megünneplését tiltó rendelkezését a Maldív-szigetek a nemzetközi kritikák hatására.",
           "source": "Telex",
-          "link": "https://telex.hu/zacc/2026/12/26/magyar-peter-konyvek-olvasas-karacsony-elo-kozvetites",
+          "link": "https://telex.hu/kulfold/2026/12/26/maldiv-szigetek-karacsony-betiltasa-amerikai-turistak",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A Boko Haram iszlamista fegyveresei ötvenhat csádi katonát öltek meg a Csád-tó közelében.",
+          "source": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/26/csad-56-halott-osszecsapasok-boko-haram",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Forsthoffer Ágnes házelnök év végi értékelésében egy igazságosabb és emberségesebb ország építésének megkezdését emelte ki.",
+          "source": "24.hu",
+          "link": "https://24.hu/belfold/2026/12/26/forsthoffer-agnes-karacsonyi-bejegyzes/",
           "scope": "belfold"
         },
         {
-          "text": "Magyar Péter focis hasonlattal magyarázta meg Szily Nórának, hogy miért nem mérsékli a Fidesz elleni kommunikációját.",
+          "text": "Amerikai hadihajót filmeztek le Kuba partjainál a növekvő regionális feszültségek és a tervezett katonai gyakorlatok idején.",
           "source": "HVG",
-          "link": "https://hvg.hu/itthon/20261226_magyar-peter-szily-nora-karacsonyi-interju-2026",
-          "scope": "belfold"
-        },
-        {
-          "text": "Magyar Péter négy olvasott könyvét is megosztotta a követőivel a karácsonyi streamje alatt.",
-          "source": "HVG",
-          "link": "https://hvg.hu/elet/20261226_magyar-peter-karacsonyi-olvasmanyok-konyvek-pihenjunk-egyutt-live-stream",
-          "scope": "belfold"
+          "link": "https://hvg.hu/vilag/20261226_amerikai-hadihajot-filmeztek-le-kuba-partjainal",
+          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-26T11:32:58.782Z",
+      "updatedAt": "2026-12-26T19:20:52.571Z",
       "sourceLinks": [
         {
           "name": "Telex",
-          "link": "https://telex.hu/techtud/2026/12/26/mesterseges-intelligencia-europa-amerikai-pesszimizmus-bizalmatlansag"
+          "link": "https://telex.hu/belfold/2026/12/26/havazas-ho-eshet-eszakkeleten-idojaras"
         },
         {
           "name": "24.hu",
-          "link": "https://24.hu/elet-stilus/2026/12/26/verekedes-jotekonysagi-jatekosztas-video-massachusetts/"
+          "link": "https://24.hu/belfold/2026/12/26/l-ritok-nora-elheto-orszag-melyszegenyseg-oktatas/"
         },
         {
           "name": "HVG",
-          "link": "https://hvg.hu/360/20261226_hvg-fast-fashion-fenntarthatosag-divatipar-zoldules-kibocsatas-h-and-m-zara-temu-shein"
+          "link": "https://hvg.hu/tudomany/20261226_memoriaarak-alakulasa-elorejelzes"
         }
       ],
       "skipped": []
@@ -54,48 +60,48 @@
     "sport": {
       "items": [
         {
-          "text": "Hatvan éve, 1966 decemberében jelent meg az a France Football magazin, amelynek Aranylabda-szavazásán három magyar labdarúgó is helyet kapott az élmezőnyben.",
+          "text": "A Paris Saint-Germain nyerte a 2026-os Bajnokok Ligáját a Puskás Arénában rendezett döntőben.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/26/ilyen-volt-2026-legsikeresebb-futballcsapata",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Lionel Messi az argentin válogatottat a világbajnoki döntőbe vezette 2026-ban, ahol nyolc gólt szerzett.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/26/ilyen-volt-lionel-messi-eve",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Tadej Pogacar országúti kerékpáros nyerte az európai hírügynökségek 2026 legjobb európai sportolóiról szóló szavazását.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/26/megszavaztak-europa-legjobb-sportoloi-2026-ban",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Hatvannal ezelőtt, 1966 decemberében három magyar labdarúgó is helyet kapott az Aranylabda-szavazás első tíz helyezettje között.",
           "source": "Infostart Sport",
           "link": "https://infostart.hu/sport/2026/12/26/ilyen-is-volt-harom-magyar-futballista-europa-legjobbjai-kozott",
           "scope": "belfold"
         },
         {
-          "text": "Jövőbeni fejlődéséről és a 2027-es év kihívásairól beszélt az InfoRádiónak adott exkluzív interjújában Kós Hubert olimpiai, világ- és Európa-bajnok úszó.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/25/kos-hubert-exkluziv-nem-tudom-kontrollalni-mas-mit-csinal-de-amit-en-azt-igen",
-          "scope": "belfold"
-        },
-        {
-          "text": "Portugál sajtóhírek szerint korábbi brazil válogatottak kerülhetnek a Videoton irányításába a klub jövőbeli terveinek megvalósítása érdekében.",
-          "source": "Nemzeti Sport",
-          "link": "https://www.nemzetisport.hu/labdarugo-nb-ii/2026/12/portugal-sajtohir-szerint-korabbi-brazil-valogatottak-kerulhetnek-a-vidi-iranyitasaba",
-          "scope": "belfold"
-        },
-        {
-          "text": "Az őszi idényben Szoboszlai Dominik megdöntötte Gera Zoltán rekordját, míg Bolla Bendegúz csapata, a Rapid Wien élmezőnyben zárta a szezont.",
-          "source": "Nemzeti Sport",
-          "link": "https://www.nemzetisport.hu/legiosok/2026/12/szoboszlai-megdontotte-gera-rekordjat-gazdag-bajnoki-donton-jatszott-ilyen-volt-legiosaink-osze-i-resz",
-          "scope": "belfold"
-        },
-        {
-          "text": "A Liverpool FC a Premier League negyedik helyén zárta az őszi idényt, teljesítményével pedig eredményesebben szerepel, mint az előző évadban.",
+          "text": "A Liverpool FC a Premier League negyedik helyén áll 16 lejátszott mérkőzés után a 2026-os ősszel.",
           "source": "Infostart Sport",
           "link": "https://infostart.hu/sport/2026/12/25/liverpoolban-ujra-duborog-a-motor-csak-meg-nincs-eleg-alkatresz-nagy-elemzes-a-vorosok-oszerol",
           "scope": "kulfold"
         },
         {
-          "text": "A Bayer Leverkusen és a Bayern München botlásai nyomán szorosan alakul a német labdarúgó-bajnokság első osztályának élmezőnye a téli szünet előtt.",
+          "text": "Kós Hubert olimpiai, világ- és Európa-bajnok úszó a további fejlődését tűzte ki célul a 2027-es évre.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/25/a-bayern-botlasai-miatt-szoros-a-bundesliga-1-elmezonye",
-          "scope": "kulfold"
+          "link": "https://infostart.hu/sport/2026/12/25/kos-hubert-exkluziv-nem-tudom-kontrollalni-mas-mit-csinal-de-amit-en-azt-igen",
+          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-26T11:33:00.441Z",
+      "updatedAt": "2026-12-26T19:20:53.824Z",
       "sourceLinks": [
         {
           "name": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/26/ilyen-is-volt-harom-magyar-futballista-europa-legjobbjai-kozott"
+          "link": "https://infostart.hu/sport/2026/12/26/ilyen-volt-2026-legsikeresebb-futballcsapata"
         },
         {
           "name": "Nemzeti Sport",
@@ -107,38 +113,38 @@
     "technologia": {
       "items": [
         {
-          "text": "A Microsoft fizetős fal mögé helyezi a Jegyzettömb nevű alkalmazás mesterséges intelligenciához kapcsolódó funkcióit.",
+          "text": "A SpaceX történetében először sikeresen visszahozta a Starshipet és annak hordozórakétáját.",
+          "source": "SG.hu",
+          "link": "https://sg.hu/cikkek/tudomany/167801/most-eloszor-hozta-vissza-a-spacex-a-starshipet-es-a-hordozoraketajat",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A Microsoft fizetős fal mögé helyezi a Jegyzettömb mesterséges intelligencia funkcióit.",
           "source": "SG.hu",
           "link": "https://sg.hu/cikkek/it-tech/167815/a-microsoft-fizetofal-moge-rakja-a-jegyzettomb-mi-funkcioit",
           "scope": "kulfold"
         },
         {
-          "text": "A Tesla hivatalosan is leszállította az első olyan robotaxiját, amelyből teljesen hiányzik a kormánykerék és a pedál.",
+          "text": "A Tesla leszállította az első olyan robotaxiját, amely nem rendelkezik kormánykerékkel és pedálokkal.",
           "source": "SG.hu",
           "link": "https://sg.hu/cikkek/auto/167813/a-tesla-leszallitotta-az-elso-kormanykerek-es-pedalok-nelkuli-robotaxit",
           "scope": "kulfold"
         },
         {
-          "text": "Donald Trump amerikai elnök újabb, Kína elleni chipkorlátozási intézkedéseket jelentett be.",
+          "text": "Donald Trump újabb chipkorlátozásokat jelentett be Kínával szemben.",
           "source": "SG.hu",
           "link": "https://sg.hu/cikkek/it-tech/167811/kina-elleni-ujabb-chipkorlatozasokat-jelentett-be-trump",
           "scope": "kulfold"
         },
         {
-          "text": "Hollandiában betiltották a Meta amerikai technológiai óriáscég okosszemüvegeinek értékesítését.",
+          "text": "Hollandiában betiltották a Meta okosszemüvegeinek értékesítését, és korlátozásokat vezettek be a mesterségesintelligencia-modellek betanítására vonatkozóan.",
           "source": "Infostart Tudomány",
           "link": "https://infostart.hu/tudomany/2026/12/25/betiltottak-az-okosszemuveget",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A Google egy korábban közzétett, majd törölt blogbejegyzésében elismerte, hogy az MI-alapú keresési funkciók csökkentik a weboldalak látogatottságát.",
-          "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/24/kellemetlen-igazsag-derult-ki-a-google-ai-kereseserol",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-26T11:33:01.481Z",
+      "updatedAt": "2026-12-26T19:20:54.750Z",
       "sourceLinks": [
         {
           "name": "SG.hu",
@@ -146,7 +152,7 @@
         },
         {
           "name": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/26/egy-juliusnyival-tobbet-sutott-iden-a-nap"
+          "link": "https://infostart.hu/tudomany/2026/12/26/egeszen-ujfajta-modon-mutathatjak-ki-a-covidot-a-bizonyos-raktipusokat-vagy-a-parkinson-kort-es-ez-meg-csak-a-kezdet"
         }
       ],
       "skipped": []
@@ -154,52 +160,52 @@
     "gazdasag": {
       "items": [
         {
-          "text": "Oroszországban törvény írja elő, hogy 2027. március 1-től az éttermek és üzletek borkínálatának legalább 20 százaléka orosz szőlőből készült bor vagy szeszesital legyen.",
+          "text": "A távlati előrejelzések szerint Magyarországon a jövőben duplázódhat az egy főre jutó GDP, és az ország stabilan a világranglista felső harmadában marad.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/gazdasag/20261226/oroszorszagban-torvenybe-foglaltak-az-orosz-borok-aranyat-az-ettermekben-es-az-uzletekben-885721",
-          "scope": "kulfold"
+          "link": "https://www.portfolio.hu/global/20261226/frissitettek-az-elorejelzest-magyarorszagon-duplazodhat-az-egy-fore-juto-gdp-meg-evtizedekig-amerika-lehet-a-vilag-vezeto-hatalma-885751",
+          "scope": "belfold"
         },
         {
-          "text": "A svájci Syz Group privátbank 2027-es váratlan piaci forgatókönyvei szerint egy nagy jegybank fizetési rendszerét megbénító, mesterséges intelligenciával végrehajtott kibertámadás is történhet.",
-          "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/gazdasag/20261226/sulyos-ai-tamadas-erhet-jovore-egy-nagy-jegybankot-osszeomolhat-a-fel-elelmiszeripar-885715",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Harmadával visszaeső nyereségre számít idén a bankszövetség.",
+          "text": "A Magyar Bankszövetség elnöke szerint harmadával eshet vissza a szektor idei nyeresége.",
           "source": "Infostart Gazdaság",
           "link": "https://infostart.hu/gazdasag/2026/12/26/kovacs-levente-elarulta-mennyivel-emelkedhetnek-a-banki-dijak-jovore",
           "scope": "belfold"
         },
         {
-          "text": "Szombaton újra indultak a Ryanair fapados járatai a karácsonyi szünet után.",
+          "text": "Vizsgálat indult annak feltérképezésére, hogy a vidéki repülőterek milyen feltételekkel tudnak hozzájárulni a nemzetgazdaság teljesítményéhez.",
           "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/25/ryanair-karacsony-egyetlen-jarat-sem-indult-el",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Hatmilliárd forintos állami támogatásban részesülhet a szentgotthárdi Opel-gyár.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/25/jokora-allami-penzhez-jut-a-szentgotthardi-opel",
+          "link": "https://infostart.hu/gazdasag/2026/12/26/hamarosan-kiderul-mi-var-a-hazai-videki-reptekre",
           "scope": "belfold"
         },
         {
-          "text": "Kína határozott ellenintézkedéseket helyezett kilátásba arra az esetre, ha az Egyesült Államok korlátozza a mesterséges intelligenciához használt mikrochipek exportját.",
+          "text": "Az Egyesült Államok legalább a 2040-es évek elejéig megőrzi pozícióját a világ legnagyobb gazdaságaként, míg India a század második felében veheti át a globális vezető szerepet.",
+          "source": "Portfolio.hu",
+          "link": "https://www.portfolio.hu/global/20261226/frissitettek-az-elorejelzest-magyarorszagon-duplazodhat-az-egy-fore-juto-gdp-meg-evtizedekig-amerika-lehet-a-vilag-vezeto-hatalma-885751",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A Japan Times jelentése szerint Tokió a következő öt évben a korábbinál nagyobb összeget fog fizetni az Egyesült Államoknak.",
+          "source": "Portfolio.hu",
+          "link": "https://www.portfolio.hu/global/20261226/nagy-gyozelmet-aratott-trump-beadta-a-derekat-a-vilag-egyik-legerosebb-hatalma-885749",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Több külföldi autógyártó, így a Volkswagen, a Nissan és a General Motors is megkezdte a Kínában fejlesztett vagy gyártott járművek exportját.",
           "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/25/chip-korlat-kina-visszautne",
+          "link": "https://infostart.hu/gazdasag/2026/12/26/egyre-tobb-kulfoldi-autogyarto-exportal-kinaban-fejlesztett-jarmuveket",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-26T11:33:03.048Z",
+      "updatedAt": "2026-12-26T19:20:56.179Z",
       "sourceLinks": [
         {
           "name": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/gazdasag/20261226/oroszorszagban-torvenybe-foglaltak-az-orosz-borok-aranyat-az-ettermekben-es-az-uzletekben-885721"
+          "link": "https://www.portfolio.hu/gazdasag/20261226/tisza-kormany-magyar-peter-nyugodtabb-stilust-igert-2027-re-885667"
         },
         {
           "name": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/26/ki-keresi-meg-az-ai-ra-elkoltott-penzt"
+          "link": "https://infostart.hu/gazdasag/2026/12/26/egyre-tobb-kulfoldi-autogyarto-exportal-kinaban-fejlesztett-jarmuveket"
         }
       ],
       "skipped": []
@@ -207,24 +213,18 @@
     "kornyezet": {
       "items": [
         {
-          "text": "December 23-án a Curiosity marsjáró megdöntötte a több mint 14 évig aktív Opportunity élettartamrekordját.",
+          "text": "December 23-án a Curiosity megdöntötte a több mint 14 évig aktív Opportunity élettartamrekordját a Marson.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/24/karacsony-elott-dontott-rekordot-a-curiosity-szelfivel-unnepel-a-nasa-megviselt-marsjaroja?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Egy nemzetközi kutatás szerint a 540 millió évvel ezelőtt bekövetkezett, állati ürülékkel kapcsolatos folyamatok alapvetően megváltoztatták a Föld élővilágát.",
-          "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/23/540-millio-eve-tort-ki-a-fekaliaforradalom-ami-a-fold-egesz-elovilagat-megvaltoztatta?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-26T11:33:04.137Z",
+      "updatedAt": "2026-12-26T19:20:56.872Z",
       "sourceLinks": [
         {
           "name": "Qubit",
-          "link": "https://qubit.hu/2026/12/26/2026-az-ev-amikor-az-ai-elszabadult?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "link": "https://qubit.hu/2026/12/26/a-rakoshegyi-incidens-egy-felszabaditasi-kiserlet-tortenete-budapest-ostromabol?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ],
       "skipped": [
@@ -234,32 +234,32 @@
     "vilaggazdasag": {
       "items": [
         {
-          "text": "A hazai bolti kiskereskedelemben duplázási terveket és új belépőket várnak 2027-ig.",
+          "text": "Május vége óta óránként több mint egymilliárd forinttal nőtt a magyar államadósság.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/lanc-uzlet-nyitas-tesci-mr-diy-lidl-orsay-pepco-bovules",
+          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/allamadossag-magyar-kormany-devizatartalek-mnb",
           "scope": "belfold"
         },
         {
-          "text": "Egy izraeli óriáscég érkezik résztulajdonosként egy budapesti plázába.",
-          "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/vallalatok/nagy-valtozas-keszul-az-egyik-budapesti-plazaban.html?utm_source=rss&utm_medium=referral",
+          "text": "A kormány hivatalba lépését követő első hat teljes hónapban 68 220 milliárd forintra emelkedett a magyar államadósság.",
+          "source": "VG.hu",
+          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/allamadossag-magyar-kormany-devizatartalek-mnb",
           "scope": "belfold"
         },
         {
-          "text": "A megfelelő környezet kialakítása is fontos lehet a magyar nagyvállalatok számára a 2027-es év legnagyobb kihívásai között.",
+          "text": "Felcsút milliárdosa, Mészáros Lőrinc kevesebb közbeszerzést nyert el ebben az évben.",
           "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/vallalatok/ez-lehet-a-2027-es-ev-legnagyobb-kihivasa-a-magyar-nagyvallalatoknak.html?utm_source=rss&utm_medium=referral",
+          "link": "https://mfor.hu/cikkek/makro/pocsek-evet-zart-meszaros-lorinc-kevesebb-lesz-a-kaviaros-szendvics-a-luxusjachton.html?utm_source=rss&utm_medium=referral",
           "scope": "belfold"
         },
         {
-          "text": "A világ gazdagjai 2027-ben újrarajzolhatják Európa luxusingatlan-térképét.",
+          "text": "Egy szakmai szervezet megnevezte a magyar cégek számára legfontosabb adókedvezményeket.",
           "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/ingatlan/ujrarajzolhatjak-europa-luxusingatlan-terkepet-a-vilag-gazdagjai-2027-ben.html?utm_source=rss&utm_medium=referral",
-          "scope": "kulfold"
+          "link": "https://mfor.hu/cikkek/vallalatok/adokedvezmenyekre-van-szuksege-a-magyar-cegeknek.html?utm_source=rss&utm_medium=referral",
+          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-26T11:33:04.913Z",
+      "updatedAt": "2026-12-26T19:20:57.825Z",
       "sourceLinks": [
         {
           "name": "VG.hu",
@@ -267,11 +267,10 @@
         },
         {
           "name": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/egeszsegugy/kozvetlen-adokedvezmeny-a-sportolasert-igen-ilyen-is-van.html?utm_source=rss&utm_medium=referral"
+          "link": "https://mfor.hu/cikkek/makro/pocsek-evet-zart-meszaros-lorinc-kevesebb-lesz-a-kaviaros-szendvics-a-luxusjachton.html?utm_source=rss&utm_medium=referral"
         }
       ],
       "skipped": []
     }
-  },
-  "fxUpdatedAt": "2026-12-26T16:08:21.710Z"
+  }
 }
