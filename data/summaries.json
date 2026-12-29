@@ -1,64 +1,58 @@
 {
-  "generatedAt": "2026-12-28T14:01:59.979Z",
+  "generatedAt": "2026-12-29T00:08:47.660Z",
   "fx": {
-    "rate": 365.172,
-    "date": "2026-12-28T16:01:26.000Z",
+    "rate": 365.54,
+    "date": "2026-12-29T00:05:43.000Z",
     "source": "Yahoo Finance"
   },
   "categories": {
     "politika": {
       "items": [
         {
-          "text": "A magyar Külügyminisztérium azt kéri az állampolgároktól, hogy egyelőre ne utazzanak Kubába az ottani helyzet miatt.",
+          "text": "A kormány változtatási tilalmat rendelt el 620 hektárnyi Balaton-parti területre, így jelenleg mindössze négy olyan település van a tó körül, amelyet ez nem érint.",
           "source": "Telex",
-          "link": "https://telex.hu/belfold/2026/12/28/kulugyminiszterium-reakcio-egyesult-allamok-tamadas-kuba",
+          "link": "https://telex.hu/belfold/2026/12/28/forsthoffer-agnes-620-hektarnyi-balaton-parti-teruletre-rendelt-el-valtoztatasi-tilalmat-a-kormany",
           "scope": "belfold"
         },
         {
-          "text": "Osztrák motorvonatok segítenek ki a MÁV-ot a járműkarbantartási problémák miatt Győr és Bécs között.",
-          "source": "24.hu",
-          "link": "https://24.hu/belfold/2026/12/28/vitezy-mav-gysev-motorvonat/",
-          "scope": "belfold"
-        },
-        {
-          "text": "A magyar Külügyminisztérium tájékoztatása szerint további értesítésig nem javasolják az utazást Kubába.",
-          "source": "24.hu",
-          "link": "https://24.hu/belfold/2026/12/28/kulugyminiszterium-figyelmeztetes-kuba/",
-          "scope": "belfold"
-        },
-        {
-          "text": "Az Egyesült Államok katonai csapást mért egy kubai katonai létesítményre a karibi országban.",
+          "text": "Putyin felhívta a finn elnököt, és elismerte a felelősséget egy műszaki hiba miatt a finn légtérbe behatoló robotrepülőgép miatt.",
           "source": "Telex",
-          "link": "https://telex.hu/kulfold/2026/12/28/kuba-havanna-egyesult-allamok-katonai-csapas-tamadas-video",
+          "link": "https://telex.hu/kulfold/2026/12/28/a-finn-elnok-szerint-putyin-bocsanatot-kert-tole-egy-legterukbe-behatolo-robotrepulogep-miatt",
           "scope": "kulfold"
         },
         {
-          "text": "Oroszország és Kína is elítélte a Kubát ért amerikai katonai támadást.",
+          "text": "A kubai elnök nyilatkozata szerint nem fogják megtámadni az Egyesült Államokat, de megvédik magukat, és nincs bajuk az amerikai néppel.",
+          "source": "Telex",
+          "link": "https://telex.hu/kulfold/2026/12/28/egyesult-allamok-kuba-legicsapas-miguel-diaz-canel-reakcio",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A kormány 117,3 milliárd forintot csoportosított át a kiegészítő bányajáradék visszatérítésére az Európai Unió Bíróságának elmarasztaló ítéletét követően.",
+          "source": "Telex",
+          "link": "https://telex.hu/gazdasag/2026/12/28/visszateriti-a-kormany-a-kiegeszito-banyajaradekot-117-3-milliard-forintot-csoportositottak-at-hozza",
+          "scope": "belfold"
+        },
+        {
+          "text": "Közleményben reagált az Okfő arra a fideszes vádra, amely szerint Tótth Árpád az országok között ingázott ahelyett, hogy a családjával töltötte volna idejét Norvégiában.",
           "source": "24.hu",
-          "link": "https://24.hu/kulfold/2026/12/28/moszkva-es-peking-elitelte-a-kuba-elleni-amerikai-tamadast/",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Az amerikai kormányzat jelenleg nem tervez további csapásokat Kuba ellen a hétfői akciót követően.",
-          "source": "HVG",
-          "link": "https://hvg.hu/vilag/20261228_egyesult-allamok-kuba-tamadas-donald-trump-oroszorszag-kina",
-          "scope": "kulfold"
+          "link": "https://24.hu/belfold/2026/12/28/okfo-norvegia-totth-arpad-takacs-peter/",
+          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-28T14:01:32.215Z",
+      "updatedAt": "2026-12-29T00:08:40.658Z",
       "sourceLinks": [
         {
           "name": "Telex",
-          "link": "https://telex.hu/transtelex/2026/12/28/magyar-milliardok-romaniai-kozpenz-fk-csikszereda"
+          "link": "https://telex.hu/belfold/2026/12/28/forsthoffer-agnes-620-hektarnyi-balaton-parti-teruletre-rendelt-el-valtoztatasi-tilalmat-a-kormany"
         },
         {
           "name": "24.hu",
-          "link": "https://24.hu/belfold/2026/12/28/takacs-peter-janos-korhaz-felujitas/"
+          "link": "https://24.hu/sport/foci/2026/12/28/cristiano-ronaldo-globe-soccer-awards-haboruellenes-uzenet/"
         },
         {
           "name": "HVG",
-          "link": "https://hvg.hu/gazdasag/20261228_nepszeru-termekek-a-boltokban-decemberben"
+          "link": "https://hvg.hu/kkv/20261228_polymarket-kuba-tamadas-bennfentes-kereskedelem-fogadas"
         }
       ],
       "skipped": []
@@ -66,42 +60,48 @@
     "sport": {
       "items": [
         {
-          "text": "Szoboszlai Dominik győzelemre számít a Liverpool FC Aston Villa elleni idegenbeli mérkőzésén az angol bajnokságban.",
+          "text": "Sós Csaba szövetségi kapitány értékelése szerint Kós Hubert rendkívüli teljesítményt nyújtott a pekingi rövidpályás úszó-világbajnokságon.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/28/szoboszlai-kimondta-amit-minden-liverpool-szurkolo-hallani-akart",
+          "link": "https://infostart.hu/sport/2026/12/28/konyvet-lehetne-irni-kos-hubert-edzesmunkajarol-sos-csaba-ertekeloje",
           "scope": "kulfold"
         },
         {
-          "text": "Farkas Johanna hét góllal járult hozzá a TuS Metzingen győzelméhez a német női kézilabda-bajnokságban.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/27/a-bundesliga-gollovolistajanak-elen-a-csodaszep-magyar-kezilabdazono",
+          "text": "Gyermeket vár Keszthelyi Rita olimpiai bronzérmes, Európa-bajnok vízilabdázó, aki emiatt kihagyja a hazai rendezésű világbajnokságot is.",
+          "source": "Nemzeti Sport",
+          "link": "https://www.nemzetisport.hu/vizilabda/2026/12/keszthelyi-rita-gyermeket-var-kihagyja-a-hazai-rendezesu-vb-t",
           "scope": "belfold"
         },
         {
-          "text": "Szurkolói rendzavarás miatt félbeszakadt a női kosárlabda Török Kupa döntője a Galatasaray és a Fenerbahce mérkőzésén.",
+          "text": "Két magyar labdarúgó, Puskás Ferenc és Kocsis Sándor is helyet kapott a Sports Illustrated magazin minden idők 65 legnagyobb labdarúgóját felsoroló rangsorában.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/27/gigaborany-juhasz-dorkaek-meccsen-felbeszakadt-a-kupadonto",
+          "link": "https://infostart.hu/sport/2026/12/28/puskas-ferenc-az-elso-10-be-sem-fert-be-a-vilag-legjobb-focistait-bemutato-65-os-rangsorban",
           "scope": "kulfold"
         },
         {
-          "text": "Szoboszlai Dominik kritizálta a játékvezető döntését a Liverpool mérkőzése után.",
+          "text": "A Nemzetközi Olimpiai Bizottság decemberi döntése értelmében veszélybe került a vízilabda és nyolc további hagyományos sportág szereplése a 2032-es brisbane-i olimpián.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/27/ezt-mar-nem-birta-megallni-szoboszlai-dominik-a-meccs-utan",
+          "link": "https://infostart.hu/sport/2026/12/28/mi-lenne-ha-frizbi-valtana-a-vizilabda-az-olimpian",
           "scope": "kulfold"
         },
         {
-          "text": "Harmincnyolc éves korában elhunyt Ljukman Adams világbajnoki bronzérmes orosz hármasugró.",
+          "text": "Kubatov Gábor, a Ferencváros elnöke decemberben Izraelbe utazott, ahol potenciális stratégiai partnereket és befektetpeket kereshetett a klub számára.",
           "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/27/par-eve-dopping-miatt-eltiltottak-most-38-evesen-meghalt-az-orosz-atleta",
+          "link": "https://infostart.hu/sport/2026/12/28/kubatov-gabor-izraelben-jart-befektetoket-kereshetett-a-ferencvarosnak",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A darts-világbajnokság első fordulójában az északír Gurney 1:3-ról fordítva legyőzte a második kiemelt holland Van Veent.",
+          "source": "Nemzeti Sport",
+          "link": "https://www.nemzetisport.hu/egyeb-egyeni/2026/12/humphries-es-ross-smith-is-konnyeden-jutott-a-nyolcaddontobe-a-darts-vb-n",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-28T14:01:33.813Z",
+      "updatedAt": "2026-12-29T00:08:43.266Z",
       "sourceLinks": [
         {
           "name": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/28/szoboszlai-kimondta-amit-minden-liverpool-szurkolo-hallani-akart"
+          "link": "https://infostart.hu/sport/2026/12/28/konyvet-lehetne-irni-kos-hubert-edzesmunkajarol-sos-csaba-ertekeloje"
         },
         {
           "name": "Nemzeti Sport",
@@ -113,52 +113,46 @@
     "technologia": {
       "items": [
         {
-          "text": "A világ szakemberei a globális internetet érintő mesterségesintelligencia-katasztrófára készülnek.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167824/a-vilag-az-internetet-erinto-mi-katasztrofara-keszul",
+          "text": "December elejétől új szabályozást vezetett be az Európai Unió a mesterséges intelligenciával elkövetett online visszaélések ellen.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/28/a-mesterseges-intelligencia-sotet-oldala-ellen-lepett-fel-az-europai-unio",
+          "scope": "belfold"
+        },
+        {
+          "text": "A Magyar Tudományos Akadémiával kötendő megújított szerződésről és a kutatóhálózat átalakulásáról nyilatkozott Stipsicz András, a HUN-REN elnöke.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/27/stipsicz-andras-a-kormanyzattal-kell-a-megujitott-szerzodest-megkotnunk",
+          "scope": "belfold"
+        },
+        {
+          "text": "A mesterséges intelligencia megjelenése jelentősen elősegítette a különböző betegségek szagok alapján történő felismerésének kutatását.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/26/egeszen-ujfajta-modon-mutathatjak-ki-a-covidot-a-bizonyos-raktipusokat-vagy-a-parkinson-kort-es-ez-meg-csak-a-kezdet",
           "scope": "kulfold"
         },
         {
-          "text": "Mesterséges intelligenciával írt panaszok árasztják el az angol bíróságokat.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167826/mi-vel-irt-panaszok-arasztjak-el-az-angol-birosagokat",
+          "text": "Áprilistól kezdődően fél év elteltével bizonyos beszélgetések automatikusan törlődnek majd a Facebook üzenetküldőjében.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/25/fel-ev-utan-nyoma-sem-maradhat-egyes-messenger-beszelgeteseknek",
           "scope": "kulfold"
         },
         {
-          "text": "Ipari szakértők szerint nem a humanoid forma a legalkalmasabb a gyárakban dolgozó robotok számára.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167817/nem-a-humanoid-forma-a-legjobb-a-gyarakban-dolgozo-robotoknak",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A Microsoft fizetőfal mögé helyezi a Jegyzettömb mesterségesintelligencia-funkcióit.",
+          "text": "A Microsoft fizetőfal mögé helyezi a Windows Jegyzettömb mesterséges intelligenciához kapcsolódó funkcióit.",
           "source": "SG.hu",
           "link": "https://sg.hu/cikkek/it-tech/167815/a-microsoft-fizetofal-moge-rakja-a-jegyzettomb-mi-funkcioit",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A Tesla leszállította az első olyan robotaxiját, amely nem rendelkezik kormánykerékkel és pedálokkal.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/auto/167813/a-tesla-leszallitotta-az-elso-kormanykerek-es-pedalok-nelkuli-robotaxit",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Hollandiában betiltották a Meta okosszemüvegeinek értékesítését, és korlátozták az adatok felhasználását az MI-modellek betanításához.",
-          "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/25/betiltottak-az-okosszemuveget",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-28T14:01:37.020Z",
+      "updatedAt": "2026-12-29T00:08:44.655Z",
       "sourceLinks": [
         {
           "name": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167824/a-vilag-az-internetet-erinto-mi-katasztrofara-keszul"
+          "link": "https://sg.hu/cikkek/film/167713/a-szilicium-volgy-milliardosai-lettek-hollywood-uj-fogonoszai"
         },
         {
           "name": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/27/stipsicz-andras-a-kormanyzattal-kell-a-megujitott-szerzodest-megkotnunk"
+          "link": "https://infostart.hu/tudomany/2026/12/28/a-mesterseges-intelligencia-sotet-oldala-ellen-lepett-fel-az-europai-unio"
         }
       ],
       "skipped": []
@@ -166,52 +160,40 @@
     "gazdasag": {
       "items": [
         {
-          "text": "A forint gyengüléssel kezdte az év utolsó hetét, majd rövid időre erősödött, de dél körül ismét esni kezdett.",
-          "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/deviza/20261228/ide-oda-rangatjak-a-forintot-a-ket-unnep-kozott-885855",
+          "text": "A kormány elrendelte 117,3 milliárd forint azonnali átcsoportosítását a költségvetésen belül a kiegészítő bányajáradék visszafizetése miatt.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/28/117-milliard-ugrott-a-magyar-koltsegvetesbol-unios-itelet-miatt",
           "scope": "belfold"
         },
         {
-          "text": "Az amerikai katonai csapás és az olajár emelkedése nyomán azonnal eséssel reagáltak a tőzsdék a Kuba elleni támadásra.",
-          "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/befektetes/20261228/amerika-varatlanul-megtamadta-kubat-mutatjuk-a-piaci-reakciokat-885837",
+          "text": "Januártól a teljes munkaidőben foglalkoztatott munkavállalók legkisebb órabére 1995 forint, míg a garantált bérminimum 2276 forint lesz.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/28/meg-a-2000-forintot-sem-eri-el-a-minimal-oraber",
+          "scope": "belfold"
+        },
+        {
+          "text": "Több mint 1100 alapellátó fogorvos csatlakozik a szektor finanszírozási gondjainak jelzésére szervezett kétnapos demonstrációhoz.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/28/1100-fogorvos-akciozik-keddtol-nem-a-fizetesuk-fontos-nekik",
+          "scope": "belfold"
+        },
+        {
+          "text": "A kubai GDP akár 10 százalékkal is zsugorodhat az idén az ENSZ latin-amerikai és karibi gazdasági bizottságának előrejelzése szerint.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/28/padlora-kerulhet-kuba",
           "scope": "kulfold"
-        },
-        {
-          "text": "Németországban az év vége előtt csaknem egy hónappal 55 százalékkal meghaladta az eddigi rekordot a fegyverexportengedélyek összege.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/28/soha-nem-adhatott-meg-el-ennyi-fegyvert-nemetorszag-egy-ev-alatt",
-          "scope": "kulfold"
-        },
-        {
-          "text": "December végén lezárul a tartós befektetési számlák (TBSZ) 2026-os gyűjtőéve.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/28/lezarul-a-2026-os-gyujtoev-mit-kell-tudni-a-tbsz-rol-az-ev-utolso-heteiben-x",
-          "scope": "belfold"
-        },
-        {
-          "text": "Közel 70 ezer autósnak kell december 31-én éjfélig új kötelező gépjármű-felelősségbiztosítási szerződést kötnie.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/28/70-ezer-autosnak-kell-lepnie",
-          "scope": "belfold"
-        },
-        {
-          "text": "A Liga Szakszervezetek adatai szerint magas megélhetési költségekkel és nehezebb álláskereséssel szembesültek a magyar dolgozók.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/27/mellbevago-megelhetesi-adatok-a-magyarokrol",
-          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-28T14:01:42.224Z",
+      "updatedAt": "2026-12-29T00:08:45.684Z",
       "sourceLinks": [
         {
           "name": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/deviza/20261228/ide-oda-rangatjak-a-forintot-a-ket-unnep-kozott-885855"
+          "link": "https://www.portfolio.hu/befektetes/20261228/amerika-varatlanul-megtamadta-kubat-mutatjuk-a-piaci-reakciokat-885837"
         },
         {
           "name": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/28/soha-nem-adhatott-meg-el-ennyi-fegyvert-nemetorszag-egy-ev-alatt"
+          "link": "https://infostart.hu/gazdasag/2026/12/28/117-milliard-ugrott-a-magyar-koltsegvetesbol-unios-itelet-miatt"
         }
       ],
       "skipped": []
@@ -219,24 +201,18 @@
     "kornyezet": {
       "items": [
         {
-          "text": "Finn kutatók vizsgálata szerint egy 4200 évvel ezelőtti hirtelen klímaváltozás indíthatta útnak a magyar nyelv ősét.",
+          "text": "Finn kutatók szerint egy 4200 évvel ezelőtti hirtelen klímaváltozás és az ezzel járó környezeti átalakulás indíthatta útnak a magyar nyelv őseként szolgáló uráli nyelveket nyugat felé.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/28/egy-4200-evvel-ezelotti-klimavaltozas-indithatta-utnak-a-magyar-nyelv-oset?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "belfold"
-        },
-        {
-          "text": "Kínában egy új, 100 megawattos tükrös naperőmű épült, amely olvadt só segítségével sötétedés után és felhős időben is képes áramot termelni.",
-          "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/28/sotetedes-utan-es-felhos-idoben-is-termel-aramot-kina-legujabb-tukros-naperomuve?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-28T14:01:53.717Z",
+      "updatedAt": "2026-12-29T00:08:46.315Z",
       "sourceLinks": [
         {
           "name": "Qubit",
-          "link": "https://qubit.hu/2026/12/28/mi-van-akkor-ha-2027-utan-nem-2028-jon?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "link": "https://qubit.hu/2026/12/28/napok-ota-elerhetetlen-a-nature-es-meg-tobb-ezer-tudomanyos-folyoirat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ],
       "skipped": [
@@ -246,38 +222,38 @@
     "vilaggazdasag": {
       "items": [
         {
-          "text": "A kubai események és a dollár erősödése nyomán a forint gyengült, miközben a Budapesti Értéktőzsde jelentős emelkedést mutatott.",
-          "source": "VG.hu",
-          "link": "https://www.vg.hu/penz-es-tokepiac/2026/12/forint-dollar-kuba-euro-deviza-tozsde-bux-otp",
+          "text": "A Fidesz-KDNP az Alkotmánybíróságon támadja meg a vagyonadót utólagos normakontrollt kérve.",
+          "source": "MFOR.hu",
+          "link": "https://mfor.hu/cikkek/kozelet/alkotmanybirosagon-tamadja-meg-a-vagyonadot-a-fideszkdnp.html?utm_source=rss&utm_medium=referral",
           "scope": "belfold"
         },
         {
-          "text": "Robert Fico a Kremlben tárgyalt Vlagyimir Putyinnal, és kijelentette, hogy ellenzi az orosz energia uniós kivezetését.",
+          "text": "Elindult a NAV vagyonadóportálja, és a héten hatályba lép az új adónem.",
+          "source": "MFOR.hu",
+          "link": "https://mfor.hu/cikkek/kozerdeku/elindult-a-nav-vagyonadoportalja-mar-januarban-is-lesz-dolguk-az-erintetteknek.html?utm_source=rss&utm_medium=referral",
+          "scope": "belfold"
+        },
+        {
+          "text": "Robert Fico szlovák kormányfő Moszkvába látogatott, ahol 2027-es energiaválságot jelezu előre.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/kozelet/2026/12/fico-putyin-talalkozo-moszkva-orosz-energia-kivezetes",
+          "link": "https://www.vg.hu/kozelet/2026/12/robert-fico-vlagyimi-putyin-targyalas-moszva-europa",
           "scope": "kulfold"
         },
         {
-          "text": "Vlagyimir Putyin értékelése szerint Robert Fico oroszországi látogatása közelebb hozhatja Oroszországot Európához.",
+          "text": "Vlagyimir Putyin orosz elnök szerint Robert Fico látogatása közelebb hozhatja Oroszországot Európához.",
           "source": "MFOR.hu",
           "link": "https://mfor.hu/cikkek/kulpolitika/putyin-szerint-robert-fico-latogatasa-kozelebb-hozhatja-oroszorszagot-europahoz.html?utm_source=rss&utm_medium=referral",
           "scope": "kulfold"
         },
         {
-          "text": "Kína és Oroszország is ellenzi az eszkalációt a kubai helyzet kapcsán, miközben Kuba kész megvédeni magát Donald Trump támadásával szemben.",
+          "text": "Kuba és az Egyesült Államok konfliktusának éleződésével a diplomáciai kapcsolatok megszakadásáról számoltak be.",
           "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/kulpolitika/kuba-kesz-megvedeni-magat-sorra-itelik-el-donald-trump-tamadasat.html?utm_source=rss&utm_medium=referral",
+          "link": "https://mfor.hu/cikkek/kulpolitika/egyre-sulyosabb-a-kubai-amerikai-konfliktus.html?utm_source=rss&utm_medium=referral",
           "scope": "kulfold"
-        },
-        {
-          "text": "A magyar külügyminisztérium arra kéri a magyar állampolgárokat, hogy ne utazzanak Kubába a szigetországot érintő bombázási hírek miatt.",
-          "source": "VG.hu",
-          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/kuba-5",
-          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-28T14:01:59.835Z",
+      "updatedAt": "2026-12-29T00:08:47.531Z",
       "sourceLinks": [
         {
           "name": "VG.hu",
@@ -285,11 +261,10 @@
         },
         {
           "name": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/kulpolitika/putyin-szerint-robert-fico-latogatasa-kozelebb-hozhatja-oroszorszagot-europahoz.html?utm_source=rss&utm_medium=referral"
+          "link": "https://mfor.hu/cikkek/kulpolitika/egyre-sulyosabb-a-kubai-amerikai-konfliktus.html?utm_source=rss&utm_medium=referral"
         }
       ],
       "skipped": []
     }
-  },
-  "fxUpdatedAt": "2026-12-28T16:01:26.901Z"
+  }
 }
