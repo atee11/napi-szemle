@@ -1,58 +1,52 @@
 {
-  "generatedAt": "2026-12-30T21:11:21.254Z",
+  "generatedAt": "2026-12-31T12:57:32.343Z",
   "fx": {
-    "rate": 363.555,
-    "date": "2026-12-31T07:51:27.000Z",
+    "rate": 364.195,
+    "date": "2026-12-31T12:57:31.000Z",
     "source": "Yahoo Finance"
   },
   "categories": {
     "politika": {
       "items": [
         {
-          "text": "Zalaszentbalázson egy engedély nélkül tartott fegyverrel lelőttek egy kilencéves gyermeket, a bűncselekményt a rendőrség felszámolta és az elkövetőt elfogta.",
+          "text": "Mohácsy István, a Fidelitas elnöke egy interjúban arra a kérdésre, hogy mit tudnak jelenleg kínálni a fiataloknak, úgy válaszolt, hogy semmit.",
           "source": "Telex",
-          "link": "https://telex.hu/belfold/2026/12/30/engedely-nelkul-tartott-soretes-fegyverrel-lott-le-egy-kilenceves-roma-lanyt-egy-56-eves-ferfi-zalaszentbalazson",
+          "link": "https://telex.hu/belfold/2026/12/31/mohacsy-istvan-fidelitas-elnok-mit-tudnak-kinalni-a-fiataloknak",
           "scope": "belfold"
         },
         {
-          "text": "Vlagyimir Putyin orosz elnök kijelentette, hogy Oroszország nem gyors tűzszünetet, hanem tartós bék emegállapodást kíván kötni az Egyesült Államokkal.",
-          "source": "Telex",
-          "link": "https://telex.hu/kulfold/2026/12/30/vlagyimir-putyin-donald-trump-telefonhivas-orosz-ukran-haboru-tuzszunet-targyalas-kuba",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Az év végével leváltják a Pénzügyminisztérium, valamint az Élő Környezetért felelős minisztérium közigazgatási államtitkárát.",
-          "source": "Telex",
-          "link": "https://telex.hu/belfold/2026/12/30/penzugyminiszterium-elo-kornyezetert-felelos-miniszterium-kozigazgatasi-allamtitkarok",
+          "text": "Magyar Péter a zalaszentbalázsi gyermekgyilkosság helyszínén kifejezte részvétét a gyászoló családnak, és belső vizsgálatot kért a rendőrségtől az ügyben.",
+          "source": "HVG",
+          "link": "https://hvg.hu/itthon/20261231_magyar-peter-a-zalaszentbalazs-galeria",
           "scope": "belfold"
         },
         {
-          "text": "A brazil legfelsőbb bíróság elutasította Jair Bolsonaro korábbi elnök kérelmét a büntetése csökkentésére vonatkozóan.",
+          "text": "A zalai gyermekgyilkosság hírére a kormány bejelentette, hogy társadalmi érzékenyítő kampányt indít az előítéletek felismerése érdekében.",
           "source": "HVG",
-          "link": "https://hvg.hu/vilag/20261230_bolsonaro-buntetes-kerelem-elutasitas-birosag-brazilia",
-          "scope": "kulfold"
+          "link": "https://hvg.hu/itthon/20261231_zalaszentbalazs-gyerekgyilkossag-tarsadalmi-erzekenyites-szocialis-csaladugyi-miniszterium-allamtitkar",
+          "scope": "belfold"
         },
         {
-          "text": "Egészségügyi okokra hivatkozva lemondott tisztségéről Losonczy Géza, az Energiahivatal elnöke.",
+          "text": "Orbán Viktor, a Fidesz elnöke borzalmas tragédiának nevezte a zalaszentbalázsi gyilkosságot, és részvétét nyilvánította a családnak.",
           "source": "HVG",
-          "link": "https://hvg.hu/gazdasag/20261230_losonczy-geza-energiahivatal-lemondas",
+          "link": "https://hvg.hu/itthon/20261231_orban-zalaszentbalazsi-gyerekgyilkossag-reszvetnyilvanitas",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-30T21:11:02.002Z",
+      "updatedAt": "2026-12-31T12:57:25.293Z",
       "sourceLinks": [
         {
           "name": "Telex",
-          "link": "https://telex.hu/belfold/2026/12/30/engedely-nelkul-tartott-soretes-fegyverrel-lott-le-egy-kilenceves-roma-lanyt-egy-56-eves-ferfi-zalaszentbalazson"
+          "link": "https://telex.hu/kulfold/2026/12/31/tobben-meghaltak-miutan-lavina-zudult-egy-falura-kasmirban"
         },
         {
           "name": "24.hu",
-          "link": "https://24.hu/belfold/2026/12/30/fejbelottek-kilenceves-roma-kislanyt-zalaszentbalazson-meghalt/"
+          "link": "https://24.hu/tudomany/2026/12/31/szilveszter-eso-terkep-idojaras/"
         },
         {
           "name": "HVG",
-          "link": "https://hvg.hu/itthon/20261230_gyerekgyilkossag-zalaszentbalazs-magyar-peter"
+          "link": "https://hvg.hu/itthon/20261231_magyar-peter-a-zalaszentbalazs-galeria"
         }
       ],
       "skipped": []
@@ -60,42 +54,48 @@
     "sport": {
       "items": [
         {
+          "text": "Hatpontos előnnyel, az élen zárta az évet a Premier League-ben az Arsenal csapata.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/31/az-arsenal-es-a-manchester-united-lett-az-idei-utolso-premier-league-fordulo-legnagyobb-nyertese",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Lionel Messi tulajdonosa lett a spanyol harmadosztályú CD Nueva Elda futsalklubnak.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/31/messi-tovabb-epiti-a-birodalmat-ujabb-nagy-uzletet-kotott",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Két gólpasszal segítette a Liverpoolt az Aston Villa elleni, idegenbeli győzelemben Szoboszlai Dominik.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2026/12/31/forditas-utan-ot-gol-szoboszlai-megint-odatette-magat",
+          "scope": "kulfold"
+        },
+        {
           "text": "Szerdán lemondott a Győri ETO Kézilabda Club Sportegyesület elnöki tisztségéről Görbicz Anita.",
           "source": "Infostart Sport",
           "link": "https://infostart.hu/sport/2026/12/30/gorbicz-anita-lemondott",
           "scope": "belfold"
         },
         {
-          "text": "A Ferencváros futballcsapata 2026-ban is sikeresen szerepelt a nemzetközi porondon, ami meghatározta bevételeit.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/30/sokat-keresett-sokba-is-kerult-a-ferencvaros-futballcsapata-2026-ban",
+          "text": "A nehéz anyagi helyzetbe kerülő Győri ETO bejelentette Sandra Toft távozását.",
+          "source": "Nemzeti Sport",
+          "link": "https://www.nemzetisport.hu/kezilabda/2026/12/nehez-dontest-hoztam-a-gyor-is-bejelentette-toft-tavozasat",
           "scope": "belfold"
         },
         {
-          "text": "Hajóbalesetben életét vesztette Diógenes Vinicius da Silva, a Santos FC labdarúgócsapatának kapusa.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/30/felfoghatatlan-tragedia-a-brazil-kapus-a-kisfiaval-es-edesanyjaval-egyutt-halt-meg",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A holland Max Verstappent sorozatban hatodszor választották meg az év versenyzőjének a Forma-1-es csapatfőnökök.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/30/verstappen-meglepetesre-megelozte-antonellit",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Kihirdették az Év sportolója-szavazás legjobbjait, a férfiaknál Halász Bence, Kós Hubert és Szoboszlai Dominik került a legjobb három közé.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/30/ev-sportoloja-szavazas-megvan-a-legjobb-harom-kozottuk-dol-el-a-verseny",
+          "text": "2028. június végéig szóló, új szerződést kötött a ZTE válogatott kerettag kapusával, Gundel-Takács Bencével.",
+          "source": "Nemzeti Sport",
+          "link": "https://www.nemzetisport.hu/labdarugo-nb-i/2026/12/hosszabbitott-valogatott-kerettag-kapusaval-a-zte-hivatalos",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-30T21:11:03.164Z",
+      "updatedAt": "2026-12-31T12:57:26.354Z",
       "sourceLinks": [
         {
           "name": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/30/gorbicz-anita-lemondott"
+          "link": "https://infostart.hu/sport/2026/12/31/az-arsenal-es-a-manchester-united-lett-az-idei-utolso-premier-league-fordulo-legnagyobb-nyertese"
         },
         {
           "name": "Nemzeti Sport",
@@ -107,38 +107,38 @@
     "technologia": {
       "items": [
         {
-          "text": "A Meta mesterséges intelligenciáért felelős vezetője éles kritikával illette azokat, akiket a technológia a jövőben le válthat.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167852/a-meta-mi-vezetoje-idiotaknak-nevezte-az-embereket-akiket-az-mi-le-fog-valtani",
+          "text": "A Google Üzenetek alkalmazásban a legtöbb esetben hamarosan megszűnik az SMS-küldés lehetősége.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/31/ujabb-megszokott-funkcio-tunik-el-ez-var-az-androidosokra",
           "scope": "kulfold"
         },
         {
-          "text": "Egy ausztrál szerző mesterséges intelligenciával generált művekkel nyert el irodalmi elismeréseket.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167855/mi-vel-irt-muvekkel-nyerte-el-irodalmi-dijait-egy-ausztral-szerzo",
+          "text": "A kaliforniai Berkeley Egyetem kutatói a mesterséges intelligencia segítségével szűrik ki a hirtelen szívhalál kockázatára utaló EKG-eltéréseket.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/31/korszakos-felfedezes-a-hirtelen-szivhalalrol",
           "scope": "kulfold"
         },
         {
-          "text": "Hackereknek sikerült ellopniuk a Google két legfejlettebb mesterséges intelligencia modelljének forráskódját.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167853/hackerek-loptak-el-a-google-ket-legfejlettebb-mi-modelljenek-kodjat",
+          "text": "Sam Altman, az OpenAI vezérigazgatója az amerikai szövetségi kormány szigorúbb állami felügyeletét sürgette a mesterséges intelligencia terén.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/29/van-miert-aggodni-szigorubb-allami-felugyeletet-surget-az-openai-vezerigazgatoja",
           "scope": "kulfold"
         },
         {
-          "text": "A bankok számára a kibervédelem lépett elő az üzleti tevékenység első számú prioritásává.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167841/a-bankok-szamara-mar-a-kibervedelem-az-elso-szamu-prioritas",
-          "scope": "kulfold"
+          "text": "Az Európai Unió december elejétől új szabályozást vezetett be a mesterséges intelligenciával elkövetett online visszaélések ellen.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/28/a-mesterseges-intelligencia-sotet-oldala-ellen-lepett-fel-az-europai-unio",
+          "scope": "belfold"
         },
         {
-          "text": "Mesterséges intelligenciával vezérelt közlekedési lámpák okoztak jelentős fennakadásokat egy kanadai város elővárosában.",
-          "source": "SG.hu",
-          "link": "https://sg.hu/cikkek/auto/167837/mi-vezerelt-kozlekedesi-lampak-okoztak-kozlekedesi-kaoszt-montreal-elovarosaban",
-          "scope": "kulfold"
+          "text": "Stipsicz András, a HUN-REN Magyar Kutatási Hálózat elnöke nyilatkozott a kormányzattal megkötendő megújított szerződésről.",
+          "source": "Infostart Tudomány",
+          "link": "https://infostart.hu/tudomany/2026/12/27/stipsicz-andras-a-kormanyzattal-kell-a-megujitott-szerzodest-megkotnunk",
+          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-30T21:11:09.078Z",
+      "updatedAt": "2026-12-31T12:57:27.420Z",
       "sourceLinks": [
         {
           "name": "SG.hu",
@@ -146,7 +146,7 @@
         },
         {
           "name": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/29/van-miert-aggodni-szigorubb-allami-felugyeletet-surget-az-openai-vezerigazgatoja"
+          "link": "https://infostart.hu/tudomany/2026/12/31/ujabb-megszokott-funkcio-tunik-el-ez-var-az-androidosokra"
         }
       ],
       "skipped": []
@@ -154,52 +154,52 @@
     "gazdasag": {
       "items": [
         {
-          "text": "A gyér év végi forgalomban a várakozások kisebb változása is nagyobb kilengést okozhat a forint árfolyamában.",
+          "text": "A forint az euróval szemben a 364-es szint alá erősödött, míg a lengyel zlotyval szemben három és fél éves csúcsot ért el az év végi kereskedésben.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/deviza/20261230/3632-forintot-adnak-1-euroert-886223",
+          "link": "https://www.portfolio.hu/gazdasag/20261231/ev-vegi-menetelesben-a-forint-megvan-a-hivatalos-ev-vegi-arfolyam-886391",
           "scope": "belfold"
         },
         {
-          "text": "Kis csökkenésekkel zárták a keddi kereskedést a vezető amerikai részvényindexek.",
+          "text": "A sovány tejpor ára közel hetven százalékkal emelkedett az Egyesült Államokban és az Európai Unióban a fehérjével dúsított élelmiszerek iránti kiugró kereslet miatt.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/uzlet/20261230/minuszban-zartak-az-amerikai-indexek-886197",
+          "link": "https://www.portfolio.hu/uzlet/20261231/mar-chipsekbe-es-az-alkoholba-is-feherjet-tesznek-teljesen-felforgatja-az-elelmiszerpiacot-az-uj-orulet-886475",
           "scope": "kulfold"
         },
         {
-          "text": "Lemondott az energiahivatal (MEKH) elnöke, és új közigazgatási államtitkár lép hivatalba a Pénzügyminisztériumban.",
+          "text": "Több mint egymillióval csökkent az Egyesült Királyságban évente gyártott autók száma egy évtized alatt.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/gazdasag/20261230/tisza-kormany-lemondott-az-energiahivatal-elnoke-uj-kozigazgatasi-allamtitkar-a-penzugyminiszteriumban-886203",
+          "link": "https://www.portfolio.hu/global/20261231/az-elvesztegetett-evtized-romokban-a-legendas-brit-autogyartas-pokolian-nehez-lesz-a-kilabalas-885985",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Erős kereslet mutatkozott a 10 éves lejáratú állampapírok iránt a szerdai aukción.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/31/omlott-a-penz-az-allampapir-aukciora-az-akk-is-meglepo-lepest-tett",
           "scope": "belfold"
         },
         {
-          "text": "A brazil legfelsőbb bíróság elutasította Jair Bolsonaro beadványát a 27 éves börtönbüntetése mérséklését illetően.",
-          "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/global/20261230/varatlan-fordulatban-remenykedett-a-tropusok-trumpja-de-nem-ussza-meg-a-27-eves-bortonbuntetest-886375",
-          "scope": "kulfold"
+          "text": "December 31-én lép hatályba a vagyonadóról szóló törvény, amely a bankszámlákon túl más vagyontárgyakra is kiterjed.",
+          "source": "Infostart Gazdaság",
+          "link": "https://infostart.hu/gazdasag/2026/12/31/a-bankszamla-nem-minden-ezekre-a-vagyontargyakra-is-kiterjed-az-uj-ado",
+          "scope": "belfold"
         },
         {
-          "text": "A magyarországi lakáspiacon 2026-ban a legdrágább ingatlan 2,35 milliárd forintért, a legolcsóbb félmillió forintért kelt el.",
+          "text": "A magyarországi lakáspiacon 2026-ban a legdrágább hirdetett ingatlan 2,35 milliárd forintért, a legolcsóbb pedig félmillió forintért kelt el.",
           "source": "Infostart Gazdaság",
           "link": "https://infostart.hu/gazdasag/2026/12/30/milliardos-luxus-es-felmillios-hazak-ilyen-volt-2026-ingatlanpiaca",
-          "scope": "belfold"
-        },
-        {
-          "text": "Több kis- és középvállalkozások számára fontos adózási határidő jár le december 31-én.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/30/milliokat-hagyhatnak-az-asztalon-ha-elmulasztjak-ezt-az-ev-vegi-hataridot",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-30T21:11:10.358Z",
+      "updatedAt": "2026-12-31T12:57:30.780Z",
       "sourceLinks": [
         {
           "name": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/deviza/20261230/3632-forintot-adnak-1-euroert-886223"
+          "link": "https://www.portfolio.hu/gazdasag/20261231/tisza-kormany-megszolalt-a-gyerekgyilkossag-miatt-magyar-peter-dramai-esemenyekkel-zarul-az-ev-magyarorszagon-886405"
         },
         {
           "name": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/30/milliardos-luxus-es-felmillios-hazak-ilyen-volt-2026-ingatlanpiaca"
+          "link": "https://infostart.hu/gazdasag/2026/12/31/a-szeleromu-amelyik-akkor-is-penzt-keres-amikor-nem-termel-aramot"
         }
       ],
       "skipped": []
@@ -207,42 +207,36 @@
     "kornyezet": {
       "items": [
         {
-          "text": "A kertészeti hulladéknak minősülő eperlevél olyan polifenolokat tartalmaz, amelyek védelmet nyújthatnak az oxidatív stressz ellen és serkenthetik a sejttisztulást.",
+          "text": "Ürge-Vorsatz Diana IPCC-alelnök szerint a nyáron Magyarországon történtek az egész világ számára figyelmeztetést jelentenek a kibocsátások csúcsának eléréséről.",
+          "source": "Qubit",
+          "link": "https://qubit.hu/2026/12/31/urge-vorsatz-diana-az-egesz-vilagnak-figyelmeztetes-ami-nyaron-magyarorszagon-tortent?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
+          "scope": "belfold"
+        },
+        {
+          "text": "A kertészeti hulladéknak számító eperlevél olyan polifenolokat tartalmaz, amelyek védhetnek az oxidatív stressz ellen és serkenthetik a sejttisztulást.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/30/az-eperlevel-lehet-a-parkinson-kor-elleni-legujabb-csodaszer?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         },
         {
-          "text": "A század végére az urbanizálódó ázsiai és afrikai városokat sújthatják leginkább az extrém esőzések, a villámárvizek és a hőhullámok.",
+          "text": "A század végére az ázsiai és afrikai városok viselhetik az antropogén klímaváltozás legsúlyosabb terheit az extrém időjárási események miatt.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/30/az-extrem-esozesek-villamarvizek-es-hohullamok-a-viharos-sebesseggel-urbanizalodo-regiokat-sujthatjak-leginkabb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         },
         {
-          "text": "Matematikai modell segítségével vizsgálták a kutatók a macskák dorombolásának rejtélyét és annak fennmaradását a simogatás befejezése után is.",
+          "text": "A Sussexi Egyetem kutatói új matematikai modellt alkottak a macskadorombolás rejtélyének feltárására.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/30/meglepo-eredmenyre-jutott-a-macskadorombolas-rejtelyet-feltarni-kivano-uj-matematikai-modell?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Az amerikai élelmiszer- és gyógyszerhatóság a következő hónapokban engedélyezheti az LSD és a pszilocibin terápiás alkalmazását a depresszió és a szorongás kezelésére.",
-          "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/30/2027-attorest-hozhat-az-lsd-es-a-pszilocibin-terapias-alkalmazasaban?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
-          "scope": "kulfold"
-        },
-        {
-          "text": "A globális petrolkémiai szektor légszennyezésének 80 százalékáért három vállalat, az Ineos, a Dow és a BASF felelős.",
-          "source": "Qubit",
-          "link": "https://qubit.hu/2026/12/29/harom-petrolkemiai-ceg-felelos-a-szektor-szennyezesenek-80-szazalekaert?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-30T21:11:15.858Z",
+      "updatedAt": "2026-12-31T12:57:31.594Z",
       "sourceLinks": [
         {
           "name": "Qubit",
-          "link": "https://qubit.hu/2026/12/30/az-eperlevel-lehet-a-parkinson-kor-elleni-legujabb-csodaszer?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "link": "https://qubit.hu/2026/12/31/urge-vorsatz-diana-az-egesz-vilagnak-figyelmeztetes-ami-nyaron-magyarorszagon-tortent?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ],
       "skipped": [
@@ -252,32 +246,20 @@
     "vilaggazdasag": {
       "items": [
         {
-          "text": "A Budapesti Értéktőzsde és a Világgazdaság felületein az árfolyamadatok 15 perces késleltetéssel érhetők el.",
+          "text": "A megemelkedett olajárak miatt drágulással indulhat a 2027-es év a magyar benzinkutakon.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/reszvenyek",
+          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/olajar-trump-iran-brent-benzinkut-uzemanyag-dragulas",
           "scope": "belfold"
         },
         {
-          "text": "A piaci elemzők előrejelzései szerint a forint esetében a stabilitás lehet a meghatározó tényező 2027-ben.",
-          "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/befektetes/bemondtak-az-elemzok-mennyit-erhet-a-forint-2027-ben.html?utm_source=rss&utm_medium=referral",
-          "scope": "belfold"
-        },
-        {
-          "text": "A VOSZ nyilvánosságra hozta a pezsgőverseny eredményeit a szilveszteri időszakhoz kapcsolódóan.",
-          "source": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/agrarium/szilveszteri-buborekozon-maskepp.html?utm_source=rss&utm_medium=referral",
-          "scope": "belfold"
-        },
-        {
-          "text": "Kármán András nyilatkozata szerint lezárultak az átvilágítások, így a további gazdasági folyamatok a kormány intézkedéseitől függnek.",
+          "text": "A nemzetközi olajpiaci árak emelkedése és az amerikai politika fejleményei hatással vannak a globális gazdasági kilátásokra.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/vilaggazdasag-magyar-gazdasag/2026/12/karman-andras-koltsegvetes-fidesz-2",
-          "scope": "belfold"
+          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/olajar-trump-iran-brent-benzinkut-uzemanyag-dragulas",
+          "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-30T21:11:21.168Z",
+      "updatedAt": "2026-12-31T12:57:32.275Z",
       "sourceLinks": [
         {
           "name": "VG.hu",
@@ -285,11 +267,10 @@
         },
         {
           "name": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/agrarium/szilveszteri-buborekozon-maskepp.html?utm_source=rss&utm_medium=referral"
+          "link": "https://mfor.hu/cikkek/szemelyes_penzugyek/akar-az-eletunk-harmadat-is-nyugdijaskent-tolthetjuk--igy-lehet-felkeszulni.html?utm_source=rss&utm_medium=referral"
         }
       ],
       "skipped": []
     }
-  },
-  "fxUpdatedAt": "2026-12-31T07:51:28.272Z"
+  }
 }
