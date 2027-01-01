@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T21:17:32.803Z",
+  "generatedAt": "2027-01-01T13:30:13.309Z",
   "fx": {
     "rate": 363.06,
     "date": "2026-12-31T22:40:44.000Z",
@@ -9,93 +9,85 @@
     "politika": {
       "items": [
         {
-          "text": "Az Egyesült Államok 15 évre kitiltotta területéről a kínai autókat, és a kínai cégeknek az országban történő gyáralapítását is megtiltotta.",
-          "source": "Telex",
-          "link": "https://telex.hu/gazdasag/2026/12/31/kitiltottak-a-kinai-autokat-az-egyesult-allamokbol-15-evre",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Az ukrán vezérkar jelentése szerint az orosz erők többezerszer, míg Moszkva állítása szerint az ukránok is többször megsértették az újévi tűzszünetet.",
+          "text": "A Fidesz közleménye szerint Magyar Péter mai beszéde azt üzente, hogy bárki bármit megtehet.",
           "source": "24.hu",
-          "link": "https://24.hu/kulfold/2026/12/31/orosz-ukran-haboru-ujevi-tuzszunet/",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Az egyetem kuratóriuma szerint Merkely Béla rektor megszegte kötelezettségeit két hozzátartozója alkalmazásakor az összeférhetetlenség bejelentésének elmulasztásával.",
-          "source": "24.hu",
-          "link": "https://24.hu/belfold/2026/12/31/kuratorium-megszegte-rektori-kotelezettsegeit-merkely-bela/",
+          "link": "https://24.hu/belfold/2027/01/01/magyar-peter-ujevi-beszed-fridesz-frakcio/",
           "scope": "belfold"
         },
         {
-          "text": "Magyar Péter nyilatkozatában hangsúlyozta, hogy súlyos következményei lesznek, ha mulasztás történt a zalaszentbalázsi gyermekgyilkosság ügyében.",
+          "text": "Kapitány István gazdasági miniszter újévi beszédében fontos számokat közölt a várt növekedésről.",
           "source": "24.hu",
-          "link": "https://24.hu/belfold/2026/12/31/magyar-peter-zalaszentbalazs-beszed-breaking/",
+          "link": "https://24.hu/fn/gazdasag/2027/01/01/fontos-szamokat-kozolt-kapitany-istvan/",
           "scope": "belfold"
         },
         {
-          "text": "A miniszterelnök a zalaszentbalázsi tragédiával kapcsolatban kijelentette, hogy nem hagyja az esetleges mulasztások elfedését, és felszólította a rendőrséget a teljes körű felderítésre.",
+          "text": "Az ország délnyugati légterében észlelt azonosítatlan légi objektumok miatt újév első napján riasztották a Gripeneket.",
+          "source": "24.hu",
+          "link": "https://24.hu/belfold/2027/01/01/gripen-riasztas-ujev/",
+          "scope": "belfold"
+        },
+        {
+          "text": "Újév reggelén a Gripenek riasztását követően csak felfújható lufikat találtak a levegőben.",
           "source": "HVG",
-          "link": "https://hvg.hu/itthon/20261231_magyar-peter-beszede-a-zalaszentbalazsi-gyermekgyilkossagrol-nem-fogom-hagyni-hogy-elfedjek-az-esetleges-mulasztast",
+          "link": "https://hvg.hu/itthon/20270101_ujev-reggelen-riasztottak-a-gripeneket-de-csak-felfujhato-lufik-voltak",
+          "scope": "belfold"
+        },
+        {
+          "text": "Magyar Péter újévi beszédében a zalaszentbalázsi gyilkosságról és a Bajcsy-kórházban történt tragédiáról is beszélt.",
+          "source": "HVG",
+          "link": "https://hvg.hu/itthon/20270101_magyar-peter-ujevi-beszede",
           "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-31T21:17:26.682Z",
+      "updatedAt": "2027-01-01T13:30:08.129Z",
       "sourceLinks": [
         {
-          "name": "Telex",
-          "link": "https://telex.hu/gazdasag/2026/12/31/a-gucci-tulajdonos-kering-tobb-mint-150-ezer-luxustermeket-semmisitett-meg"
-        },
-        {
           "name": "24.hu",
-          "link": "https://24.hu/sport/2026/12/31/kubatov-gabor-evertekeles-ftc/"
+          "link": "https://24.hu/fn/gazdasag/2027/01/01/garazskapuktol-az-okosotthonokig-igy-valtozott-a-hormann-az-elmult-harom-evtizedben/"
         },
         {
           "name": "HVG",
-          "link": "https://hvg.hu/vilag/20261231_az-oroszok-ezres-az-ukranok-szazas-nagysagrendben-sertettek-meg-az-ujevi-tuzszunetet"
+          "link": "https://hvg.hu/itthon/20270101_mi-is-vorosen-verzunk-csak-a-borunk-szine-mas-helyszini-riport-zalaszentbalazsrol"
         }
       ],
-      "skipped": []
+      "skipped": [
+        "Telex"
+      ]
     },
     "sport": {
       "items": [
         {
-          "text": "Hatpontos előnnyel, a tabella élén zárta az évet az Arsenal a Premier League-ben.",
+          "text": "Szoboszlai Dominik, a Liverpool és a magyar válogatott labdarúgója kapta a Magyar Aranylabda-díjat a 2026-os teljesítményéért.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2027/01/01/szoboszlai-dominik-mar-kiraly-gabort-is-maga-moge-utasitotta",
+          "scope": "belfold"
+        },
+        {
+          "text": "Tíz év börtönbüntetésre ítélték a Newell's Old Boys szurkolói csoportjának vezetőjét Ángel Di María családjának megfenyegetése miatt.",
+          "source": "Infostart Sport",
+          "link": "https://infostart.hu/sport/2027/01/01/megfenyegette-az-ismert-futballistat-10-ev-bortont-kapott",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Az Arsenal hatpontos előnnyel zárta az évet a Premier League élén a 2026-os utolsó fordulót követően.",
           "source": "Infostart Sport",
           "link": "https://infostart.hu/sport/2026/12/31/az-arsenal-es-a-manchester-united-lett-az-idei-utolso-premier-league-fordulo-legnagyobb-nyertese",
           "scope": "kulfold"
         },
         {
-          "text": "Lionel Messi tulajdonába került a spanyol harmadosztályú CD Nueva Elda futsalklub.",
+          "text": "Lionel Messi a spanyol CD Nueva Elda futsalklub tulajdonosa lett a CD Eldense felvásárlása révén.",
           "source": "Infostart Sport",
           "link": "https://infostart.hu/sport/2026/12/31/messi-tovabb-epiti-a-birodalmat-ujabb-nagy-uzletet-kotott",
           "scope": "kulfold"
-        },
-        {
-          "text": "Két gólpasszal járult hozzá a Liverpool 5-2-es győzelméhez Szoboszlai Dominik az Aston Villa ellen.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/31/forditas-utan-ot-gol-szoboszlai-megint-odatette-magat",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Görbicz Anita szerdán lemondott a Győri ETO Kézilabda Club Sportegyesület elnöki tisztségéről.",
-          "source": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/30/gorbicz-anita-lemondott",
-          "scope": "belfold"
-        },
-        {
-          "text": "A nehéz anyagi helyzetbe kerülő ETO bejelentette Sandra Toft távozását.",
-          "source": "Nemzeti Sport",
-          "link": "https://www.nemzetisport.hu/kezilabda/2026/12/nehez-dontest-hoztam-a-gyor-is-bejelentette-toft-tavozasat",
-          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-31T21:17:27.642Z",
+      "updatedAt": "2027-01-01T13:30:09.013Z",
       "sourceLinks": [
         {
           "name": "Infostart Sport",
-          "link": "https://infostart.hu/sport/2026/12/31/igy-valtozott-marco-rossi-csapata-evrol-evre"
+          "link": "https://infostart.hu/sport/2027/01/01/szoboszlai-dominik-mar-kiraly-gabort-is-maga-moge-utasitotta"
         },
         {
           "name": "Nemzeti Sport",
@@ -107,46 +99,52 @@
     "technologia": {
       "items": [
         {
-          "text": "A Google Üzenetek alkalmazásban hamarosan megszűnik a hagyományos SMS-küldés lehetősége a legtöbb felhasználó számára.",
+          "text": "A Meta mesterséges intelligenciáért felelős vezetője éles kritikával illette az embereket a technológiai váltás kapcsán.",
+          "source": "SG.hu",
+          "link": "https://sg.hu/cikkek/it-tech/167852/a-meta-mi-vezetoje-idiotaknak-nevezte-az-embereket-akiket-az-mi-le-fog-valtani",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Egy ausztrál szerző mesterséges intelligencia által generált művekkel nyert el irodalmi díjakat.",
+          "source": "SG.hu",
+          "link": "https://sg.hu/cikkek/it-tech/167855/mi-vel-irt-muvekkel-nyerte-el-irodalmi-dijait-egy-ausztral-szerzo",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Hackereknek sikerült eltulajdonítaniuk a Google két legfejlettebb mesterséges intelligencia modelljének forráskódját.",
+          "source": "SG.hu",
+          "link": "https://sg.hu/cikkek/it-tech/167853/hackerek-loptak-el-a-google-ket-legfejlettebb-mi-modelljenek-kodjat",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A bankok számára a kibervédelem lépett elő a működésük első számú prioritásává.",
+          "source": "SG.hu",
+          "link": "https://sg.hu/cikkek/it-tech/167841/a-bankok-szamara-mar-a-kibervedelem-az-elso-szamu-prioritas",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A Google Üzenetek alkalmazásból hamarosan kikerül a hagyományos SMS-küldési funkció a felhasználók számára.",
           "source": "Infostart Tudomány",
           "link": "https://infostart.hu/tudomany/2026/12/31/ujabb-megszokott-funkcio-tunik-el-ez-var-az-androidosokra",
           "scope": "kulfold"
         },
         {
-          "text": "A kaliforniai Berkeley Egyetem kutatói mesterséges intelligencia segítségével képesek kiszűrni a hirtelen szívhalál kockázatára utaló eltéréseket EKG-felvételekből.",
-          "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/31/korszakos-felfedezes-a-hirtelen-szivhalalrol",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Sam Altman, az OpenAI vezérigazgatója az amerikai szövetségi kormány szigorúbb állami felügyeletét sürgette a mesterséges intelligencia területén.",
+          "text": "Az OpenAI vezérigazgatója az MI-fejlesztések fordulópontjára hivatkozva szigorúbb szövetségi állami felügyeletet sürgetett.",
           "source": "Infostart Tudomány",
           "link": "https://infostart.hu/tudomany/2026/12/29/van-miert-aggodni-szigorubb-allami-felugyeletet-surget-az-openai-vezerigazgatoja",
           "scope": "kulfold"
-        },
-        {
-          "text": "Az Európai Unió december elejétől új szabályozást vezetett be a mesterséges intelligenciával elkövetett online visszaélések megfékezésére.",
-          "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/28/a-mesterseges-intelligencia-sotet-oldala-ellen-lepett-fel-az-europai-unio",
-          "scope": "belfold"
-        },
-        {
-          "text": "Stipsicz András, a HUN-REN Magyar Kutatási Hálózat elnöke nyilatkozott a kormányzattal kötendő megújított szerződésekről.",
-          "source": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/27/stipsicz-andras-a-kormanyzattal-kell-a-megujitott-szerzodest-megkotnunk",
-          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-31T21:17:29.339Z",
+      "updatedAt": "2027-01-01T13:30:10.208Z",
       "sourceLinks": [
         {
           "name": "SG.hu",
-          "link": "https://sg.hu/cikkek/it-tech/167852/a-meta-mi-vezetoje-idiotaknak-nevezte-az-embereket-akiket-az-mi-le-fog-valtani"
+          "link": "https://sg.hu/cikkek/jatek/167832/2026-ban-letrejottek-a-jatekiparag-kovetkezo-evtizedenek-frontvonalai"
         },
         {
           "name": "Infostart Tudomány",
-          "link": "https://infostart.hu/tudomany/2026/12/31/ujabb-megszokott-funkcio-tunik-el-ez-var-az-androidosokra"
+          "link": "https://infostart.hu/tudomany/2027/01/01/kozel-100-evig-kerestek-ezt-az-aranyozott-targyat-egy-magyar-kiralyne-tulajdona-volt"
         }
       ],
       "skipped": []
@@ -154,52 +152,40 @@
     "gazdasag": {
       "items": [
         {
-          "text": "Donald Trump vámbejelentését követően jelentősen, 18 százalékos pluszban is járt a réz árfolyama az év utolsó kereskedési napján.",
+          "text": "Vlagyimir Putyin újévi beszédében kifejezte meggyőződését Oroszország győzelméről, miközben Volodimir Zelenszkij az ukrán társadalom összetartását méltatta.",
           "source": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/befektetes/20261231/esik-amerika-de-a-rezbanyaszok-kilottek-886403",
+          "link": "https://www.portfolio.hu/global/20270101/maris-repedezik-az-ujevi-tuzszunet-putyin-biztosra-veszi-a-gyozelmet-hireink-az-orosz-ukran-haborurol-penteken-886535",
           "scope": "kulfold"
         },
         {
-          "text": "Egyre elégedetlenebbek a német vállalkozások a szövetségi kormány gazdaságpolitikájával és a reformok elmaradásával a szövetségi érdekképviseletek szerint.",
+          "text": "Magyar Péter miniszterelnök pénteken délben mondja el újévi köszöntőjét, miközben a zalaszentbalázsi gyermekgyilkosság ügyében továbbra is vizsgálják az esetleges hatósági mulasztásokat.",
+          "source": "Portfolio.hu",
+          "link": "https://www.portfolio.hu/gazdasag/20270101/tisza-kormany-fontos-uzenetet-kuldott-a-koztarsasagi-elnok-ujevi-beszedet-mondott-magyar-peter-886537",
+          "scope": "kulfold"
+        },
+        {
+          "text": "Egyre elégedetlenebbek a német vállalkozások a szövetségi kormány gazdaságpolitikájával és a reformok elmaradásával, miközben a gazdasági kilátások javulnak.",
           "source": "Infostart Gazdaság",
           "link": "https://infostart.hu/gazdasag/2026/12/31/eleguk-lett-a-nemet-vallalkozasoknak-egyre-tobben-menekulnenek-az-orszagbol",
           "scope": "kulfold"
         },
         {
-          "text": "A mesterséges intelligencia egyes képességszintjeinek elérési ára évente átlagosan a tizenharmadára zuhan a technológiai fejlesztések közepette.",
+          "text": "A világ technológiai óriásai dollármilliárdokat költenek a mesterséges intelligencia fejlesztésére, miközben egy adott AI-képességszint elérésének ára évente átlagosan a tizenharmadára zuhan.",
           "source": "Infostart Gazdaság",
           "link": "https://infostart.hu/gazdasag/2026/12/31/lehet-hogy-az-evszazad-legertekesebb-talalmanya-vegul-ingyenes-lesz",
           "scope": "kulfold"
-        },
-        {
-          "text": "Nagy-Britanniában egy év alatt mintegy 600 milliárd forintnak megfelelő összeget költöttek a szélerőművek termelésének visszafogására.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/31/a-szeleromu-amelyik-akkor-is-penzt-keres-amikor-nem-termel-aramot",
-          "scope": "kulfold"
-        },
-        {
-          "text": "Erős kereslet mutatkozott a 10 éves lejáratú papírok iránt a szerdai állampapír-aukción.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/31/omlott-a-penz-az-allampapir-aukciora-az-akk-is-meglepo-lepest-tett",
-          "scope": "belfold"
-        },
-        {
-          "text": "December 31-én lép hatályba a vagyonadóról szóló törvény, amely a bankszámlákon túl más vagyontárgyakra is kiterjed.",
-          "source": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/31/a-bankszamla-nem-minden-ezekre-a-vagyontargyakra-is-kiterjed-az-uj-ado",
-          "scope": "belfold"
         }
       ],
-      "engine": "gemini",
-      "updatedAt": "2026-12-31T21:17:30.494Z",
+      "engine": "extractive",
+      "updatedAt": "2027-01-01T13:30:11.000Z",
       "sourceLinks": [
         {
           "name": "Portfolio.hu",
-          "link": "https://www.portfolio.hu/gazdasag/20261231/tisza-kormany-gyilkossag-zalaszentbalazson-kozbelepett-a-nemzeti-nyomozo-iroda-letartoztatasban-az-elkoveto-886405"
+          "link": "https://www.portfolio.hu/global/20270101/maris-repedezik-az-ujevi-tuzszunet-putyin-biztosra-veszi-a-gyozelmet-hireink-az-orosz-ukran-haborurol-penteken-886535"
         },
         {
           "name": "Infostart Gazdaság",
-          "link": "https://infostart.hu/gazdasag/2026/12/31/eleguk-lett-a-nemet-vallalkozasoknak-egyre-tobben-menekulnenek-az-orszagbol"
+          "link": "https://infostart.hu/gazdasag/2027/01/01/a-vilagban-es-europaban-nem-igazan-van-bizalom-a-magyarok-viszont-most-kulonosen-is-optimistak-galik-zoltan-az-eurobarometerrol"
         }
       ],
       "skipped": []
@@ -207,36 +193,36 @@
     "kornyezet": {
       "items": [
         {
-          "text": "Ürge-Vorsatz Diana IPCC-alelnök szerint figyelmeztetés az egész világ számára a nyáron Magyarországon történt időjárás, mivel a globális kibocsátások elérték a csúcsukat.",
+          "text": "Ürge-Vorsatz Diana IPCC-alelnök szerint a nyári magyarországi események az egész világ számára figyelmeztetésként szolgálnak a klímaváltozással kapcsolatban.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/31/urge-vorsatz-diana-az-egesz-vilagnak-figyelmeztetes-ami-nyaron-magyarorszagon-tortent?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "belfold"
         },
         {
-          "text": "Az energetikai átállást már a gazdasági érdekek hajtják, ami nyomás alá helyezi a fosszilis energiahordozókat exportáló országokat is.",
+          "text": "Az IPCC alelnöke úgy véli, hogy az energetikai átállást már a gazdasági érdekek hajtják, ami a COP31 klímacsúcson is érezhető volt.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/31/urge-vorsatz-diana-az-egesz-vilagnak-figyelmeztetes-ami-nyaron-magyarorszagon-tortent?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         },
         {
-          "text": "A kertészeti hulladéknak minősülő eperlevél olyan polifenolokat tartalmaz, amelyek védelmet nyújthatnak az oxidatív stressz ellen és serkenthetik a sejttisztulást.",
+          "text": "A kertészeti hulladéknak minősülő eperlevél olyan polifenolokat tartalmaz, amelyek védelmet nyújthatnak az oxidatív stressz ellen és segíthetik a sejttisztulást a Parkinson-kór elleni küzdelemben.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/30/az-eperlevel-lehet-a-parkinson-kor-elleni-legujabb-csodaszer?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         },
         {
-          "text": "A század végére az ázsiai és afrikai városok viselhetik az antropogén klímaváltozás legsúlyosabb terheit az extrém időjárási események miatt.",
+          "text": "A század végére az ázsiai és afrikai városok viselhetik majd az antropogén klímaváltozás legsúlyosabb terheit az extrém esőzések és hőhullámok miatt.",
           "source": "Qubit",
           "link": "https://qubit.hu/2026/12/30/az-extrem-esozesek-villamarvizek-es-hohullamok-a-viharos-sebesseggel-urbanizalodo-regiokat-sujthatjak-leginkabb?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication",
           "scope": "kulfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-31T21:17:31.589Z",
+      "updatedAt": "2027-01-01T13:30:12.404Z",
       "sourceLinks": [
         {
           "name": "Qubit",
-          "link": "https://qubit.hu/2026/12/31/qubit-vagy-kamu-felismered-hogy-mit-irtunk-az-elmult-kilenc-evben?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
+          "link": "https://qubit.hu/2027/01/01/igy-talalta-fel-horovitz-sandor-az-alkoholizmus-es-a-kokainfuggoseg-ellenszeret?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_syndication"
         }
       ],
       "skipped": [
@@ -246,20 +232,32 @@
     "vilaggazdasag": {
       "items": [
         {
-          "text": "Az olajpiacokat és a tőzsdéket is negatívan érinthetik az Irán elleni esetleges amerikai katonai lépések.",
+          "text": "Német állami vezető nyilatkozata szerint gazdasági nehézségek és magas munkanélküliség sújtja a német gazdaságot 2027 elején.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/olajar-iran-haboru-trump-energiapiac-reszveny-kotveny",
+          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2027/01/nemetorszag-gazdasag-munkavallalok-munakeropiac",
           "scope": "kulfold"
         },
         {
-          "text": "Donald Trump Irán elleni katonai fellépést fontolgat, amire azonnal reagáltak a világpiacok.",
+          "text": "Magyar milliárdosok négy külföldi bevásárlóközpontot vásároltak meg egy német bank finanszírozásával.",
           "source": "VG.hu",
-          "link": "https://www.vg.hu/nemzetkozi-gazdasag/2026/12/olajar-iran-haboru-trump-energiapiac-reszveny-kotveny",
+          "link": "https://www.vg.hu/kereskedelem/2027/01/bevasarlokozpont-futureal-csoport-lengyelorszag",
           "scope": "kulfold"
+        },
+        {
+          "text": "Litvánia veszi át az Európai Unió Tanácsának soros elnökségét.",
+          "source": "MFOR.hu",
+          "link": "https://mfor.hu/cikkek/kulpolitika/uj-soros-elnoke-van-az-europai-unio-tanacsanak.html?utm_source=rss&utm_medium=referral",
+          "scope": "kulfold"
+        },
+        {
+          "text": "A 2027-es évben a kisebb összegű nyugdíjakra nagyobb mértékű emelés vonatkozik.",
+          "source": "MFOR.hu",
+          "link": "https://mfor.hu/cikkek/makro/ez-var-a-nyugdijasokra-2027-ben.html?utm_source=rss&utm_medium=referral",
+          "scope": "belfold"
         }
       ],
       "engine": "gemini",
-      "updatedAt": "2026-12-31T21:17:32.710Z",
+      "updatedAt": "2027-01-01T13:30:13.247Z",
       "sourceLinks": [
         {
           "name": "VG.hu",
@@ -267,11 +265,10 @@
         },
         {
           "name": "MFOR.hu",
-          "link": "https://mfor.hu/cikkek/kozelet/magyar-peter-kormanyvaltast-vagy-rendszervaltast-csinalt.html?utm_source=rss&utm_medium=referral"
+          "link": "https://mfor.hu/cikkek/kozelet/magyar-peter-2027-legyen-a-bizalom-es-az-egyuttmukodes-eve.html?utm_source=rss&utm_medium=referral"
         }
       ],
       "skipped": []
     }
-  },
-  "fxUpdatedAt": "2027-01-01T12:25:15.526Z"
+  }
 }
